@@ -1,13 +1,13 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-03T10:03:58+00:00",
+  "generated_at": "2026-12-03T11:26:33+00:00",
   "total_redistributable_sources": 11,
   "primary_composite_sources": 8,
   "unified_model_count": 490,
   "ranked_composite_count": 54,
   "http_stats": {
-    "unique_requests": 1,
-    "deduplicated_cache_hits": 0
+    "unique_requests": 18,
+    "deduplicated_cache_hits": 3
   },
   "endpoints": {
     "manifest": "/api/v1/manifest.json",
@@ -32,7 +32,7 @@
       "status": "ok",
       "row_count": 427,
       "published_at": "2026-11-22",
-      "fetched_at": "2026-12-03T09:59:42+00:00",
+      "fetched_at": "2026-12-03T11:26:30+00:00",
       "last_sync_attempt": null
     },
     {
@@ -52,7 +52,7 @@
       "status": "ok",
       "row_count": 162,
       "published_at": "2026-12-02",
-      "fetched_at": "2026-12-03T09:59:44+00:00",
+      "fetched_at": "2026-12-03T11:26:30+00:00",
       "last_sync_attempt": null
     },
     {
@@ -72,7 +72,7 @@
       "status": "ok",
       "row_count": 170,
       "published_at": "2026-11-25",
-      "fetched_at": "2026-12-03T09:59:46+00:00",
+      "fetched_at": "2026-12-03T11:26:30+00:00",
       "last_sync_attempt": null
     },
     {
@@ -92,7 +92,7 @@
       "status": "ok",
       "row_count": 69,
       "published_at": "2026-12-02",
-      "fetched_at": "2026-12-03T09:59:47+00:00",
+      "fetched_at": "2026-12-03T11:26:31+00:00",
       "last_sync_attempt": null
     },
     {
@@ -112,7 +112,7 @@
       "status": "ok",
       "row_count": 43,
       "published_at": "2026-11-06",
-      "fetched_at": "2026-12-03T09:59:50+00:00",
+      "fetched_at": "2026-12-03T11:26:31+00:00",
       "last_sync_attempt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "ok",
       "row_count": 43,
       "published_at": "2026-12",
-      "fetched_at": "2026-12-03T09:59:52+00:00",
+      "fetched_at": "2026-12-03T11:26:31+00:00",
       "last_sync_attempt": null
     },
     {
@@ -152,7 +152,7 @@
       "status": "ok",
       "row_count": 27,
       "published_at": "2026-12",
-      "fetched_at": "2026-12-03T09:59:52+00:00",
+      "fetched_at": "2026-12-03T11:26:31+00:00",
       "last_sync_attempt": null
     },
     {
@@ -172,7 +172,7 @@
       "status": "ok",
       "row_count": 20,
       "published_at": "2026-11-19T19:30:08.259Z",
-      "fetched_at": "2026-12-03T09:59:55+00:00",
+      "fetched_at": "2026-12-03T11:26:32+00:00",
       "last_sync_attempt": null
     },
     {
@@ -192,7 +192,7 @@
       "status": "ok",
       "row_count": 206,
       "published_at": "December 2, 2026",
-      "fetched_at": "2026-12-03T09:59:57+00:00",
+      "fetched_at": "2026-12-03T11:26:32+00:00",
       "last_sync_attempt": null
     },
     {
@@ -212,7 +212,7 @@
       "status": "ok",
       "row_count": 26,
       "published_at": null,
-      "fetched_at": "2026-12-03T09:59:59+00:00",
+      "fetched_at": "2026-12-03T11:26:33+00:00",
       "last_sync_attempt": null
     },
     {
@@ -232,7 +232,7 @@
       "status": "ok",
       "row_count": 103,
       "published_at": "2026-11-25",
-      "fetched_at": "2026-12-03T10:03:58+00:00",
+      "fetched_at": "2026-12-03T11:26:33+00:00",
       "last_sync_attempt": null
     }
   ],
