@@ -1,0 +1,453 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "llm2014_code",
+  "name": "LLM2014 Private Coding v3",
+  "name_zh": "LLM2014 私有题库工程编程榜",
+  "category": "coding",
+  "metric_name": "Engineering Score",
+  "metric_unit": "points",
+  "higher_is_better": true,
+  "upstream_url": "https://llm2014.github.io/llm_benchmark",
+  "dataset_url": "https://llm2014.github.io/llm_benchmark/data/code_v3/2026-12.csv",
+  "license_note": "Primary source · Private rolling multi-language engineering tasks (attribution preserved)",
+  "published_at": "2026-12",
+  "fetched_at": "2026-12-03T09:59:52+00:00",
+  "status": "ok",
+  "row_count": 27,
+  "entries": [
+    {
+      "rank": 1,
+      "model_name": "Gemini 4 Neon (xhigh)",
+      "canonical_id": "gemini-4-neon",
+      "provider": "Google",
+      "score": 70.74,
+      "metrics": {
+        "tasks_passed": 7,
+        "scaffold": "OpenCode CLI",
+        "eval_cost_usd": 27.64,
+        "Simple Model(H)": "4/A",
+        "Animation(J)": "6/A+",
+        "Data Process(K)": "Pass",
+        "Science(M)": "8/B+",
+        "Debug(O)": "10/B+"
+      }
+    },
+    {
+      "rank": 2,
+      "model_name": "Opus 5.5 (max)",
+      "canonical_id": "claude-opus-5.5",
+      "provider": "Anthropic",
+      "score": 67.14,
+      "metrics": {
+        "tasks_passed": 7,
+        "scaffold": "Claude Code",
+        "eval_cost_usd": 515.59,
+        "Simple Model(H)": "Pass",
+        "Animation(J)": "4/A+",
+        "Data Process(K)": "Perfect",
+        "Metal(L)": "6/A",
+        "Science(M)": "2/A+"
+      }
+    },
+    {
+      "rank": 3,
+      "model_name": "GPT-6.2 Astra (max)",
+      "canonical_id": "gpt-6.2-astra",
+      "provider": "OpenAI",
+      "score": 61.72,
+      "metrics": {
+        "tasks_passed": 8,
+        "scaffold": "Codex CLI",
+        "eval_cost_usd": 42.28,
+        "Simple Model(H)": "Pass",
+        "Animation(J)": "Pass",
+        "Data Process(K)": "Pass",
+        "Metal(L)": "8/B+",
+        "Science(M)": "10/A"
+      }
+    },
+    {
+      "rank": 4,
+      "model_name": "Gemini 4 Hydrogen (high)",
+      "canonical_id": "gemini-4-hydrogen",
+      "provider": "Google",
+      "score": 47.0,
+      "metrics": {
+        "tasks_passed": 8,
+        "scaffold": "OpenCode CLI",
+        "eval_cost_usd": 12.39,
+        "Simple Model(H)": "6/B+",
+        "Animation(J)": "10/B",
+        "Data Process(K)": "Pass",
+        "Science(M)": "10/B",
+        "Rust App(N)": "13/B"
+      }
+    },
+    {
+      "rank": 5,
+      "model_name": "GPT-6.1 Sol (max)",
+      "canonical_id": "gpt-6.1-sol",
+      "provider": "OpenAI",
+      "score": 43.97,
+      "metrics": {
+        "tasks_passed": 6,
+        "scaffold": "Codex CLI",
+        "eval_cost_usd": 24.39,
+        "Simple Model(H)": "Pass",
+        "Animation(J)": "10/A",
+        "Data Process(K)": "6/A",
+        "Science(M)": "9/A",
+        "Rust App(N)": "16/B"
+      }
+    },
+    {
+      "rank": 6,
+      "model_name": "DeepSeek V4.1 Flash 1017 (max)",
+      "canonical_id": "deepseek-v4.1-flash",
+      "provider": "DeepSeek",
+      "score": 41.43,
+      "metrics": {
+        "tasks_passed": 8,
+        "scaffold": "DSH",
+        "eval_cost_usd": 11.59,
+        "Simple Model(H)": "10/B+",
+        "Animation(J)": "17/B",
+        "Data Process(K)": "4/A+",
+        "Metal(L)": "14/C+",
+        "Science(M)": "13/B"
+      }
+    },
+    {
+      "rank": 7,
+      "model_name": "Hy4 (high)",
+      "canonical_id": "hy4",
+      "provider": "Tencent",
+      "score": 40.97,
+      "metrics": {
+        "tasks_passed": 9,
+        "scaffold": "Claude Code",
+        "eval_cost_usd": 51.89,
+        "Simple Model(H)": "10/B",
+        "Animation(J)": "14/B",
+        "Data Process(K)": "3/A+",
+        "Metal(L)": "13/C",
+        "Science(M)": "18/B"
+      }
+    },
+    {
+      "rank": 8,
+      "model_name": "GPT-6 Astra (max)",
+      "canonical_id": "gpt-6-astra",
+      "provider": "OpenAI",
+      "score": 39.72,
+      "metrics": {
+        "tasks_passed": 5,
+        "scaffold": "Codex CLI",
+        "eval_cost_usd": 55.73,
+        "Simple Model(H)": "5/A+",
+        "Animation(J)": "4/A+",
+        "Data Process(K)": "5/A",
+        "Metal(L)": "8/B+",
+        "Science(M)": "10/A"
+      }
+    },
+    {
+      "rank": 9,
+      "model_name": "Kimi-K3.1-Pro (max)",
+      "canonical_id": "kimi-k3.1-pro",
+      "provider": "Moonshot AI",
+      "score": 30.12,
+      "metrics": {
+        "tasks_passed": 8,
+        "scaffold": "Kimi Code",
+        "eval_cost_usd": 113.18,
+        "Simple Model(H)": "5/B+",
+        "Animation(J)": "17/B",
+        "Data Process(K)": "11/B",
+        "Metal(L)": "13/D+",
+        "Science(M)": "16/B"
+      }
+    },
+    {
+      "rank": 10,
+      "model_name": "Gemini 4 Argon (high)",
+      "canonical_id": "gemini-4-argon",
+      "provider": "Google",
+      "score": 28.43,
+      "metrics": {
+        "tasks_passed": 5,
+        "scaffold": "OpenCode CLI",
+        "eval_cost_usd": 13.53,
+        "Simple Model(H)": "10/B",
+        "Animation(J)": "11/B",
+        "Data Process(K)": "5/A",
+        "Metal(L)": "13/C+",
+        "Rust App(N)": "13/B"
+      }
+    },
+    {
+      "rank": 11,
+      "model_name": "GLM-5.4 (max)",
+      "canonical_id": "glm-5.4",
+      "provider": "Zhipu AI",
+      "score": 25.83,
+      "metrics": {
+        "tasks_passed": 6,
+        "scaffold": "Claude Code",
+        "eval_cost_usd": 147.28,
+        "Simple Model(H)": "6/B+",
+        "Animation(J)": "14/B",
+        "Data Process(K)": "Failed",
+        "Science(M)": "22/B",
+        "Debug(O)": "22/D"
+      }
+    },
+    {
+      "rank": 12,
+      "model_name": "Qwen4-Max(xhigh)",
+      "canonical_id": "qwen4-max",
+      "provider": "Alibaba / Qwen",
+      "score": 24.46,
+      "metrics": {
+        "tasks_passed": 7,
+        "scaffold": "Claude Code",
+        "eval_cost_usd": 16.5,
+        "Simple Model(H)": "10/B",
+        "Animation(J)": "20/C",
+        "Data Process(K)": "8/B",
+        "Science(M)": "19/C",
+        "Debug(O)": "20/C"
+      }
+    },
+    {
+      "rank": 13,
+      "model_name": "GLM-5.3 (max)",
+      "canonical_id": "glm-5.3",
+      "provider": "Zhipu AI",
+      "score": 15.64,
+      "metrics": {
+        "tasks_passed": 5,
+        "scaffold": "Claude Code",
+        "eval_cost_usd": 116.61,
+        "Simple Model(H)": "8/B+",
+        "Animation(J)": "20/C+",
+        "Data Process(K)": "30/D",
+        "Metal(L)": "24/D",
+        "Science(M)": "Failed"
+      }
+    },
+    {
+      "rank": 14,
+      "model_name": "Grok 4.7 (high)",
+      "canonical_id": "grok-4.7",
+      "provider": "xAI",
+      "score": 14.14,
+      "metrics": {
+        "tasks_passed": 3,
+        "scaffold": "Grok Build",
+        "eval_cost_usd": 32.79,
+        "Simple Model(H)": "8/B",
+        "Animation(J)": "14/C+",
+        "Data Process(K)": "12/C+"
+      }
+    },
+    {
+      "rank": 15,
+      "model_name": "Step 5 (max)",
+      "canonical_id": "step-5",
+      "provider": "StepFun",
+      "score": 13.24,
+      "metrics": {
+        "tasks_passed": 3,
+        "scaffold": "Claude Code",
+        "eval_cost_usd": 14.44,
+        "Simple Model(H)": "8/B",
+        "Animation(J)": "23/C",
+        "Science(M)": "20/C",
+        "Debug(O)": "Failed"
+      }
+    },
+    {
+      "rank": 16,
+      "model_name": "Hy4 flash (high)",
+      "canonical_id": "hy4-flash",
+      "provider": "Tencent",
+      "score": 11.77,
+      "metrics": {
+        "tasks_passed": 3,
+        "scaffold": "Claude Code",
+        "eval_cost_usd": 0.52,
+        "Simple Model(H)": "8/B",
+        "Animation(J)": "22/C",
+        "Science(M)": "21/C",
+        "Debug(O)": "Failed"
+      }
+    },
+    {
+      "rank": 17,
+      "model_name": "Hy4 preview (high)",
+      "canonical_id": "hy4",
+      "provider": "Tencent",
+      "score": 10.67,
+      "metrics": {
+        "tasks_passed": 3,
+        "scaffold": "Claude Code",
+        "eval_cost_usd": 11.23,
+        "Simple Model(H)": "12/B",
+        "Animation(J)": "18/C+",
+        "Data Process(K)": "20/D",
+        "Metal(L)": "Failed"
+      }
+    },
+    {
+      "rank": 18,
+      "model_name": "Qwen3.8-Max-0902 (xhigh)",
+      "canonical_id": "qwen3.8-max",
+      "provider": "Alibaba / Qwen",
+      "score": 10.51,
+      "metrics": {
+        "tasks_passed": 4,
+        "scaffold": "Claude Code",
+        "eval_cost_usd": 102.92,
+        "Simple Model(H)": "8/B",
+        "Animation(J)": "21/C",
+        "Data Process(K)": "13/D",
+        "Science(M)": "26/D"
+      }
+    },
+    {
+      "rank": 19,
+      "model_name": "Step 5 Preview",
+      "canonical_id": "step-5",
+      "provider": "StepFun",
+      "score": 8.64,
+      "metrics": {
+        "tasks_passed": 2,
+        "scaffold": "Claude Code",
+        "eval_cost_usd": 12.81,
+        "Simple Model(H)": "8/B",
+        "Animation(J)": "Failed",
+        "Debug(O)": "20/C"
+      }
+    },
+    {
+      "rank": 20,
+      "model_name": "MiMo-V2.6-Pro (high)",
+      "canonical_id": "mimo-v2.6-pro",
+      "provider": "Xiaomi",
+      "score": 8.62,
+      "metrics": {
+        "tasks_passed": 2,
+        "scaffold": "Claude Code",
+        "eval_cost_usd": 2.59,
+        "Simple Model(H)": "16/C",
+        "Animation(J)": "14/B",
+        "Data Process(K)": "Failed",
+        "Science(M)": "Failed"
+      }
+    },
+    {
+      "rank": 21,
+      "model_name": "Haiku 5.5 (xhigh)",
+      "canonical_id": "claude-haiku-5.5",
+      "provider": "Anthropic",
+      "score": 7.4,
+      "metrics": {
+        "tasks_passed": 2,
+        "scaffold": "Claude Code",
+        "eval_cost_usd": 4.0,
+        "Simple Model(H)": "14/B",
+        "Animation(J)": "Failed",
+        "Data Process(K)": "28/D+"
+      }
+    },
+    {
+      "rank": 22,
+      "model_name": "Seed-2.1-Pro 0915 (high)",
+      "canonical_id": "seed-2.1-pro",
+      "provider": "ByteDance",
+      "score": 6.3,
+      "metrics": {
+        "tasks_passed": 2,
+        "scaffold": "Claude Code",
+        "eval_cost_usd": 13.83,
+        "Simple Model(H)": "11/B",
+        "Animation(J)": "Failed",
+        "Data Process(K)": "30/D"
+      }
+    },
+    {
+      "rank": 23,
+      "model_name": "ERNIE-5.5-Flash-Preview (high)",
+      "canonical_id": "ernie-5.5-flash",
+      "provider": "Baidu",
+      "score": 5.48,
+      "metrics": {
+        "tasks_passed": 1,
+        "scaffold": "Claude Code",
+        "eval_cost_usd": 1.03,
+        "Simple Model(H)": "8/B",
+        "Animation(J)": "Failed"
+      }
+    },
+    {
+      "rank": 24,
+      "model_name": "GLM-5.3-Flash (max)",
+      "canonical_id": "glm-5.3-flash",
+      "provider": "Zhipu AI",
+      "score": 5.48,
+      "metrics": {
+        "tasks_passed": 1,
+        "scaffold": "Claude Code",
+        "eval_cost_usd": 0.63,
+        "Simple Model(H)": "9/B",
+        "Animation(J)": "Failed"
+      }
+    },
+    {
+      "rank": 25,
+      "model_name": "MiniMax-M3.1-Flash (max)",
+      "canonical_id": "minimax-m3.1-flash",
+      "provider": "MiniMax",
+      "score": 3.2,
+      "metrics": {
+        "tasks_passed": 1,
+        "scaffold": "Claude Code",
+        "eval_cost_usd": 0.57,
+        "Simple Model(H)": "15/C",
+        "Animation(J)": "Failed",
+        "Rust App(N)": "Failed"
+      }
+    },
+    {
+      "rank": 26,
+      "model_name": "Muse Spark 1.2 (xhigh)",
+      "canonical_id": "muse-spark-1.2",
+      "provider": "Meta",
+      "score": 3.1,
+      "metrics": {
+        "tasks_passed": 1,
+        "scaffold": "Claude Code",
+        "eval_cost_usd": 2.29,
+        "Simple Model(H)": "26/C",
+        "Animation(J)": "Failed"
+      }
+    },
+    {
+      "rank": 27,
+      "model_name": "GPT-5.6 Luna (max)",
+      "canonical_id": "gpt-5.6-luna",
+      "provider": "OpenAI",
+      "score": 3.09,
+      "metrics": {
+        "tasks_passed": 1,
+        "scaffold": "Codex",
+        "eval_cost_usd": 0.55,
+        "Simple Model(H)": "27/C",
+        "Animation(J)": "Failed"
+      }
+    }
+  ],
+  "include_in_composite": true,
+  "pillar": "private_rolling"
+}

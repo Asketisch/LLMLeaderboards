@@ -1,0 +1,56 @@
+{
+  "provider_patterns": [
+    { "provider": "OpenAI", "patterns": ["gpt-", "o1", "o3", "o4", "chatgpt-"] },
+    { "provider": "Anthropic", "patterns": ["claude-", "opus-", "sonnet-", "haiku-", "fable-", "mythos-"] },
+    { "provider": "Google", "patterns": ["gemini-", "gemma-", "palm-"] },
+    { "provider": "DeepSeek", "patterns": ["deepseek"] },
+    { "provider": "Alibaba / Qwen", "patterns": ["qwen", "qwq-", "qvq-"] },
+    { "provider": "Meta", "patterns": ["llama-", "meta-llama", "muse-", "code-llama"] },
+    { "provider": "xAI", "patterns": ["grok-"] },
+    { "provider": "Mistral", "patterns": ["mistral", "mixtral-", "codestral-", "pixtral-", "devstral", "magistral", "ministral-"] },
+    { "provider": "Zhipu AI", "patterns": ["glm-", "chatglm", "cogvlm"] },
+    { "provider": "Moonshot AI", "patterns": ["kimi-", "moonshot-"] },
+    { "provider": "ByteDance", "patterns": ["doubao-", "seed-", "seed2", "dola-seed"] },
+    { "provider": "Baidu", "patterns": ["ernie-"] },
+    { "provider": "MiniMax", "patterns": ["minimax"] },
+    { "provider": "01.AI", "patterns": ["yi-"] },
+    { "provider": "StepFun", "patterns": ["step-"] },
+    { "provider": "Cohere", "patterns": ["command-r", "command-a", "aya-"] },
+    { "provider": "Tencent", "patterns": ["hunyuan", "hy3", "hy4"] },
+    { "provider": "Xiaomi", "patterns": ["mimo-"] },
+    { "provider": "NVIDIA", "patterns": ["nemotron", "nvila"] },
+    { "provider": "Amazon", "patterns": ["amazon-", "ergo"] },
+    { "provider": "Thinking Machines", "patterns": ["inkling"] },
+    { "provider": "Ant Group", "patterns": ["ling-", "ring-"] },
+    { "provider": "Meituan", "patterns": ["longcat"] },
+    { "provider": "Huawei", "patterns": ["openpangu", "pangu-"] },
+    { "provider": "iFlytek", "patterns": ["spark-"] },
+    { "provider": "Dots Studio", "patterns": ["dots3", "dots-"] },
+    { "provider": "SenseTime", "patterns": ["sensenova"] }
+  ],
+  "exact_aliases": {
+    "chatgpt-4o-latest": "gpt-4o",
+    "chatgpt-4o": "gpt-4o",
+    "meta-llama-3.1-405b-instruct-turbo": "llama-3.1-405b-instruct",
+    "muse-wonder": "muse-wonder-1.0",
+    "muse-wonder-full": "muse-wonder-1.0",
+    "ergo": "amazon-ergo",
+    "ergo-1.0": "amazon-ergo",
+    "mistral-large-4.0": "mistral-large-4"
+  },
+  "prefix_rewrites": {
+    "opus-": "claude-opus-",
+    "sonnet-": "claude-sonnet-",
+    "haiku-": "claude-haiku-",
+    "fable-": "claude-fable-",
+    "mythos-": "claude-mythos-",
+    "seed2.": "seed-2.",
+    "qwen-3.": "qwen3.",
+    "qwen-4": "qwen4"
+  },
+  "strip_suffixes": [
+    "-preview",
+    "-latest",
+    "-exp"
+  ]
+}

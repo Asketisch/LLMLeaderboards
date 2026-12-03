@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "rank_hle",
+  "name": "Humanity's Last Exam & Frontier Specs",
+  "name_zh": "HLE 终极考试与硬核学科榜",
+  "category": "reasoning",
+  "metric_name": "HLE Score",
+  "metric_unit": "percent",
+  "higher_is_better": true,
+  "upstream_url": "https://llmleaderboard.com/",
+  "dataset_url": "https://llmleaderboard.com/api/benchmarks/hle?type=all",
+  "license_note": "HLE reports compiled by Rank; third-party source terms also apply · Rank Data Reuse v1.0",
+  "published_at": "2026-11-19T19:30:08.259Z",
+  "fetched_at": "2026-12-03T09:59:55+00:00",
+  "status": "ok",
+  "row_count": 20,
+  "entries": [
+    {
+      "rank": 1,
+      "model_name": "Claude Fable 5.2",
+      "canonical_id": "claude-fable-5.2",
+      "provider": "Anthropic",
+      "score": 74.28,
+      "metrics": {
+        "HLE": 74.28,
+        "input_usd_1m": 16.0,
+        "output_usd_1m": 80.0,
+        "AutomationBench 1.0.6": 51.4,
+        "GDPval-AA v2.1": 1831.33
+      }
+    },
+    {
+      "rank": 2,
+      "model_name": "Kimi K3.1 Pro",
+      "canonical_id": "kimi-k3.1-pro",
+      "provider": "Moonshot AI",
+      "score": 70.0,
+      "metrics": {
+        "HLE": 70.0,
+        "input_usd_1m": 2.0,
+        "output_usd_1m": 10.0,
+        "tokens_per_sec": 31.249,
+        "GDPval-AA v2.1": 1858.05
+      }
+    },
+    {
+      "rank": 3,
+      "model_name": "Claude Opus 5.5",
+      "canonical_id": "claude-opus-5.5",
+      "provider": "Anthropic",
+      "score": 67.7,
+      "metrics": {
+        "HLE": 67.7,
+        "input_usd_1m": 4.0,
+        "output_usd_1m": 20.0,
+        "tokens_per_sec": 97.19,
+        "Terminal-Bench 4.0": 64.8,
+        "AutomationBench 1.0.6": 42.47,
+        "GDPval-AA v2.1": 1866.27
+      }
+    },
+    {
+      "rank": 4,
+      "model_name": "Claude Fable 5.1",
+      "canonical_id": "claude-fable-5.1",
+      "provider": "Anthropic",
+      "score": 65.6,
+      "metrics": {
+        "HLE": 65.6,
+        "input_usd_1m": 10.0,
+        "output_usd_1m": 50.0,
+        "tokens_per_sec": 69.417,
+        "Terminal-Bench 4.0": 57.9,
+        "GDPval-AA v2.1": 1763.29
+      }
+    },
+    {
+      "rank": 5,
+      "model_name": "Claude Mythos Preview",
+      "canonical_id": "claude-mythos",
+      "provider": "Anthropic",
+      "score": 64.7,
+      "metrics": {
+        "HLE": 64.7,
+        "input_usd_1m": 25.0,
+        "output_usd_1m": 125.0
+      }
+    },
+    {
+      "rank": 6,
+      "model_name": "Claude Mythos 5",
+      "canonical_id": "claude-mythos-5",
+      "provider": "Anthropic",
+      "score": 64.5,
+      "metrics": {
+        "HLE": 64.5,
+        "input_usd_1m": 10.0,
+        "output_usd_1m": 50.0
+      }
+    },
+    {
+      "rank": 7,
+      "model_name": "Claude Sonnet 5.5",
+      "canonical_id": "claude-sonnet-5.5",
+      "provider": "Anthropic",
+      "score": 64.5,
+      "metrics": {
+        "HLE": 64.5,
+        "input_usd_1m": 2.0,
+        "output_usd_1m": 10.0,
+        "tokens_per_sec": 141.843,
+        "Terminal-Bench 4.0": 61.8,
+        "AutomationBench 1.0.6": 44.75,
+        "GDPval-AA v2.1": 1837.82
+      }
+    },
+    {
+      "rank": 8,
+      "model_name": "GPT-5.6 Sol",
+      "canonical_id": "gpt-5.6-sol",
+      "provider": "OpenAI",
+      "score": 64.5,
+      "metrics": {
+        "HLE": 64.5,
+        "input_usd_1m": 4.0,
+        "output_usd_1m": 20.0,
+        "tokens_per_sec": 120.006,
+        "GPQA Diamond": 94.14,
+        "DeepSWE v1.1": 73.0,
+        "BrowseComp": 90.4
+      }
+    },
+    {
+      "rank": 9,
+      "model_name": "DeepSeek V4.1 Flash",
+      "canonical_id": "deepseek-v4.1-flash",
+      "provider": "DeepSeek",
+      "score": 63.9,
+      "metrics": {
+        "HLE": 63.9,
+        "input_usd_1m": 0.3,
+        "output_usd_1m": 1.2,
+        "tokens_per_sec": 244.981
+      }
+    },
+    {
+      "rank": 10,
+      "model_name": "Claude Fable 5",
+      "canonical_id": "claude-fable-5",
+      "provider": "Anthropic",
+      "score": 63.8,
+      "metrics": {
+        "HLE": 63.8,
+        "input_usd_1m": 10.0,
+        "output_usd_1m": 50.0,
+        "tokens_per_sec": 68.168,
+        "DeepSWE v1.1": 70.0,
+        "BrowseComp": 87.4
+      }
+    },
+    {
+      "rank": 11,
+      "model_name": "Claude Opus 5",
+      "canonical_id": "claude-opus-5",
+      "provider": "Anthropic",
+      "score": 63.6,
+      "metrics": {
+        "HLE": 63.6,
+        "input_usd_1m": 5.0,
+        "output_usd_1m": 25.0,
+        "tokens_per_sec": 56.473,
+        "DeepSWE v1.1": 74.0,
+        "BrowseComp": 90.8
+      }
+    },
+    {
+      "rank": 12,
+      "model_name": "GLM-5.3",
+      "canonical_id": "glm-5.3",
+      "provider": "Zhipu AI",
+      "score": 62.5,
+      "metrics": {
+        "HLE": 62.5,
+        "input_usd_1m": 1.4,
+        "output_usd_1m": 4.4,
+        "tokens_per_sec": 106.426
+      }
+    },
+    {
+      "rank": 13,
+      "model_name": "Muse Spark 1.1",
+      "canonical_id": "muse-spark-1.1",
+      "provider": "Meta",
+      "score": 62.1,
+      "metrics": {
+        "HLE": 62.1,
+        "input_usd_1m": 1.25,
+        "output_usd_1m": 4.25,
+        "tokens_per_sec": 294.835
+      }
+    },
+    {
+      "rank": 14,
+      "model_name": "DeepSeek V4 Pro 0813",
+      "canonical_id": "deepseek-v4-pro",
+      "provider": "DeepSeek",
+      "score": 60.0,
+      "metrics": {
+        "HLE": 60.0
+      }
+    },
+    {
+      "rank": 15,
+      "model_name": "Kimi K3",
+      "canonical_id": "kimi-k3",
+      "provider": "Moonshot AI",
+      "score": 59.8,
+      "metrics": {
+        "HLE": 59.8,
+        "input_usd_1m": 3.0,
+        "output_usd_1m": 15.0,
+        "tokens_per_sec": 216.139
+      }
+    },
+    {
+      "rank": 16,
+      "model_name": "GPT-5.4 Pro",
+      "canonical_id": "gpt-5.4-pro",
+      "provider": "OpenAI",
+      "score": 58.7,
+      "metrics": {
+        "HLE": 58.7,
+        "input_usd_1m": 30.0,
+        "output_usd_1m": 180.0
+      }
+    },
+    {
+      "rank": 17,
+      "model_name": "Muse Spark",
+      "canonical_id": "muse-spark",
+      "provider": "Meta",
+      "score": 58.0,
+      "metrics": {
+        "HLE": 58.0
+      }
+    },
+    {
+      "rank": 18,
+      "model_name": "Claude Opus 4.8",
+      "canonical_id": "claude-opus-4.8",
+      "provider": "Anthropic",
+      "score": 57.9,
+      "metrics": {
+        "HLE": 57.9,
+        "input_usd_1m": 5.0,
+        "output_usd_1m": 25.0,
+        "tokens_per_sec": 70.462
+      }
+    },
+    {
+      "rank": 19,
+      "model_name": "Claude Haiku 5.5",
+      "canonical_id": "claude-haiku-5.5",
+      "provider": "Anthropic",
+      "score": 57.4,
+      "metrics": {
+        "HLE": 57.4,
+        "input_usd_1m": 0.5,
+        "output_usd_1m": 2.5
+      }
+    },
+    {
+      "rank": 20,
+      "model_name": "Claude Sonnet 5",
+      "canonical_id": "claude-sonnet-5",
+      "provider": "Anthropic",
+      "score": 57.4,
+      "metrics": {
+        "HLE": 57.4,
+        "input_usd_1m": 2.0,
+        "output_usd_1m": 10.0,
+        "tokens_per_sec": 82.708
+      }
+    }
+  ],
+  "include_in_composite": true,
+  "pillar": "frontier_exam"
+}

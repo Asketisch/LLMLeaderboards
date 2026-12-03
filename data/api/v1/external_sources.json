@@ -1,0 +1,26 @@
+{
+  "schema_version": "2.0.0",
+  "generated_at": "2026-12-03T10:03:58+00:00",
+  "external_leaderboards": [
+    {
+      "id": "llm_stats",
+      "name": "LLM-Stats (ZeroEval)",
+      "name_zh": "LLM-Stats 模型参数与价格目录",
+      "upstream_url": "https://llm-stats.com/",
+      "policy_url": "https://llm-stats.com/developer",
+      "redistributable": false,
+      "reason": "Skipped (0 requests): Benchmarks overlap with HLE/GPQA/SWE-bench, and developer terms prohibit dataset redistribution without a commercial contract.",
+      "reason_zh": "已剔除采集（0 请求）：评测维度与上述一手源高度重叠，且官方协议禁止未签商业合同公开再分发数据集。"
+    },
+    {
+      "id": "aihot_news",
+      "name": "AIHOT Model Leaderboard",
+      "name_zh": "AIHOT 大模型综合榜",
+      "upstream_url": "https://aihot.news/leaderboard",
+      "policy_url": "https://aihot.news/en/leaderboard",
+      "redistributable": false,
+      "reason": "Skipped (0 requests): 100% secondary composite of LMArena, Artificial Analysis, Vals AI, and Epoch AI with no public JSON API.",
+      "reason_zh": "已剔除采集（0 请求）：底层分完全由 Arena、AA、Vals AI 等二次加权生成，与本站一手源 100% 重叠且无开放 JSON 接口。"
+    }
+  ]
+}

@@ -1,0 +1,748 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "llm2014_logic",
+  "name": "LLM2014 Private Logic",
+  "name_zh": "LLM2014 私有题库逻辑榜",
+  "category": "reasoning",
+  "metric_name": "Median Score",
+  "metric_unit": "points",
+  "higher_is_better": true,
+  "upstream_url": "https://llm2014.github.io/llm_benchmark",
+  "dataset_url": "https://llm2014.github.io/llm_benchmark/data/logic/2026-12.csv",
+  "license_note": "Primary source · Private rolling anti-contamination logic benchmark (attribution preserved)",
+  "published_at": "2026-12",
+  "fetched_at": "2026-12-03T09:59:52+00:00",
+  "status": "ok",
+  "row_count": 43,
+  "entries": [
+    {
+      "rank": 1,
+      "model_name": "GPT-6 Astra (xhigh)",
+      "canonical_id": "gpt-6-astra",
+      "provider": "OpenAI",
+      "score": 85.15,
+      "metrics": {
+        "极限分数": 88.53,
+        "中位分数": 85.15,
+        "中位差距": 3.82,
+        "平均耗时(秒)": 425.0,
+        "Token": 13011.0,
+        "测试成本(元)": 122.04,
+        "价格(元/百万)": 335.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 2,
+      "model_name": "GPT-6.2 Sol (xhigh)",
+      "canonical_id": "gpt-6.2-sol",
+      "provider": "OpenAI",
+      "score": 72.24,
+      "metrics": {
+        "极限分数": 83.7,
+        "中位分数": 72.24,
+        "中位差距": 13.69,
+        "平均耗时(秒)": 220.0,
+        "Token": 12689.0,
+        "测试成本(元)": 23.8,
+        "价格(元/百万)": 67.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 3,
+      "model_name": "Opus 5.5 (xhigh ~Estimated)",
+      "canonical_id": "claude-opus-5.5",
+      "provider": "Anthropic",
+      "score": 66.46,
+      "metrics": {
+        "极限分数": 70.61,
+        "中位分数": 66.46,
+        "中位差距": 5.88,
+        "平均耗时(秒)": 332.0,
+        "Token": 32770.0,
+        "测试成本(元)": 122.95,
+        "价格(元/百万)": 134.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 4,
+      "model_name": "Gemini 4 Carbon (high)",
+      "canonical_id": "gemini-4-carbon",
+      "provider": "Google",
+      "score": 66.35,
+      "metrics": {
+        "极限分数": 75.91,
+        "中位分数": 66.35,
+        "中位差距": 12.59,
+        "平均耗时(秒)": 1127.0,
+        "Token": 55696.0,
+        "测试成本(元)": 208.97,
+        "价格(元/百万)": 134.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 5,
+      "model_name": "Gemini 4 Argon (high)",
+      "canonical_id": "gemini-4-argon",
+      "provider": "Google",
+      "score": 62.35,
+      "metrics": {
+        "极限分数": 65.8,
+        "中位分数": 62.35,
+        "中位差距": 5.24,
+        "平均耗时(秒)": 536.0,
+        "Token": 23396.0,
+        "测试成本(元)": 43.89,
+        "价格(元/百万)": 67.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 6,
+      "model_name": "Fable 5.1 (xhigh ~Estimated)",
+      "canonical_id": "claude-fable-5.1",
+      "provider": "Anthropic",
+      "score": 60.24,
+      "metrics": {
+        "极限分数": 65.72,
+        "中位分数": 60.24,
+        "中位差距": 8.34,
+        "平均耗时(秒)": 475.0,
+        "Token": 36688.0,
+        "测试成本(元)": 344.13,
+        "价格(元/百万)": 335.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 7,
+      "model_name": "Opus 5.5 (xhigh w/ refuse)",
+      "canonical_id": "claude-opus-5.5",
+      "provider": "Anthropic",
+      "score": 58.97,
+      "metrics": {
+        "极限分数": 63.12,
+        "中位分数": 58.97,
+        "中位差距": 6.57,
+        "平均耗时(秒)": 332.0,
+        "Token": 32770.0,
+        "测试成本(元)": 122.95,
+        "价格(元/百万)": 134.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 8,
+      "model_name": "Gemini 4 Hydrogen (high)",
+      "canonical_id": "gemini-4-hydrogen",
+      "provider": "Google",
+      "score": 54.64,
+      "metrics": {
+        "极限分数": 65.21,
+        "中位分数": 54.64,
+        "中位差距": 16.21,
+        "平均耗时(秒)": 482.0,
+        "Token": 48208.0,
+        "测试成本(元)": 67.83,
+        "价格(元/百万)": 50.25,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 9,
+      "model_name": "Kimi-K3.1-Pro (max)",
+      "canonical_id": "kimi-k3.1-pro",
+      "provider": "Moonshot AI",
+      "score": 52.62,
+      "metrics": {
+        "极限分数": 64.65,
+        "中位分数": 52.62,
+        "中位差距": 18.61,
+        "平均耗时(秒)": 1339.0,
+        "Token": 50609.0,
+        "测试成本(元)": 96.36,
+        "价格(元/百万)": 68.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 10,
+      "model_name": "Fable 5.1 (xhigh w/ refuse)",
+      "canonical_id": "claude-fable-5.1",
+      "provider": "Anthropic",
+      "score": 52.03,
+      "metrics": {
+        "极限分数": 57.51,
+        "中位分数": 52.03,
+        "中位差距": 9.53,
+        "平均耗时(秒)": 475.0,
+        "Token": 36688.0,
+        "测试成本(元)": 344.13,
+        "价格(元/百万)": 335.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 11,
+      "model_name": "Muse Wonder 1.0 (xhigh)",
+      "canonical_id": "muse-wonder-1.0",
+      "provider": "Meta",
+      "score": 50.63,
+      "metrics": {
+        "极限分数": 57.21,
+        "中位分数": 50.63,
+        "中位差距": 11.5,
+        "平均耗时(秒)": 643.0,
+        "Token": 52689.0,
+        "测试成本(元)": 197.69,
+        "价格(元/百万)": 134.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 12,
+      "model_name": "DeepSeek V4.1 Flash 1017 (max)",
+      "canonical_id": "deepseek-v4.1-flash",
+      "provider": "DeepSeek",
+      "score": 49.07,
+      "metrics": {
+        "极限分数": 55.79,
+        "中位分数": 49.07,
+        "中位差距": 12.05,
+        "平均耗时(秒)": 638.0,
+        "Token": 74789.0,
+        "测试成本(元)": 16.75,
+        "价格(元/百万)": 8.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 13,
+      "model_name": "Sonnet 5.5 (xhigh)",
+      "canonical_id": "claude-sonnet-5.5",
+      "provider": "Anthropic",
+      "score": 47.77,
+      "metrics": {
+        "极限分数": 52.89,
+        "中位分数": 47.77,
+        "中位差距": 9.68,
+        "平均耗时(秒)": 374.0,
+        "Token": 40845.0,
+        "测试成本(元)": 76.63,
+        "价格(元/百万)": 67.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 14,
+      "model_name": "Qwen4-Max (xhigh)",
+      "canonical_id": "qwen4-max",
+      "provider": "Alibaba / Qwen",
+      "score": 47.04,
+      "metrics": {
+        "极限分数": 54.76,
+        "中位分数": 47.04,
+        "中位差距": 14.1,
+        "平均耗时(秒)": 1467.0,
+        "Token": 73788.0,
+        "测试成本(元)": 61.98,
+        "价格(元/百万)": 30.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 15,
+      "model_name": "Opus 5.5 (low)",
+      "canonical_id": "claude-opus-5.5",
+      "provider": "Anthropic",
+      "score": 46.03,
+      "metrics": {
+        "极限分数": 52.53,
+        "中位分数": 46.03,
+        "中位差距": 12.37,
+        "平均耗时(秒)": 89.0,
+        "Token": 6920.0,
+        "测试成本(元)": 25.96,
+        "价格(元/百万)": 134.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 16,
+      "model_name": "GLM-5.4 (max)",
+      "canonical_id": "glm-5.4",
+      "provider": "Zhipu AI",
+      "score": 45.7,
+      "metrics": {
+        "极限分数": 58.47,
+        "中位分数": 45.7,
+        "中位差距": 21.84,
+        "平均耗时(秒)": 721.0,
+        "Token": 48068.0,
+        "测试成本(元)": 37.69,
+        "价格(元/百万)": 28.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 17,
+      "model_name": "Grok 4.7 (xhigh)",
+      "canonical_id": "grok-4.7",
+      "provider": "xAI",
+      "score": 44.7,
+      "metrics": {
+        "极限分数": 56.2,
+        "中位分数": 44.7,
+        "中位差距": 20.46,
+        "平均耗时(秒)": 1655.0,
+        "Token": 81284.0,
+        "测试成本(元)": 73.19,
+        "价格(元/百万)": 32.16,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 18,
+      "model_name": "MiniMax-M3.1-Flash (max)",
+      "canonical_id": "minimax-m3.1-flash",
+      "provider": "MiniMax",
+      "score": 41.07,
+      "metrics": {
+        "极限分数": 51.65,
+        "中位分数": 41.07,
+        "中位差距": 20.48,
+        "平均耗时(秒)": 916.0,
+        "Token": 58058.0,
+        "测试成本(元)": 6.5,
+        "价格(元/百万)": 4.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 19,
+      "model_name": "Seed-2.1-pro 0915 (high)",
+      "canonical_id": "seed-2.1-pro",
+      "provider": "ByteDance",
+      "score": 40.39,
+      "metrics": {
+        "极限分数": 51.87,
+        "中位分数": 40.39,
+        "中位差距": 22.13,
+        "平均耗时(秒)": 1446.0,
+        "Token": 41641.0,
+        "测试成本(元)": 34.98,
+        "价格(元/百万)": 30.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 20,
+      "model_name": "Muse Ember (xhigh)",
+      "canonical_id": "muse-ember",
+      "provider": "Meta",
+      "score": 38.71,
+      "metrics": {
+        "极限分数": 51.51,
+        "中位分数": 38.71,
+        "中位差距": 24.85,
+        "平均耗时(秒)": 130.0,
+        "Token": 67097.0,
+        "测试成本(元)": 6.29,
+        "价格(元/百万)": 3.35,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 21,
+      "model_name": "Amazon Ergo (max)",
+      "canonical_id": "amazon-ergo",
+      "provider": "Amazon",
+      "score": 38.54,
+      "metrics": {
+        "极限分数": 47.88,
+        "中位分数": 38.54,
+        "中位差距": 19.51,
+        "平均耗时(秒)": 232.0,
+        "Token": 56215.0,
+        "测试成本(元)": 31.64,
+        "价格(元/百万)": 20.1,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 22,
+      "model_name": "GLM-5.3 (max)",
+      "canonical_id": "glm-5.3",
+      "provider": "Zhipu AI",
+      "score": 36.54,
+      "metrics": {
+        "极限分数": 49.14,
+        "中位分数": 36.54,
+        "中位差距": 25.64,
+        "平均耗时(秒)": 1989.0,
+        "Token": 68468.0,
+        "测试成本(元)": 53.68,
+        "价格(元/百万)": 28.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 23,
+      "model_name": "DeepSeek V4 Pro 0813 (max)",
+      "canonical_id": "deepseek-v4-pro",
+      "provider": "DeepSeek",
+      "score": 36.38,
+      "metrics": {
+        "极限分数": 45.38,
+        "中位分数": 36.38,
+        "中位差距": 19.83,
+        "平均耗时(秒)": 1816.0,
+        "Token": 60891.0,
+        "测试成本(元)": 46.03,
+        "价格(元/百万)": 27.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 24,
+      "model_name": "DeepSeek V4.1 Flash 1017 (low)",
+      "canonical_id": "deepseek-v4.1-flash",
+      "provider": "DeepSeek",
+      "score": 36.08,
+      "metrics": {
+        "极限分数": 53.84,
+        "中位分数": 36.08,
+        "中位差距": 32.99,
+        "平均耗时(秒)": 496.0,
+        "Token": 38936.0,
+        "测试成本(元)": 8.72,
+        "价格(元/百万)": 8.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 25,
+      "model_name": "Step 5 (max)",
+      "canonical_id": "step-5",
+      "provider": "StepFun",
+      "score": 34.1,
+      "metrics": {
+        "极限分数": 47.95,
+        "中位分数": 34.1,
+        "中位差距": 28.88,
+        "平均耗时(秒)": 365.0,
+        "Token": 36895.0,
+        "测试成本(元)": 20.66,
+        "价格(元/百万)": 20.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 26,
+      "model_name": "Step 5 Preview",
+      "canonical_id": "step-5",
+      "provider": "StepFun",
+      "score": 33.98,
+      "metrics": {
+        "极限分数": 47.77,
+        "中位分数": 33.98,
+        "中位差距": 28.87,
+        "平均耗时(秒)": 1311.0,
+        "Token": 54620.0,
+        "测试成本(元)": 30.59,
+        "价格(元/百万)": 20.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 27,
+      "model_name": "GLM-5.3-Flash (max)",
+      "canonical_id": "glm-5.3-flash",
+      "provider": "Zhipu AI",
+      "score": 33.91,
+      "metrics": {
+        "极限分数": 44.61,
+        "中位分数": 33.91,
+        "中位差距": 23.99,
+        "平均耗时(秒)": 1667.0,
+        "Token": 51730.0,
+        "测试成本(元)": 4.06,
+        "价格(元/百万)": 2.8,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 28,
+      "model_name": "Qwen3.8-Flash (xhigh)",
+      "canonical_id": "qwen3.8-flash",
+      "provider": "Alibaba / Qwen",
+      "score": 29.21,
+      "metrics": {
+        "极限分数": 41.55,
+        "中位分数": 29.21,
+        "中位差距": 29.7,
+        "平均耗时(秒)": 1035.0,
+        "Token": 66106.0,
+        "测试成本(元)": 5.0,
+        "价格(元/百万)": 2.7,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 29,
+      "model_name": "Kimi-K3.1-Pro (low)",
+      "canonical_id": "kimi-k3.1-pro",
+      "provider": "Moonshot AI",
+      "score": 26.04,
+      "metrics": {
+        "极限分数": 34.01,
+        "中位分数": 26.04,
+        "中位差距": 23.43,
+        "平均耗时(秒)": 425.0,
+        "Token": 11511.0,
+        "测试成本(元)": 21.92,
+        "价格(元/百万)": 68.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 30,
+      "model_name": "Haiku 5.5 (xhigh)",
+      "canonical_id": "claude-haiku-5.5",
+      "provider": "Anthropic",
+      "score": 24.67,
+      "metrics": {
+        "极限分数": 32.9,
+        "中位分数": 24.67,
+        "中位差距": 25.02,
+        "平均耗时(秒)": 319.0,
+        "Token": 57330.0,
+        "测试成本(元)": 5.38,
+        "价格(元/百万)": 3.35,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 31,
+      "model_name": "GLM-5.4 (low)",
+      "canonical_id": "glm-5.4",
+      "provider": "Zhipu AI",
+      "score": 24.2,
+      "metrics": {
+        "极限分数": 33.81,
+        "中位分数": 24.2,
+        "中位差距": 28.42,
+        "平均耗时(秒)": 186.0,
+        "Token": 15161.0,
+        "测试成本(元)": 11.89,
+        "价格(元/百万)": 28.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 32,
+      "model_name": "Qwen3.8-27B (xhigh)",
+      "canonical_id": "qwen3.8-27b",
+      "provider": "Alibaba / Qwen",
+      "score": 23.67,
+      "metrics": {
+        "极限分数": 34.08,
+        "中位分数": 23.67,
+        "中位差距": 30.55,
+        "平均耗时(秒)": 2284.0,
+        "Token": 74219.0,
+        "测试成本(元)": 24.94,
+        "价格(元/百万)": 12.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 33,
+      "model_name": "ERNIE-5.5-Flash-Preview (max)",
+      "canonical_id": "ernie-5.5-flash",
+      "provider": "Baidu",
+      "score": 21.71,
+      "metrics": {
+        "极限分数": 27.91,
+        "中位分数": 21.71,
+        "中位差距": 22.21,
+        "平均耗时(秒)": 189.0,
+        "Token": 50122.0,
+        "测试成本(元)": 5.61,
+        "价格(元/百万)": 4.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 34,
+      "model_name": "Ling-3.1-flash (xhigh)",
+      "canonical_id": "ling-3.1-flash",
+      "provider": "Ant Group",
+      "score": 21.66,
+      "metrics": {
+        "极限分数": 34.47,
+        "中位分数": 21.66,
+        "中位差距": 37.16,
+        "平均耗时(秒)": 1004.0,
+        "Token": 85688.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 35,
+      "model_name": "Spark X2.6",
+      "canonical_id": "spark-x2.6",
+      "provider": "iFlytek",
+      "score": 21.6,
+      "metrics": {
+        "极限分数": 26.49,
+        "中位分数": 21.6,
+        "中位差距": 18.46,
+        "平均耗时(秒)": 1051.0,
+        "Token": 73205.0,
+        "测试成本(元)": 7.38,
+        "价格(元/百万)": 3.6,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 36,
+      "model_name": "GPT-6 Luna (xhigh)",
+      "canonical_id": "gpt-6-luna",
+      "provider": "OpenAI",
+      "score": 20.04,
+      "metrics": {
+        "极限分数": 29.78,
+        "中位分数": 20.04,
+        "中位差距": 32.71,
+        "平均耗时(秒)": 355.0,
+        "Token": 27925.0,
+        "测试成本(元)": 2.62,
+        "价格(元/百万)": 3.35,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 37,
+      "model_name": "GPT-6.2 Sol (low)",
+      "canonical_id": "gpt-6.2-sol",
+      "provider": "OpenAI",
+      "score": 17.57,
+      "metrics": {
+        "极限分数": 19.37,
+        "中位分数": 17.57,
+        "中位差距": 9.29,
+        "平均耗时(秒)": 24.0,
+        "Token": 1036.0,
+        "测试成本(元)": 1.94,
+        "价格(元/百万)": 67.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 38,
+      "model_name": "LongCat-2.5",
+      "canonical_id": "longcat-2.5",
+      "provider": "Meituan",
+      "score": 13.57,
+      "metrics": {
+        "极限分数": 22.24,
+        "中位分数": 13.57,
+        "中位差距": 38.98,
+        "平均耗时(秒)": 829.0,
+        "Token": 51932.0,
+        "测试成本(元)": 11.63,
+        "价格(元/百万)": 8.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 39,
+      "model_name": "GLM-5.3 (low)",
+      "canonical_id": "glm-5.3",
+      "provider": "Zhipu AI",
+      "score": 7.88,
+      "metrics": {
+        "极限分数": 17.78,
+        "中位分数": 7.88,
+        "中位差距": 55.68,
+        "平均耗时(秒)": 256.0,
+        "Token": 13974.0,
+        "测试成本(元)": 10.96,
+        "价格(元/百万)": 28.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 40,
+      "model_name": "openPangu-2.1-Pro",
+      "canonical_id": "openpangu-2.1-pro",
+      "provider": "Huawei",
+      "score": 6.52,
+      "metrics": {
+        "极限分数": 15.54,
+        "中位分数": 6.52,
+        "中位差距": 58.04,
+        "平均耗时(秒)": 666.0,
+        "Token": 69282.0,
+        "测试成本(元)": 6.21,
+        "价格(元/百万)": 3.2,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 41,
+      "model_name": "Mistral Large 4 (high)",
+      "canonical_id": "mistral-large-4",
+      "provider": "Mistral",
+      "score": 4.37,
+      "metrics": {
+        "极限分数": 11.39,
+        "中位分数": 4.37,
+        "中位差距": 61.63,
+        "平均耗时(秒)": 524.0,
+        "Token": 20311.0,
+        "测试成本(元)": 7.96,
+        "价格(元/百万)": 14.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 42,
+      "model_name": "Dots3-Note Preview",
+      "canonical_id": "dots3-note",
+      "provider": "Dots Studio",
+      "score": 4.2,
+      "metrics": {
+        "极限分数": 8.16,
+        "中位分数": 4.2,
+        "中位差距": 48.53,
+        "平均耗时(秒)": 297.0,
+        "Token": 24048.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 43,
+      "model_name": "openPangu-2.0-Flash",
+      "canonical_id": "openpangu-2.0-flash",
+      "provider": "Huawei",
+      "score": 2.64,
+      "metrics": {
+        "极限分数": 6.38,
+        "中位分数": 2.64,
+        "中位差距": 58.62,
+        "平均耗时(秒)": 684.0,
+        "Token": 27338.0,
+        "测试成本(元)": 1.22,
+        "价格(元/百万)": 1.6,
+        "Think": 1.0
+      }
+    }
+  ],
+  "include_in_composite": true,
+  "pillar": "private_rolling"
+}

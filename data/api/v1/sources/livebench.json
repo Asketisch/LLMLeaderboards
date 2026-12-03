@@ -1,0 +1,709 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "livebench",
+  "name": "LiveBench 2.0",
+  "name_zh": "LiveBench 2.0 客观抗污染榜",
+  "category": "general",
+  "metric_name": "Global Average",
+  "metric_unit": "percent",
+  "higher_is_better": true,
+  "upstream_url": "https://livebench.ai/#/",
+  "dataset_url": "https://livebench.ai/data/20261106/table.csv",
+  "license_note": "Primary source · Official LiveBench 2.0 CSV & Apache-2.0 harness",
+  "published_at": "2026-11-06",
+  "fetched_at": "2026-12-03T09:59:50+00:00",
+  "status": "ok",
+  "row_count": 43,
+  "entries": [
+    {
+      "rank": 1,
+      "model_name": "gemini-4-neon",
+      "canonical_id": "gemini-4-neon",
+      "provider": "Google",
+      "score": 88.4,
+      "metrics": {
+        "Long Agentic": 82.6,
+        "Reasoning": 89.6,
+        "Coding": 89.7,
+        "Browser": 95.6,
+        "Data Analysis": 85.3,
+        "Research": 94.5,
+        "Design": 81.5
+      }
+    },
+    {
+      "rank": 2,
+      "model_name": "gpt-6.2-astra",
+      "canonical_id": "gpt-6.2-astra",
+      "provider": "OpenAI",
+      "score": 86.53,
+      "metrics": {
+        "Long Agentic": 70.8,
+        "Reasoning": 91.6,
+        "Coding": 91.9,
+        "Browser": 93.0,
+        "Data Analysis": 84.1,
+        "Research": 91.5,
+        "Design": 82.8
+      }
+    },
+    {
+      "rank": 3,
+      "model_name": "gpt-6-astra",
+      "canonical_id": "gpt-6-astra",
+      "provider": "OpenAI",
+      "score": 85.69,
+      "metrics": {
+        "Long Agentic": 74.7,
+        "Reasoning": 92.7,
+        "Coding": 87.5,
+        "Browser": 91.3,
+        "Data Analysis": 83.0,
+        "Research": 90.6,
+        "Design": 80.0
+      }
+    },
+    {
+      "rank": 4,
+      "model_name": "claude-fable-5.2",
+      "canonical_id": "claude-fable-5.2",
+      "provider": "Anthropic",
+      "score": 85.56,
+      "metrics": {
+        "Long Agentic": 82.9,
+        "Reasoning": 88.8,
+        "Coding": 79.2,
+        "Browser": 86.9,
+        "Data Analysis": 81.5,
+        "Research": 94.5,
+        "Design": 85.1
+      }
+    },
+    {
+      "rank": 5,
+      "model_name": "claude-fable-5.1",
+      "canonical_id": "claude-fable-5.1",
+      "provider": "Anthropic",
+      "score": 85.11,
+      "metrics": {
+        "Long Agentic": 74.2,
+        "Reasoning": 91.7,
+        "Coding": 89.7,
+        "Browser": 89.8,
+        "Data Analysis": 80.3,
+        "Research": 88.5,
+        "Design": 81.6
+      }
+    },
+    {
+      "rank": 6,
+      "model_name": "claude-opus-5.5",
+      "canonical_id": "claude-opus-5.5",
+      "provider": "Anthropic",
+      "score": 84.71,
+      "metrics": {
+        "Long Agentic": 72.8,
+        "Reasoning": 92.2,
+        "Coding": 87.1,
+        "Browser": 88.4,
+        "Data Analysis": 80.3,
+        "Research": 88.9,
+        "Design": 83.3
+      }
+    },
+    {
+      "rank": 7,
+      "model_name": "gemini-4-carbon",
+      "canonical_id": "gemini-4-carbon",
+      "provider": "Google",
+      "score": 84.66,
+      "metrics": {
+        "Long Agentic": 71.8,
+        "Reasoning": 90.6,
+        "Coding": 91.0,
+        "Browser": 80.0,
+        "Data Analysis": 86.5,
+        "Research": 92.5,
+        "Design": 80.2
+      }
+    },
+    {
+      "rank": 8,
+      "model_name": "gpt-6.1-sol",
+      "canonical_id": "gpt-6.1-sol",
+      "provider": "OpenAI",
+      "score": 83.57,
+      "metrics": {
+        "Long Agentic": 64.7,
+        "Reasoning": 92.6,
+        "Coding": 82.1,
+        "Browser": 93.3,
+        "Data Analysis": 82.7,
+        "Research": 90.0,
+        "Design": 79.6
+      }
+    },
+    {
+      "rank": 9,
+      "model_name": "gpt-6.2-sol",
+      "canonical_id": "gpt-6.2-sol",
+      "provider": "OpenAI",
+      "score": 82.47,
+      "metrics": {
+        "Long Agentic": 63.6,
+        "Reasoning": 90.6,
+        "Coding": 83.7,
+        "Browser": 88.2,
+        "Data Analysis": 81.1,
+        "Research": 90.1,
+        "Design": 80.0
+      }
+    },
+    {
+      "rank": 10,
+      "model_name": "gpt-6.1-terra",
+      "canonical_id": "gpt-6.1-terra",
+      "provider": "OpenAI",
+      "score": 81.06,
+      "metrics": {
+        "Long Agentic": 55.3,
+        "Reasoning": 88.7,
+        "Coding": 89.2,
+        "Browser": 93.1,
+        "Data Analysis": 82.3,
+        "Research": 79.1,
+        "Design": 79.7
+      }
+    },
+    {
+      "rank": 11,
+      "model_name": "gemini-4-argon",
+      "canonical_id": "gemini-4-argon",
+      "provider": "Google",
+      "score": 80.47,
+      "metrics": {
+        "Long Agentic": 58.5,
+        "Reasoning": 95.1,
+        "Coding": 85.7,
+        "Browser": 82.8,
+        "Data Analysis": 85.2,
+        "Research": 86.8,
+        "Design": 69.2
+      }
+    },
+    {
+      "rank": 12,
+      "model_name": "gemini-4-hydrogen",
+      "canonical_id": "gemini-4-hydrogen",
+      "provider": "Google",
+      "score": 79.04,
+      "metrics": {
+        "Long Agentic": 61.8,
+        "Reasoning": 88.6,
+        "Coding": 78.5,
+        "Browser": 77.1,
+        "Data Analysis": 83.2,
+        "Research": 86.8,
+        "Design": 77.3
+      }
+    },
+    {
+      "rank": 13,
+      "model_name": "claude-sonnet-5.5",
+      "canonical_id": "claude-sonnet-5.5",
+      "provider": "Anthropic",
+      "score": 78.49,
+      "metrics": {
+        "Long Agentic": 62.5,
+        "Reasoning": 91.6,
+        "Coding": 77.2,
+        "Browser": 89.3,
+        "Data Analysis": 59.5,
+        "Research": 88.0,
+        "Design": 81.3
+      }
+    },
+    {
+      "rank": 14,
+      "model_name": "qwen4-max",
+      "canonical_id": "qwen4-max",
+      "provider": "Alibaba / Qwen",
+      "score": 76.64,
+      "metrics": {
+        "Long Agentic": 46.6,
+        "Reasoning": 92.2,
+        "Coding": 69.8,
+        "Browser": 80.7,
+        "Data Analysis": 83.4,
+        "Research": 84.7,
+        "Design": 79.1
+      }
+    },
+    {
+      "rank": 15,
+      "model_name": "muse-wonder-1.0",
+      "canonical_id": "muse-wonder-1.0",
+      "provider": "Meta",
+      "score": 73.89,
+      "metrics": {
+        "Long Agentic": 46.2,
+        "Reasoning": 90.6,
+        "Coding": 74.9,
+        "Browser": 60.0,
+        "Data Analysis": 81.6,
+        "Research": 93.0,
+        "Design": 70.9
+      }
+    },
+    {
+      "rank": 16,
+      "model_name": "deepseek-v4.1-flash-1017",
+      "canonical_id": "deepseek-v4.1-flash",
+      "provider": "DeepSeek",
+      "score": 73.34,
+      "metrics": {
+        "Long Agentic": 38.8,
+        "Reasoning": 89.1,
+        "Coding": 80.4,
+        "Browser": 67.2,
+        "Data Analysis": 79.5,
+        "Research": 78.6,
+        "Design": 79.8
+      }
+    },
+    {
+      "rank": 17,
+      "model_name": "kimi-k3.1-pro",
+      "canonical_id": "kimi-k3.1-pro",
+      "provider": "Moonshot AI",
+      "score": 72.63,
+      "metrics": {
+        "Long Agentic": 38.7,
+        "Reasoning": 91.1,
+        "Coding": 67.8,
+        "Browser": 75.9,
+        "Data Analysis": 79.1,
+        "Research": 82.1,
+        "Design": 73.7
+      }
+    },
+    {
+      "rank": 18,
+      "model_name": "gpt-5.6-terra",
+      "canonical_id": "gpt-5.6-terra",
+      "provider": "OpenAI",
+      "score": 71.56,
+      "metrics": {
+        "Long Agentic": 25.9,
+        "Reasoning": 90.6,
+        "Coding": 84.2,
+        "Browser": 70.3,
+        "Data Analysis": 79.3,
+        "Research": 79.7,
+        "Design": 70.9
+      }
+    },
+    {
+      "rank": 19,
+      "model_name": "glm-5.4",
+      "canonical_id": "glm-5.4",
+      "provider": "Zhipu AI",
+      "score": 71.13,
+      "metrics": {
+        "Long Agentic": 41.3,
+        "Reasoning": 85.2,
+        "Coding": 74.5,
+        "Browser": 64.5,
+        "Data Analysis": 72.2,
+        "Research": 86.0,
+        "Design": 74.2
+      }
+    },
+    {
+      "rank": 20,
+      "model_name": "claude-haiku-5.5",
+      "canonical_id": "claude-haiku-5.5",
+      "provider": "Anthropic",
+      "score": 70.59,
+      "metrics": {
+        "Long Agentic": 47.9,
+        "Reasoning": 82.4,
+        "Coding": 77.6,
+        "Browser": 69.5,
+        "Data Analysis": 53.1,
+        "Research": 84.3,
+        "Design": 79.3
+      }
+    },
+    {
+      "rank": 21,
+      "model_name": "grok-4.7",
+      "canonical_id": "grok-4.7",
+      "provider": "xAI",
+      "score": 70.26,
+      "metrics": {
+        "Long Agentic": 45.3,
+        "Reasoning": 82.7,
+        "Coding": 73.1,
+        "Browser": 49.3,
+        "Data Analysis": 76.9,
+        "Research": 89.5,
+        "Design": 75.0
+      }
+    },
+    {
+      "rank": 22,
+      "model_name": "muse-spark-1.3",
+      "canonical_id": "muse-spark-1.3",
+      "provider": "Meta",
+      "score": 69.97,
+      "metrics": {
+        "Long Agentic": 47.9,
+        "Reasoning": 89.7,
+        "Coding": 84.4,
+        "Browser": 30.9,
+        "Data Analysis": 79.6,
+        "Research": 82.5,
+        "Design": 74.8
+      }
+    },
+    {
+      "rank": 23,
+      "model_name": "mimo-v2.6-pro",
+      "canonical_id": "mimo-v2.6-pro",
+      "provider": "Xiaomi",
+      "score": 69.89,
+      "metrics": {
+        "Long Agentic": 36.4,
+        "Reasoning": 79.6,
+        "Coding": 64.5,
+        "Browser": 77.3,
+        "Data Analysis": 72.3,
+        "Research": 84.8,
+        "Design": 74.3
+      }
+    },
+    {
+      "rank": 24,
+      "model_name": "kimi-k3",
+      "canonical_id": "kimi-k3",
+      "provider": "Moonshot AI",
+      "score": 69.43,
+      "metrics": {
+        "Long Agentic": 36.0,
+        "Reasoning": 90.7,
+        "Coding": 53.1,
+        "Browser": 75.2,
+        "Data Analysis": 78.7,
+        "Research": 79.8,
+        "Design": 72.5
+      }
+    },
+    {
+      "rank": 25,
+      "model_name": "minimax-m3.1-flash",
+      "canonical_id": "minimax-m3.1-flash",
+      "provider": "MiniMax",
+      "score": 68.19,
+      "metrics": {
+        "Long Agentic": 25.7,
+        "Reasoning": 82.9,
+        "Coding": 68.8,
+        "Browser": 80.6,
+        "Data Analysis": 71.4,
+        "Research": 76.7,
+        "Design": 71.2
+      }
+    },
+    {
+      "rank": 26,
+      "model_name": "grok-4.6",
+      "canonical_id": "grok-4.6",
+      "provider": "xAI",
+      "score": 68.06,
+      "metrics": {
+        "Long Agentic": 18.7,
+        "Reasoning": 91.2,
+        "Coding": 76.7,
+        "Browser": 49.4,
+        "Data Analysis": 75.3,
+        "Research": 88.8,
+        "Design": 76.3
+      }
+    },
+    {
+      "rank": 27,
+      "model_name": "inkling-2-small",
+      "canonical_id": "inkling-2-small",
+      "provider": "Thinking Machines",
+      "score": 66.33,
+      "metrics": {
+        "Long Agentic": 28.8,
+        "Reasoning": 87.1,
+        "Coding": 78.9,
+        "Browser": 37.1,
+        "Data Analysis": 78.2,
+        "Research": 88.5,
+        "Design": 65.7
+      }
+    },
+    {
+      "rank": 28,
+      "model_name": "glm-5.3-flash",
+      "canonical_id": "glm-5.3-flash",
+      "provider": "Zhipu AI",
+      "score": 64.71,
+      "metrics": {
+        "Long Agentic": 20.7,
+        "Reasoning": 77.6,
+        "Coding": 70.9,
+        "Browser": 59.8,
+        "Data Analysis": 76.4,
+        "Research": 73.9,
+        "Design": 73.7
+      }
+    },
+    {
+      "rank": 29,
+      "model_name": "qwen3.8-max",
+      "canonical_id": "qwen3.8-max",
+      "provider": "Alibaba / Qwen",
+      "score": 64.7,
+      "metrics": {
+        "Long Agentic": 26.6,
+        "Reasoning": 88.2,
+        "Coding": 60.9,
+        "Browser": 49.4,
+        "Data Analysis": 78.4,
+        "Research": 72.8,
+        "Design": 76.6
+      }
+    },
+    {
+      "rank": 30,
+      "model_name": "ergo-1.0",
+      "canonical_id": "amazon-ergo",
+      "provider": "Amazon",
+      "score": 63.86,
+      "metrics": {
+        "Long Agentic": 43.9,
+        "Reasoning": 87.7,
+        "Coding": 84.4,
+        "Browser": 0.0,
+        "Data Analysis": 79.1,
+        "Research": 81.7,
+        "Design": 70.2
+      }
+    },
+    {
+      "rank": 31,
+      "model_name": "gpt-6-luna",
+      "canonical_id": "gpt-6-luna",
+      "provider": "OpenAI",
+      "score": 63.66,
+      "metrics": {
+        "Long Agentic": 24.7,
+        "Reasoning": 81.8,
+        "Coding": 70.8,
+        "Browser": 70.3,
+        "Data Analysis": 73.4,
+        "Research": 48.5,
+        "Design": 76.1
+      }
+    },
+    {
+      "rank": 32,
+      "model_name": "mistral-large-4-0",
+      "canonical_id": "mistral-large-4",
+      "provider": "Mistral",
+      "score": 62.84,
+      "metrics": {
+        "Long Agentic": 24.7,
+        "Reasoning": 85.2,
+        "Coding": 79.4,
+        "Browser": 17.4,
+        "Data Analysis": 76.6,
+        "Research": 80.3,
+        "Design": 76.3
+      }
+    },
+    {
+      "rank": 33,
+      "model_name": "gemini-3.8-flash",
+      "canonical_id": "gemini-3.8-flash",
+      "provider": "Google",
+      "score": 61.04,
+      "metrics": {
+        "Long Agentic": 16.5,
+        "Reasoning": 89.3,
+        "Coding": 73.3,
+        "Browser": 45.1,
+        "Data Analysis": 54.0,
+        "Research": 79.4,
+        "Design": 69.7
+      }
+    },
+    {
+      "rank": 34,
+      "model_name": "inkling-2-mini",
+      "canonical_id": "inkling-2-mini",
+      "provider": "Thinking Machines",
+      "score": 58.47,
+      "metrics": {
+        "Long Agentic": 18.9,
+        "Reasoning": 78.9,
+        "Coding": 59.0,
+        "Browser": 35.7,
+        "Data Analysis": 71.6,
+        "Research": 71.8,
+        "Design": 73.4
+      }
+    },
+    {
+      "rank": 35,
+      "model_name": "step-5-preview",
+      "canonical_id": "step-5",
+      "provider": "StepFun",
+      "score": 57.91,
+      "metrics": {
+        "Long Agentic": 19.4,
+        "Reasoning": 83.8,
+        "Coding": 67.6,
+        "Browser": 24.8,
+        "Data Analysis": 63.5,
+        "Research": 75.5,
+        "Design": 70.8
+      }
+    },
+    {
+      "rank": 36,
+      "model_name": "qwen3.8-27b",
+      "canonical_id": "qwen3.8-27b",
+      "provider": "Alibaba / Qwen",
+      "score": 57.1,
+      "metrics": {
+        "Long Agentic": 15.9,
+        "Reasoning": 80.0,
+        "Coding": 69.3,
+        "Browser": 24.2,
+        "Data Analysis": 76.6,
+        "Research": 61.3,
+        "Design": 72.4
+      }
+    },
+    {
+      "rank": 37,
+      "model_name": "muse-spark-open",
+      "canonical_id": "muse-spark-open",
+      "provider": "Meta",
+      "score": 52.59,
+      "metrics": {
+        "Long Agentic": 12.1,
+        "Reasoning": 73.7,
+        "Coding": 55.1,
+        "Browser": 26.2,
+        "Data Analysis": 60.2,
+        "Research": 82.7,
+        "Design": 58.1
+      }
+    },
+    {
+      "rank": 38,
+      "model_name": "smaug-nemotron-3.5-nvfp4",
+      "canonical_id": "smaug-nemotron-3.5-nvfp4",
+      "provider": "NVIDIA",
+      "score": 50.86,
+      "metrics": {
+        "Long Agentic": 11.3,
+        "Reasoning": 75.1,
+        "Coding": 51.5,
+        "Browser": 25.6,
+        "Data Analysis": 65.1,
+        "Research": 66.8,
+        "Design": 60.6
+      }
+    },
+    {
+      "rank": 39,
+      "model_name": "nemotron-super-vl-3.5",
+      "canonical_id": "nemotron-super-vl-3.5",
+      "provider": "NVIDIA",
+      "score": 50.57,
+      "metrics": {
+        "Long Agentic": 12.0,
+        "Reasoning": 74.6,
+        "Coding": 54.1,
+        "Browser": 21.6,
+        "Data Analysis": 64.6,
+        "Research": 67.1,
+        "Design": 60.0
+      }
+    },
+    {
+      "rank": 40,
+      "model_name": "inkling",
+      "canonical_id": "inkling",
+      "provider": "Thinking Machines",
+      "score": 48.16,
+      "metrics": {
+        "Long Agentic": 9.8,
+        "Reasoning": 78.3,
+        "Coding": 48.7,
+        "Browser": 12.0,
+        "Data Analysis": 72.8,
+        "Research": 60.3,
+        "Design": 55.2
+      }
+    },
+    {
+      "rank": 41,
+      "model_name": "nemotron-super-vl-3.5-nvfp4",
+      "canonical_id": "nemotron-super-vl-3.5-nvfp4",
+      "provider": "NVIDIA",
+      "score": 46.31,
+      "metrics": {
+        "Long Agentic": 11.0,
+        "Reasoning": 71.7,
+        "Coding": 34.8,
+        "Browser": 18.0,
+        "Data Analysis": 65.7,
+        "Research": 67.4,
+        "Design": 55.6
+      }
+    },
+    {
+      "rank": 42,
+      "model_name": "mistral-large-4",
+      "canonical_id": "mistral-large-4",
+      "provider": "Mistral",
+      "score": 43.73,
+      "metrics": {
+        "Long Agentic": 9.2,
+        "Reasoning": 83.9,
+        "Coding": 44.4,
+        "Browser": 0.6,
+        "Data Analysis": 76.5,
+        "Research": 30.8,
+        "Design": 60.7
+      }
+    },
+    {
+      "rank": 43,
+      "model_name": "gemma-4-31b",
+      "canonical_id": "gemma-4-31b",
+      "provider": "Google",
+      "score": 35.0,
+      "metrics": {
+        "Long Agentic": 8.5,
+        "Reasoning": 68.3,
+        "Coding": 20.3,
+        "Browser": 0.0,
+        "Data Analysis": 53.3,
+        "Research": 38.1,
+        "Design": 56.5
+      }
+    }
+  ],
+  "include_in_composite": true,
+  "pillar": "objective_agentic"
+}
