@@ -11,9 +11,9 @@
   "dataset_url": "https://livebench.ai/data/20261106/table.csv",
   "license_note": "Primary source · Official LiveBench 2.0 CSV & Apache-2.0 harness",
   "published_at": "2026-11-06",
-  "fetched_at": "2026-12-04T08:54:52+00:00",
+  "fetched_at": "2026-12-04T23:02:18+00:00",
   "status": "ok",
-  "row_count": 44,
+  "row_count": 45,
   "entries": [
     {
       "rank": 1,
@@ -497,6 +497,22 @@
     },
     {
       "rank": 31,
+      "model_name": "qwen4-35b-a3b",
+      "canonical_id": "qwen4-35b-a3b",
+      "provider": "Alibaba / Qwen",
+      "score": 64.43,
+      "metrics": {
+        "Long Agentic": 24.7,
+        "Reasoning": 75.8,
+        "Coding": 77.8,
+        "Browser": 49.9,
+        "Data Analysis": 74.2,
+        "Research": 77.5,
+        "Design": 71.1
+      }
+    },
+    {
+      "rank": 32,
       "model_name": "ergo-1.0",
       "canonical_id": "amazon-ergo",
       "provider": "Amazon",
@@ -512,7 +528,7 @@
       }
     },
     {
-      "rank": 32,
+      "rank": 33,
       "model_name": "gpt-6-luna",
       "canonical_id": "gpt-6-luna",
       "provider": "OpenAI",
@@ -528,7 +544,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "model_name": "mistral-large-4-0",
       "canonical_id": "mistral-large-4",
       "provider": "Mistral",
@@ -544,7 +560,7 @@
       }
     },
     {
-      "rank": 34,
+      "rank": 35,
       "model_name": "gemini-3.8-flash",
       "canonical_id": "gemini-3.8-flash",
       "provider": "Google",
@@ -560,7 +576,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 36,
       "model_name": "inkling-2-mini",
       "canonical_id": "inkling-2-mini",
       "provider": "Thinking Machines",
@@ -576,7 +592,7 @@
       }
     },
     {
-      "rank": 36,
+      "rank": 37,
       "model_name": "step-5-preview",
       "canonical_id": "step-5",
       "provider": "StepFun",
@@ -592,7 +608,7 @@
       }
     },
     {
-      "rank": 37,
+      "rank": 38,
       "model_name": "qwen3.8-27b",
       "canonical_id": "qwen3.8-27b",
       "provider": "Alibaba / Qwen",
@@ -608,7 +624,7 @@
       }
     },
     {
-      "rank": 38,
+      "rank": 39,
       "model_name": "muse-spark-open",
       "canonical_id": "muse-spark-open",
       "provider": "Meta",
@@ -624,7 +640,7 @@
       }
     },
     {
-      "rank": 39,
+      "rank": 40,
       "model_name": "smaug-nemotron-3.5-nvfp4",
       "canonical_id": "smaug-nemotron-3.5-nvfp4",
       "provider": "NVIDIA",
@@ -640,7 +656,7 @@
       }
     },
     {
-      "rank": 40,
+      "rank": 41,
       "model_name": "nemotron-super-vl-3.5",
       "canonical_id": "nemotron-super-vl-3.5",
       "provider": "NVIDIA",
@@ -656,7 +672,7 @@
       }
     },
     {
-      "rank": 41,
+      "rank": 42,
       "model_name": "inkling",
       "canonical_id": "inkling",
       "provider": "Thinking Machines",
@@ -672,7 +688,7 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 43,
       "model_name": "nemotron-super-vl-3.5-nvfp4",
       "canonical_id": "nemotron-super-vl-3.5-nvfp4",
       "provider": "NVIDIA",
@@ -688,7 +704,7 @@
       }
     },
     {
-      "rank": 43,
+      "rank": 44,
       "model_name": "mistral-large-4",
       "canonical_id": "mistral-large-4",
       "provider": "Mistral",
@@ -704,7 +720,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "model_name": "gemma-4-31b",
       "canonical_id": "gemma-4-31b",
       "provider": "Google",

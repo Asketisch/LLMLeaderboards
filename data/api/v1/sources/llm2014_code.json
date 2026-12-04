@@ -11,7 +11,7 @@
   "dataset_url": "https://llm2014.github.io/llm_benchmark/data/code_v3/2026-12.csv",
   "license_note": "Primary source · Private rolling multi-language engineering tasks (attribution preserved)",
   "published_at": "2026-12",
-  "fetched_at": "2026-12-04T08:54:52+00:00",
+  "fetched_at": "2026-12-04T23:02:19+00:00",
   "status": "ok",
   "row_count": 28,
   "entries": [
@@ -71,16 +71,16 @@
       "model_name": "MiniMax-M4 (max)",
       "canonical_id": "minimax-m4",
       "provider": "MiniMax",
-      "score": 50.81,
+      "score": 52.06,
       "metrics": {
-        "tasks_passed": 6,
+        "tasks_passed": 7,
         "scaffold": "Claude Code",
-        "eval_cost_usd": 33.73,
+        "eval_cost_usd": 38.57,
         "Simple Model(H)": "4/A",
         "Animation(J)": "7/A",
+        "Data Process(K)": "6/B+",
         "Science(M)": "7/A",
-        "Debug(O)": "22/C",
-        "Layout(P)": "24/C+"
+        "Debug(O)": "22/C"
       }
     },
     {
@@ -255,6 +255,23 @@
     },
     {
       "rank": 15,
+      "model_name": "Step 5 (max)",
+      "canonical_id": "step-5",
+      "provider": "StepFun",
+      "score": 14.49,
+      "metrics": {
+        "tasks_passed": 4,
+        "scaffold": "Claude Code",
+        "eval_cost_usd": 19.0,
+        "Simple Model(H)": "8/B",
+        "Animation(J)": "23/C",
+        "Science(M)": "20/C",
+        "Debug(O)": "Failed",
+        "Optimization(Q)": "D"
+      }
+    },
+    {
+      "rank": 16,
       "model_name": "Grok 4.7 (high)",
       "canonical_id": "grok-4.7",
       "provider": "xAI",
@@ -266,22 +283,6 @@
         "Simple Model(H)": "8/B",
         "Animation(J)": "14/C+",
         "Data Process(K)": "12/C+"
-      }
-    },
-    {
-      "rank": 16,
-      "model_name": "Step 5 (max)",
-      "canonical_id": "step-5",
-      "provider": "StepFun",
-      "score": 13.24,
-      "metrics": {
-        "tasks_passed": 3,
-        "scaffold": "Claude Code",
-        "eval_cost_usd": 14.44,
-        "Simple Model(H)": "8/B",
-        "Animation(J)": "23/C",
-        "Science(M)": "20/C",
-        "Debug(O)": "Failed"
       }
     },
     {
