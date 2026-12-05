@@ -11,7 +11,7 @@
   "dataset_url": "https://llm2014.github.io/llm_benchmark/data/code_v3/2026-12.csv",
   "license_note": "Primary source · Private rolling multi-language engineering tasks (attribution preserved)",
   "published_at": "2026-12",
-  "fetched_at": "2026-12-04T23:02:19+00:00",
+  "fetched_at": "2026-12-05T22:38:05+00:00",
   "status": "ok",
   "row_count": 28,
   "entries": [

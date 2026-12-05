@@ -11,7 +11,7 @@
   "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/vision_style_control/latest-00000-of-00001.parquet",
   "license_note": "Arena official dataset · CC BY 4.0 (lmarena-ai/leaderboard-dataset)",
   "published_at": "2026-11-25",
-  "fetched_at": "2026-12-04T23:02:18+00:00",
+  "fetched_at": "2026-12-05T22:38:04+00:00",
   "status": "ok",
   "row_count": 170,
   "entries": [

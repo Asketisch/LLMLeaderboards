@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-04T23:02:21+00:00",
+  "generated_at": "2026-12-05T22:38:07+00:00",
   "total_redistributable_sources": 11,
   "primary_composite_sources": 8,
   "unified_model_count": 496,
-  "ranked_composite_count": 55,
+  "ranked_composite_count": 57,
   "http_stats": {
     "unique_requests": 18,
     "deduplicated_cache_hits": 3
@@ -32,7 +32,7 @@
       "status": "ok",
       "row_count": 427,
       "published_at": "2026-11-22",
-      "fetched_at": "2026-12-04T23:02:18+00:00",
+      "fetched_at": "2026-12-05T22:38:04+00:00",
       "last_sync_attempt": null
     },
     {
@@ -50,9 +50,9 @@
       "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/webdev/latest-00000-of-00001.parquet",
       "license_note": "Arena official dataset · CC BY 4.0 (lmarena-ai/leaderboard-dataset)",
       "status": "ok",
-      "row_count": 162,
-      "published_at": "2026-12-02",
-      "fetched_at": "2026-12-04T23:02:18+00:00",
+      "row_count": 164,
+      "published_at": "2026-12-04",
+      "fetched_at": "2026-12-05T22:38:04+00:00",
       "last_sync_attempt": null
     },
     {
@@ -72,7 +72,7 @@
       "status": "ok",
       "row_count": 170,
       "published_at": "2026-11-25",
-      "fetched_at": "2026-12-04T23:02:18+00:00",
+      "fetched_at": "2026-12-05T22:38:04+00:00",
       "last_sync_attempt": null
     },
     {
@@ -90,9 +90,9 @@
       "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/agent/latest-00000-of-00001.parquet",
       "license_note": "Arena official dataset · CC BY 4.0 (lmarena-ai/leaderboard-dataset)",
       "status": "ok",
-      "row_count": 77,
-      "published_at": "2026-12-03",
-      "fetched_at": "2026-12-04T23:02:18+00:00",
+      "row_count": 78,
+      "published_at": "2026-12-04",
+      "fetched_at": "2026-12-05T22:38:04+00:00",
       "last_sync_attempt": null
     },
     {
@@ -112,7 +112,7 @@
       "status": "ok",
       "row_count": 45,
       "published_at": "2026-11-06",
-      "fetched_at": "2026-12-04T23:02:18+00:00",
+      "fetched_at": "2026-12-05T22:38:05+00:00",
       "last_sync_attempt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "ok",
       "row_count": 44,
       "published_at": "2026-12",
-      "fetched_at": "2026-12-04T23:02:18+00:00",
+      "fetched_at": "2026-12-05T22:38:05+00:00",
       "last_sync_attempt": null
     },
     {
@@ -152,7 +152,7 @@
       "status": "ok",
       "row_count": 28,
       "published_at": "2026-12",
-      "fetched_at": "2026-12-04T23:02:19+00:00",
+      "fetched_at": "2026-12-05T22:38:05+00:00",
       "last_sync_attempt": null
     },
     {
@@ -172,7 +172,7 @@
       "status": "ok",
       "row_count": 20,
       "published_at": "2026-11-19T19:30:08.259Z",
-      "fetched_at": "2026-12-04T23:02:19+00:00",
+      "fetched_at": "2026-12-05T22:38:06+00:00",
       "last_sync_attempt": null
     },
     {
@@ -192,7 +192,7 @@
       "status": "ok",
       "row_count": 207,
       "published_at": "December 4, 2026",
-      "fetched_at": "2026-12-04T23:02:20+00:00",
+      "fetched_at": "2026-12-05T22:38:06+00:00",
       "last_sync_attempt": null
     },
     {
@@ -212,7 +212,7 @@
       "status": "ok",
       "row_count": 26,
       "published_at": null,
-      "fetched_at": "2026-12-04T23:02:21+00:00",
+      "fetched_at": "2026-12-05T22:38:07+00:00",
       "last_sync_attempt": null
     },
     {
@@ -232,7 +232,7 @@
       "status": "ok",
       "row_count": 109,
       "published_at": "2026-12-02",
-      "fetched_at": "2026-12-04T23:02:21+00:00",
+      "fetched_at": "2026-12-05T22:38:07+00:00",
       "last_sync_attempt": null
     }
   ],
