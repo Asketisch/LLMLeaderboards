@@ -11,7 +11,7 @@
   "dataset_url": "https://llmleaderboard.com/api/benchmarks/hle?type=all",
   "license_note": "HLE reports compiled by Rank; third-party source terms also apply · Rank Data Reuse v1.0",
   "published_at": "2026-11-19T19:30:08.259Z",
-  "fetched_at": "2026-12-05T22:38:06+00:00",
+  "fetched_at": "2026-12-06T22:41:26+00:00",
   "status": "ok",
   "row_count": 20,
   "entries": [

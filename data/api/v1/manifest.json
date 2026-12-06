@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-05T22:38:07+00:00",
+  "generated_at": "2026-12-06T22:41:27+00:00",
   "total_redistributable_sources": 11,
   "primary_composite_sources": 8,
   "unified_model_count": 496,
@@ -32,7 +32,7 @@
       "status": "ok",
       "row_count": 427,
       "published_at": "2026-11-22",
-      "fetched_at": "2026-12-05T22:38:04+00:00",
+      "fetched_at": "2026-12-06T22:41:23+00:00",
       "last_sync_attempt": null
     },
     {
@@ -52,7 +52,7 @@
       "status": "ok",
       "row_count": 164,
       "published_at": "2026-12-04",
-      "fetched_at": "2026-12-05T22:38:04+00:00",
+      "fetched_at": "2026-12-06T22:41:24+00:00",
       "last_sync_attempt": null
     },
     {
@@ -72,7 +72,7 @@
       "status": "ok",
       "row_count": 170,
       "published_at": "2026-11-25",
-      "fetched_at": "2026-12-05T22:38:04+00:00",
+      "fetched_at": "2026-12-06T22:41:24+00:00",
       "last_sync_attempt": null
     },
     {
@@ -92,7 +92,7 @@
       "status": "ok",
       "row_count": 78,
       "published_at": "2026-12-04",
-      "fetched_at": "2026-12-05T22:38:04+00:00",
+      "fetched_at": "2026-12-06T22:41:24+00:00",
       "last_sync_attempt": null
     },
     {
@@ -112,7 +112,7 @@
       "status": "ok",
       "row_count": 45,
       "published_at": "2026-11-06",
-      "fetched_at": "2026-12-05T22:38:05+00:00",
+      "fetched_at": "2026-12-06T22:41:24+00:00",
       "last_sync_attempt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "ok",
       "row_count": 44,
       "published_at": "2026-12",
-      "fetched_at": "2026-12-05T22:38:05+00:00",
+      "fetched_at": "2026-12-06T22:41:25+00:00",
       "last_sync_attempt": null
     },
     {
@@ -152,7 +152,7 @@
       "status": "ok",
       "row_count": 28,
       "published_at": "2026-12",
-      "fetched_at": "2026-12-05T22:38:05+00:00",
+      "fetched_at": "2026-12-06T22:41:25+00:00",
       "last_sync_attempt": null
     },
     {
@@ -172,7 +172,7 @@
       "status": "ok",
       "row_count": 20,
       "published_at": "2026-11-19T19:30:08.259Z",
-      "fetched_at": "2026-12-05T22:38:06+00:00",
+      "fetched_at": "2026-12-06T22:41:26+00:00",
       "last_sync_attempt": null
     },
     {
@@ -190,9 +190,9 @@
       "dataset_url": "https://benchlm.ai/data/leaderboard.json",
       "license_note": "CC BY-NC 4.0 (Data from BenchLM.ai; excluded from our composite to avoid double-counting LiveBench/Vals)",
       "status": "ok",
-      "row_count": 207,
-      "published_at": "December 4, 2026",
-      "fetched_at": "2026-12-05T22:38:06+00:00",
+      "row_count": 208,
+      "published_at": "December 6, 2026",
+      "fetched_at": "2026-12-06T22:41:26+00:00",
       "last_sync_attempt": null
     },
     {
@@ -212,7 +212,7 @@
       "status": "ok",
       "row_count": 26,
       "published_at": null,
-      "fetched_at": "2026-12-05T22:38:07+00:00",
+      "fetched_at": "2026-12-06T22:41:27+00:00",
       "last_sync_attempt": null
     },
     {
@@ -232,7 +232,7 @@
       "status": "ok",
       "row_count": 109,
       "published_at": "2026-12-02",
-      "fetched_at": "2026-12-05T22:38:07+00:00",
+      "fetched_at": "2026-12-06T22:41:27+00:00",
       "last_sync_attempt": null
     }
   ],
