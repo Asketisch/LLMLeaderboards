@@ -11,7 +11,7 @@
   "dataset_url": "https://llmleaderboard.com/benchmarks/agent-index",
   "license_note": "Rank Data Reuse v1.0 (excluded from our composite to avoid double-counting LiveBench Agentic/Browser)",
   "published_at": null,
-  "fetched_at": "2026-12-06T22:41:27+00:00",
+  "fetched_at": "2026-12-08T04:51:49+00:00",
   "status": "ok",
   "row_count": 26,
   "entries": [
