@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-08T04:51:49+00:00",
+  "generated_at": "2026-12-09T01:44:13+00:00",
   "methodology": {
     "description": "Relative four-dimension composite based on Arena, LiveBench, LLM2014 and HLE reports aggregated by Rank. Coverage differs by model and overlap cannot be ruled out. BenchLM, Rank Agent Index and pricing tables are excluded from the composite.",
     "pillar_weights": {
@@ -11,7 +11,7 @@
     },
     "min_pillars_for_official_rank": 2
   },
-  "model_count": 496,
+  "model_count": 497,
   "ranked_composite_count": 57,
   "models": [
     {
@@ -33,7 +33,7 @@
         "arena_agent": 0.21,
         "livebench": 88.4,
         "llm2014_code": 70.74,
-        "benchlm": 92.1,
+        "benchlm": 92.5,
         "rank_agent": 94.3,
         "tokenews_plans": 0.0141
       },
@@ -50,10 +50,10 @@
       "economics": {
         "input_usd_1m": 3.0,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 15.0,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "tokens_per_sec": 109.856,
         "best_sub_usd_1m": 0.0141,
         "best_sub_plan": "Google AI Ultra 20x"
@@ -64,11 +64,11 @@
       "display_name": "Claude Fable 5.2",
       "provider": "Anthropic",
       "composite_rank": 2,
-      "composite_score": 94.73,
+      "composite_score": 94.76,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 98.17,
-        "objective_agentic": 93.49,
+        "objective_agentic": 93.56,
         "frontier_exam": 100.0
       },
       "appearances": 8,
@@ -97,10 +97,10 @@
       "economics": {
         "input_usd_1m": 16.0,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 80.0,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0541,
         "best_sub_plan": "Claude Max"
       }
@@ -110,11 +110,11 @@
       "display_name": "Claude Opus 5.5",
       "provider": "Anthropic",
       "composite_rank": 3,
-      "composite_score": 90.78,
+      "composite_score": 90.82,
       "pillars_covered": 4,
       "pillar_scores": {
         "human_preference": 96.87,
-        "objective_agentic": 90.25,
+        "objective_agentic": 90.39,
         "private_rolling": 91.38,
         "frontier_exam": 78.67
       },
@@ -128,7 +128,7 @@
         "llm2014_logic": 66.46,
         "llm2014_code": 67.14,
         "rank_hle": 67.7,
-        "benchlm": 82.6,
+        "benchlm": 82.4,
         "rank_agent": 89.2,
         "tokenews_plans": 0.0055
       },
@@ -148,10 +148,10 @@
       "economics": {
         "input_usd_1m": 4.0,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 20.0,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "tokens_per_sec": 97.19,
         "best_sub_usd_1m": 0.0055,
         "best_sub_plan": "Claude Max 5x (9/14+)"
@@ -162,11 +162,11 @@
       "display_name": "GPT-6.2 Astra",
       "provider": "OpenAI",
       "composite_rank": 4,
-      "composite_score": 89.98,
+      "composite_score": 90.0,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 87.77,
-        "objective_agentic": 96.84,
+        "objective_agentic": 96.87,
         "private_rolling": 90.66
       },
       "appearances": 6,
@@ -176,7 +176,7 @@
         "arena_agent": 0.14,
         "livebench": 86.53,
         "llm2014_code": 61.72,
-        "benchlm": 90.9,
+        "benchlm": 91.3,
         "tokenews_plans": 0.0525
       },
       "ranks": {
@@ -191,10 +191,10 @@
       "economics": {
         "input_usd_1m": 8.0,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 40.0,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0525,
         "best_sub_plan": "ChatGPT Pro 20x"
       }
@@ -204,11 +204,11 @@
       "display_name": "Gemini 4 Carbon",
       "provider": "Google",
       "composite_rank": 5,
-      "composite_score": 88.82,
+      "composite_score": 88.88,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 95.86,
-        "objective_agentic": 89.04,
+        "objective_agentic": 89.2,
         "private_rolling": 86.27
       },
       "appearances": 6,
@@ -233,10 +233,10 @@
       "economics": {
         "input_usd_1m": 4.0,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 20.0,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0188,
         "best_sub_plan": "Google AI Ultra 20x"
       }
@@ -246,11 +246,11 @@
       "display_name": "GPT-6 Astra",
       "provider": "OpenAI",
       "composite_rank": 6,
-      "composite_score": 88.31,
+      "composite_score": 88.33,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 90.08,
-        "objective_agentic": 94.79,
+        "objective_agentic": 94.84,
         "private_rolling": 84.53
       },
       "appearances": 9,
@@ -262,7 +262,7 @@
         "livebench": 85.69,
         "llm2014_logic": 85.15,
         "llm2014_code": 39.72,
-        "benchlm": 83.7,
+        "benchlm": 83.8,
         "rank_agent": 85.9,
         "tokenews_plans": 0.0525
       },
@@ -281,10 +281,10 @@
       "economics": {
         "input_usd_1m": 10.0,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 50.0,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "tokens_per_sec": 89.577,
         "best_sub_usd_1m": 0.0525,
         "best_sub_plan": "ChatGPT Pro 20x"
@@ -295,11 +295,11 @@
       "display_name": "Claude Fable 5.1",
       "provider": "Anthropic",
       "composite_rank": 7,
-      "composite_score": 85.96,
+      "composite_score": 85.99,
       "pillars_covered": 4,
       "pillar_scores": {
         "human_preference": 92.26,
-        "objective_agentic": 91.84,
+        "objective_agentic": 91.95,
         "private_rolling": 80.38,
         "frontier_exam": 70.91
       },
@@ -312,7 +312,7 @@
         "livebench": 85.11,
         "llm2014_logic": 60.24,
         "rank_hle": 65.6,
-        "benchlm": 78.7,
+        "benchlm": 78.6,
         "rank_agent": 83.4,
         "tokenews_plans": 0.1157
       },
@@ -331,10 +331,10 @@
       "economics": {
         "input_usd_1m": 10.0,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 50.0,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "tokens_per_sec": 69.417,
         "best_sub_usd_1m": 0.1157,
         "best_sub_plan": "Claude Max 20x (9/14+)"
@@ -345,11 +345,11 @@
       "display_name": "GPT-6.2 Sol",
       "provider": "OpenAI",
       "composite_rank": 8,
-      "composite_score": 85.26,
+      "composite_score": 85.34,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 85.43,
-        "objective_agentic": 84.38,
+        "objective_agentic": 84.59,
         "private_rolling": 92.04
       },
       "appearances": 6,
@@ -359,7 +359,7 @@
         "arena_agent": 0.11,
         "livebench": 82.47,
         "llm2014_logic": 72.24,
-        "benchlm": 84.9,
+        "benchlm": 85.5,
         "tokenews_plans": 0.0066
       },
       "ranks": {
@@ -374,10 +374,10 @@
       "economics": {
         "input_usd_1m": 2.0,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 10.0,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0066,
         "best_sub_plan": "ChatGPT Pro 10x"
       }
@@ -387,11 +387,11 @@
       "display_name": "GPT-6.1 Sol",
       "provider": "OpenAI",
       "composite_rank": 9,
-      "composite_score": 82.45,
+      "composite_score": 82.51,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 89.87,
-        "objective_agentic": 86.71,
+        "objective_agentic": 86.9,
         "private_rolling": 74.15
       },
       "appearances": 8,
@@ -402,7 +402,7 @@
         "arena_agent": 0.14,
         "livebench": 83.57,
         "llm2014_code": 43.97,
-        "benchlm": 80.9,
+        "benchlm": 81.0,
         "rank_agent": 80.3,
         "tokenews_plans": 0.0132
       },
@@ -420,10 +420,10 @@
       "economics": {
         "input_usd_1m": 2.0,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 10.0,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "tokens_per_sec": 68.704,
         "best_sub_usd_1m": 0.0132,
         "best_sub_plan": "ChatGPT Plus"
@@ -434,11 +434,11 @@
       "display_name": "GPT-6.1 Terra",
       "provider": "OpenAI",
       "composite_rank": 10,
-      "composite_score": 80.13,
+      "composite_score": 80.24,
       "pillars_covered": 2,
       "pillar_scores": {
         "human_preference": 85.22,
-        "objective_agentic": 81.71
+        "objective_agentic": 81.95
       },
       "appearances": 7,
       "scores": {
@@ -447,7 +447,7 @@
         "arena_vision": 1265.72,
         "arena_agent": 0.13,
         "livebench": 81.06,
-        "benchlm": 80.6,
+        "benchlm": 80.7,
         "rank_agent": 68.9,
         "tokenews_plans": 0.1047
       },
@@ -464,10 +464,10 @@
       "economics": {
         "input_usd_1m": 1.0,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 5.0,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.1047,
         "best_sub_plan": "Command Code Max 10× · ≤272K context; cache-write input"
       }
@@ -477,11 +477,11 @@
       "display_name": "Gemini 4 Hydrogen",
       "provider": "Google",
       "composite_rank": 11,
-      "composite_score": 79.93,
+      "composite_score": 80.03,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 89.71,
-        "objective_agentic": 77.24,
+        "objective_agentic": 77.53,
         "private_rolling": 76.96
       },
       "appearances": 8,
@@ -510,10 +510,10 @@
       "economics": {
         "input_usd_1m": 1.5,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 7.5,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "tokens_per_sec": 198.156,
         "best_sub_usd_1m": 0.0071,
         "best_sub_plan": "Google AI Ultra 20x"
@@ -524,11 +524,11 @@
       "display_name": "Gemini 4 Argon",
       "provider": "Google",
       "composite_rank": 12,
-      "composite_score": 79.23,
+      "composite_score": 79.32,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 90.57,
-        "objective_agentic": 79.92,
+        "objective_agentic": 80.19,
         "private_rolling": 70.29
       },
       "appearances": 8,
@@ -557,10 +557,10 @@
       "economics": {
         "input_usd_1m": 4.0,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 20.0,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "tokens_per_sec": 83.574,
         "best_sub_usd_1m": 0.197,
         "best_sub_plan": "Command Code Pro"
@@ -571,11 +571,11 @@
       "display_name": "Muse Wonder",
       "provider": "Meta",
       "composite_rank": 13,
-      "composite_score": 75.12,
+      "composite_score": 75.25,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 90.63,
-        "objective_agentic": 67.1,
+        "objective_agentic": 67.49,
         "private_rolling": 71.33
       },
       "appearances": 7,
@@ -602,10 +602,10 @@
       "economics": {
         "input_usd_1m": 4.0,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 20.0,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0976,
         "best_sub_plan": "Devin Pro"
       }
@@ -615,11 +615,11 @@
       "display_name": "Claude Sonnet 5.5",
       "provider": "Anthropic",
       "composite_rank": 14,
-      "composite_score": 74.71,
+      "composite_score": 74.8,
       "pillars_covered": 4,
       "pillar_scores": {
         "human_preference": 88.62,
-        "objective_agentic": 75.49,
+        "objective_agentic": 75.8,
         "private_rolling": 65.71,
         "frontier_exam": 60.33
       },
@@ -632,7 +632,7 @@
         "livebench": 78.49,
         "llm2014_logic": 47.77,
         "rank_hle": 64.5,
-        "benchlm": 77.6,
+        "benchlm": 77.5,
         "rank_agent": 83.2,
         "tokenews_plans": 0.0027
       },
@@ -651,10 +651,10 @@
       "economics": {
         "input_usd_1m": 2.0,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 10.0,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "tokens_per_sec": 141.843,
         "best_sub_usd_1m": 0.0027,
         "best_sub_plan": "Claude Max 5x (9/14+)"
@@ -665,11 +665,11 @@
       "display_name": "Kimi K3.1 Pro",
       "provider": "Moonshot AI",
       "composite_rank": 15,
-      "composite_score": 74.03,
+      "composite_score": 73.82,
       "pillars_covered": 4,
       "pillar_scores": {
         "human_preference": 84.35,
-        "objective_agentic": 63.43,
+        "objective_agentic": 62.74,
         "private_rolling": 66.62,
         "frontier_exam": 86.92
       },
@@ -682,7 +682,7 @@
         "llm2014_logic": 52.62,
         "llm2014_code": 30.12,
         "rank_hle": 70.0,
-        "benchlm": 69.6,
+        "benchlm": 70.1,
         "rank_agent": 65.4,
         "tokenews_plans": 0.0306
       },
@@ -690,7 +690,7 @@
         "arena_text": 27,
         "arena_coding": 19,
         "arena_agent": 25,
-        "livebench": 18,
+        "livebench": 19,
         "llm2014_logic": 9,
         "llm2014_code": 10,
         "rank_hle": 2,
@@ -701,10 +701,10 @@
       "economics": {
         "input_usd_1m": 2.0,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 10.0,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "tokens_per_sec": 31.249,
         "best_sub_usd_1m": 0.0306,
         "best_sub_plan": "Kimi Allegretto"
@@ -728,7 +728,7 @@
         "arena_vision": 1287.62,
         "arena_agent": 0.04,
         "rank_hle": 64.5,
-        "benchlm": 73.3,
+        "benchlm": 73.5,
         "tokenews_plans": 0.0155
       },
       "ranks": {
@@ -743,10 +743,10 @@
       "economics": {
         "input_usd_1m": 4.0,
         "input_price_source": "rank_hle",
-        "input_price_fetched_at": "2026-12-08T04:51:48+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:12+00:00",
         "output_usd_1m": 20.0,
         "output_price_source": "rank_hle",
-        "output_price_fetched_at": "2026-12-08T04:51:48+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:12+00:00",
         "tokens_per_sec": 120.006,
         "best_sub_usd_1m": 0.0155,
         "best_sub_plan": "ChatGPT Pro 20x"
@@ -785,10 +785,10 @@
       "economics": {
         "input_usd_1m": 10.0,
         "input_price_source": "rank_hle",
-        "input_price_fetched_at": "2026-12-08T04:51:48+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:12+00:00",
         "output_usd_1m": 50.0,
         "output_price_source": "rank_hle",
-        "output_price_fetched_at": "2026-12-08T04:51:48+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:12+00:00",
         "tokens_per_sec": 68.168,
         "best_sub_usd_1m": 0.1083,
         "best_sub_plan": "Claude Max 5x (9/14+)"
@@ -812,7 +812,7 @@
         "arena_vision": 1284.82,
         "arena_agent": 0.08,
         "rank_hle": 63.6,
-        "benchlm": 75.1,
+        "benchlm": 74.9,
         "tokenews_plans": 0.0077
       },
       "ranks": {
@@ -827,10 +827,10 @@
       "economics": {
         "input_usd_1m": 5.0,
         "input_price_source": "rank_hle",
-        "input_price_fetched_at": "2026-12-08T04:51:48+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:12+00:00",
         "output_usd_1m": 25.0,
         "output_price_source": "rank_hle",
-        "output_price_fetched_at": "2026-12-08T04:51:48+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:12+00:00",
         "tokens_per_sec": 56.473,
         "best_sub_usd_1m": 0.0077,
         "best_sub_plan": "Claude Pro"
@@ -841,11 +841,11 @@
       "display_name": "Qwen4 Max",
       "provider": "Alibaba / Qwen",
       "composite_rank": 19,
-      "composite_score": 69.69,
+      "composite_score": 69.81,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 81.61,
-        "objective_agentic": 72.35,
+        "objective_agentic": 72.7,
         "private_rolling": 57.04
       },
       "appearances": 7,
@@ -855,7 +855,7 @@
         "livebench": 76.64,
         "llm2014_logic": 47.04,
         "llm2014_code": 24.46,
-        "benchlm": 70.0,
+        "benchlm": 70.7,
         "rank_agent": 63.7,
         "tokenews_plans": 0.0204
       },
@@ -865,17 +865,17 @@
         "livebench": 14,
         "llm2014_logic": 15,
         "llm2014_code": 13,
-        "benchlm": 22,
+        "benchlm": 20,
         "rank_agent": 12,
         "tokenews_plans": 65
       },
       "economics": {
         "input_usd_1m": 1.5,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 4.5,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0204,
         "best_sub_plan": "阿里云百炼 Token Plan Pro (¥312)"
       }
@@ -885,11 +885,11 @@
       "display_name": "DeepSeek V4.1 Flash 1017",
       "provider": "DeepSeek",
       "composite_rank": 20,
-      "composite_score": 69.1,
+      "composite_score": 68.89,
       "pillars_covered": 4,
       "pillar_scores": {
         "human_preference": 80.01,
-        "objective_agentic": 65.35,
+        "objective_agentic": 64.63,
         "private_rolling": 69.82,
         "frontier_exam": 53.6
       },
@@ -903,7 +903,7 @@
         "llm2014_logic": 49.07,
         "llm2014_code": 41.43,
         "rank_hle": 63.9,
-        "benchlm": 70.3,
+        "benchlm": 70.6,
         "rank_agent": 39.6,
         "tokenews_plans": 0.001
       },
@@ -912,21 +912,21 @@
         "arena_coding": 23,
         "arena_vision": 45,
         "arena_agent": 35,
-        "livebench": 17,
+        "livebench": 18,
         "llm2014_logic": 12,
         "llm2014_code": 7,
         "rank_hle": 9,
-        "benchlm": 20,
+        "benchlm": 21,
         "rank_agent": 16,
         "tokenews_plans": 7
       },
       "economics": {
         "input_usd_1m": 0.3,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 1.2,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "tokens_per_sec": 244.981,
         "best_sub_usd_1m": 0.001,
         "best_sub_plan": "OpenCode Go · Off-peak"
@@ -937,11 +937,11 @@
       "display_name": "MiniMax M4",
       "provider": "MiniMax",
       "composite_rank": 21,
-      "composite_score": 68.65,
+      "composite_score": 68.78,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 68.99,
-        "objective_agentic": 69.81,
+        "objective_agentic": 70.18,
         "private_rolling": 71.63
       },
       "appearances": 4,
@@ -962,10 +962,10 @@
       "economics": {
         "input_usd_1m": 0.8,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 3.1,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.014,
         "best_sub_plan": "Command Code Go"
       }
@@ -1001,10 +1001,10 @@
       "economics": {
         "input_usd_1m": 0.834,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 2.501,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0123,
         "best_sub_plan": "OpenCode Go"
       }
@@ -1014,11 +1014,11 @@
       "display_name": "Muse Spark 1.3",
       "provider": "Meta",
       "composite_rank": 23,
-      "composite_score": 67.14,
+      "composite_score": 66.88,
       "pillars_covered": 2,
       "pillar_scores": {
         "human_preference": 85.1,
-        "objective_agentic": 54.78
+        "objective_agentic": 54.23
       },
       "appearances": 6,
       "scores": {
@@ -1035,17 +1035,17 @@
         "arena_coding": 27,
         "arena_vision": 13,
         "arena_agent": 30,
-        "livebench": 23,
+        "livebench": 24,
         "rank_agent": 15,
         "tokenews_plans": 92
       },
       "economics": {
         "input_usd_1m": 1.25,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 4.25,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "tokens_per_sec": 195.207,
         "best_sub_usd_1m": 0.099,
         "best_sub_plan": "Command Code GOAT"
@@ -1082,11 +1082,11 @@
       "display_name": "GPT 5.6 Terra",
       "provider": "OpenAI",
       "composite_rank": 25,
-      "composite_score": 63.6,
+      "composite_score": 63.29,
       "pillars_covered": 2,
       "pillar_scores": {
         "human_preference": 71.38,
-        "objective_agentic": 61.13
+        "objective_agentic": 60.47
       },
       "appearances": 7,
       "scores": {
@@ -1095,7 +1095,7 @@
         "arena_vision": 1266.58,
         "arena_agent": -0.04,
         "livebench": 71.56,
-        "benchlm": 66.1,
+        "benchlm": 66.4,
         "rank_agent": 35.2,
         "tokenews_plans": 0.008
       },
@@ -1104,7 +1104,7 @@
         "arena_coding": 71,
         "arena_vision": 38,
         "arena_agent": 51,
-        "livebench": 19,
+        "livebench": 20,
         "benchlm": 32,
         "rank_agent": 20,
         "tokenews_plans": 42
@@ -1112,10 +1112,10 @@
       "economics": {
         "input_usd_1m": 2.0,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 12.0,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.008,
         "best_sub_plan": "ChatGPT Pro 20x"
       }
@@ -1125,11 +1125,11 @@
       "display_name": "GLM-5.4",
       "provider": "Zhipu AI",
       "composite_rank": 26,
-      "composite_score": 62.93,
+      "composite_score": 62.71,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 75.43,
-        "objective_agentic": 59.51,
+        "objective_agentic": 58.87,
         "private_rolling": 56.4
       },
       "appearances": 6,
@@ -1139,13 +1139,13 @@
         "livebench": 71.13,
         "llm2014_logic": 45.7,
         "llm2014_code": 25.83,
-        "benchlm": 63.5,
+        "benchlm": 63.3,
         "tokenews_plans": 0.1031
       },
       "ranks": {
         "arena_coding": 16,
         "arena_agent": 27,
-        "livebench": 20,
+        "livebench": 21,
         "llm2014_logic": 18,
         "llm2014_code": 12,
         "benchlm": 39,
@@ -1154,10 +1154,10 @@
       "economics": {
         "input_usd_1m": 1.4,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 4.4,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.1031,
         "best_sub_plan": "Ollama Pro (Monthly credits)"
       }
@@ -1167,11 +1167,11 @@
       "display_name": "Grok 4.6",
       "provider": "xAI",
       "composite_rank": 27,
-      "composite_score": 59.57,
+      "composite_score": 59.36,
       "pillars_covered": 2,
       "pillar_scores": {
         "human_preference": 76.01,
-        "objective_agentic": 48.09
+        "objective_agentic": 47.65
       },
       "appearances": 6,
       "scores": {
@@ -1180,7 +1180,7 @@
         "arena_vision": 1263.86,
         "arena_agent": -0.0,
         "livebench": 68.06,
-        "benchlm": 65.2,
+        "benchlm": 65.3,
         "tokenews_plans": 0.0258
       },
       "ranks": {
@@ -1188,73 +1188,26 @@
         "arena_coding": 38,
         "arena_vision": 43,
         "arena_agent": 37,
-        "livebench": 27,
-        "benchlm": 35,
+        "livebench": 28,
+        "benchlm": 34,
         "tokenews_plans": 70
       },
       "economics": {
         "input_usd_1m": 2.0,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 6.0,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0258,
         "best_sub_plan": "Cursor Ultra (Legacy)"
-      }
-    },
-    {
-      "canonical_id": "grok-4.7",
-      "display_name": "Grok 4.7",
-      "provider": "xAI",
-      "composite_rank": 28,
-      "composite_score": 59.45,
-      "pillars_covered": 3,
-      "pillar_scores": {
-        "human_preference": 75.11,
-        "objective_agentic": 56.25,
-        "private_rolling": 48.64
-      },
-      "appearances": 8,
-      "scores": {
-        "arena_text": 1443.84,
-        "arena_coding": 1640.66,
-        "arena_vision": 1249.36,
-        "arena_agent": 0.01,
-        "livebench": 70.26,
-        "llm2014_logic": 44.7,
-        "llm2014_code": 14.14,
-        "rank_agent": 36.7,
-        "tokenews_plans": 0.0396
-      },
-      "ranks": {
-        "arena_text": 97,
-        "arena_coding": 29,
-        "arena_vision": 57,
-        "arena_agent": 29,
-        "livebench": 22,
-        "llm2014_logic": 19,
-        "llm2014_code": 16,
-        "rank_agent": 19,
-        "tokenews_plans": 77
-      },
-      "economics": {
-        "input_usd_1m": 2.0,
-        "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
-        "output_usd_1m": 6.0,
-        "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
-        "tokens_per_sec": 87.436,
-        "best_sub_usd_1m": 0.0396,
-        "best_sub_plan": "Droid Max"
       }
     },
     {
       "canonical_id": "muse-spark-1.1",
       "display_name": "Muse Spark 1.1",
       "provider": "Meta",
-      "composite_rank": 29,
+      "composite_rank": 28,
       "composite_score": 59.36,
       "pillars_covered": 2,
       "pillar_scores": {
@@ -1283,13 +1236,60 @@
       "economics": {
         "input_usd_1m": 1.25,
         "input_price_source": "rank_hle",
-        "input_price_fetched_at": "2026-12-08T04:51:48+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:12+00:00",
         "output_usd_1m": 4.25,
         "output_price_source": "rank_hle",
-        "output_price_fetched_at": "2026-12-08T04:51:48+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:12+00:00",
         "tokens_per_sec": 294.835,
         "best_sub_usd_1m": 0.198,
         "best_sub_plan": "Muse Spark 1.1 API · Meta Model API · Standard"
+      }
+    },
+    {
+      "canonical_id": "grok-4.7",
+      "display_name": "Grok 4.7",
+      "provider": "xAI",
+      "composite_rank": 29,
+      "composite_score": 59.25,
+      "pillars_covered": 3,
+      "pillar_scores": {
+        "human_preference": 75.11,
+        "objective_agentic": 55.67,
+        "private_rolling": 48.64
+      },
+      "appearances": 8,
+      "scores": {
+        "arena_text": 1443.84,
+        "arena_coding": 1640.66,
+        "arena_vision": 1249.36,
+        "arena_agent": 0.01,
+        "livebench": 70.26,
+        "llm2014_logic": 44.7,
+        "llm2014_code": 14.14,
+        "rank_agent": 36.7,
+        "tokenews_plans": 0.0396
+      },
+      "ranks": {
+        "arena_text": 97,
+        "arena_coding": 29,
+        "arena_vision": 57,
+        "arena_agent": 29,
+        "livebench": 23,
+        "llm2014_logic": 19,
+        "llm2014_code": 16,
+        "rank_agent": 19,
+        "tokenews_plans": 77
+      },
+      "economics": {
+        "input_usd_1m": 2.0,
+        "input_price_source": "rank_agent",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
+        "output_usd_1m": 6.0,
+        "output_price_source": "rank_agent",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
+        "tokens_per_sec": 87.436,
+        "best_sub_usd_1m": 0.0396,
+        "best_sub_plan": "Droid Max"
       }
     },
     {
@@ -1309,7 +1309,7 @@
         "arena_coding": 1555.33,
         "arena_vision": 1285.12,
         "rank_hle": 57.9,
-        "benchlm": 66.7,
+        "benchlm": 66.5,
         "tokenews_plans": 0.0077
       },
       "ranks": {
@@ -1317,16 +1317,16 @@
         "arena_coding": 60,
         "arena_vision": 19,
         "rank_hle": 18,
-        "benchlm": 29,
+        "benchlm": 31,
         "tokenews_plans": 39
       },
       "economics": {
         "input_usd_1m": 5.0,
         "input_price_source": "rank_hle",
-        "input_price_fetched_at": "2026-12-08T04:51:48+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:12+00:00",
         "output_usd_1m": 25.0,
         "output_price_source": "rank_hle",
-        "output_price_fetched_at": "2026-12-08T04:51:48+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:12+00:00",
         "tokens_per_sec": 70.462,
         "best_sub_usd_1m": 0.0077,
         "best_sub_plan": "Claude Pro"
@@ -1337,11 +1337,11 @@
       "display_name": "Kimi K3",
       "provider": "Moonshot AI",
       "composite_rank": 31,
-      "composite_score": 57.89,
+      "composite_score": 57.69,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 81.89,
-        "objective_agentic": 51.88,
+        "objective_agentic": 51.38,
         "frontier_exam": 27.8
       },
       "appearances": 7,
@@ -1359,7 +1359,7 @@
         "arena_text": 22,
         "arena_coding": 24,
         "arena_agent": 42,
-        "livebench": 25,
+        "livebench": 26,
         "rank_hle": 15,
         "benchlm": 36,
         "rank_agent": 21,
@@ -1368,10 +1368,10 @@
       "economics": {
         "input_usd_1m": 3.0,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 15.0,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "tokens_per_sec": 216.139,
         "best_sub_usd_1m": 0.02,
         "best_sub_plan": "Kimi Allegretto"
@@ -1397,7 +1397,7 @@
         "llm2014_logic": 36.54,
         "llm2014_code": 15.64,
         "rank_hle": 62.5,
-        "benchlm": 63.2,
+        "benchlm": 63.0,
         "rank_agent": 27.3,
         "tokenews_plans": 0.0089
       },
@@ -1408,17 +1408,17 @@
         "llm2014_logic": 24,
         "llm2014_code": 15,
         "rank_hle": 12,
-        "benchlm": 41,
+        "benchlm": 42,
         "rank_agent": 22,
         "tokenews_plans": 44
       },
       "economics": {
         "input_usd_1m": 1.4,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 4.4,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "tokens_per_sec": 106.426,
         "best_sub_usd_1m": 0.0089,
         "best_sub_plan": "GLM Coding Pro (老客 ¥149) 闲时"
@@ -1429,11 +1429,11 @@
       "display_name": "Gemini 3.8 Flash",
       "provider": "Google",
       "composite_rank": 33,
-      "composite_score": 54.67,
+      "composite_score": 54.56,
       "pillars_covered": 2,
       "pillar_scores": {
         "human_preference": 82.59,
-        "objective_agentic": 31.31
+        "objective_agentic": 31.07
       },
       "appearances": 7,
       "scores": {
@@ -1442,7 +1442,7 @@
         "arena_vision": 1291.84,
         "arena_agent": 0.02,
         "livebench": 61.04,
-        "benchlm": 68.0,
+        "benchlm": 67.9,
         "rank_agent": 11.4,
         "tokenews_plans": 0.0032
       },
@@ -1451,7 +1451,7 @@
         "arena_coding": 50,
         "arena_vision": 12,
         "arena_agent": 28,
-        "livebench": 35,
+        "livebench": 36,
         "benchlm": 27,
         "rank_agent": 25,
         "tokenews_plans": 23
@@ -1459,61 +1459,20 @@
       "economics": {
         "input_usd_1m": 0.75,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 3.75,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "tokens_per_sec": 136.644,
         "best_sub_usd_1m": 0.0032,
         "best_sub_plan": "Google AI Ultra 20x"
       }
     },
     {
-      "canonical_id": "inkling-2-small",
-      "display_name": "Inkling 2 Small",
-      "provider": "Thinking Machines",
-      "composite_rank": 34,
-      "composite_score": 54.38,
-      "pillars_covered": 2,
-      "pillar_scores": {
-        "human_preference": 68.21,
-        "objective_agentic": 45.09
-      },
-      "appearances": 6,
-      "scores": {
-        "arena_text": 1412.2,
-        "arena_coding": 1639.91,
-        "arena_vision": 1222.36,
-        "arena_agent": 0.0,
-        "livebench": 66.33,
-        "benchlm": 65.8,
-        "tokenews_plans": 0.0069
-      },
-      "ranks": {
-        "arena_text": 156,
-        "arena_coding": 30,
-        "arena_vision": 80,
-        "arena_agent": 33,
-        "livebench": 28,
-        "benchlm": 33,
-        "tokenews_plans": 36
-      },
-      "economics": {
-        "input_usd_1m": 0.3,
-        "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
-        "output_usd_1m": 1.0,
-        "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
-        "best_sub_usd_1m": 0.0069,
-        "best_sub_plan": "Command Code Go"
-      }
-    },
-    {
       "canonical_id": "muse-ember",
       "display_name": "Muse Ember",
       "provider": "Meta",
-      "composite_rank": 35,
+      "composite_rank": 34,
       "composite_score": 54.36,
       "pillars_covered": 2,
       "pillar_scores": {
@@ -1532,18 +1491,59 @@
         "arena_coding": 48,
         "arena_agent": 40,
         "llm2014_logic": 22,
-        "benchlm": 51,
+        "benchlm": 52,
         "tokenews_plans": 29
       },
       "economics": {
         "input_usd_1m": 0.1,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 0.5,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0044,
         "best_sub_plan": "Command Code GOAT"
+      }
+    },
+    {
+      "canonical_id": "inkling-2-small",
+      "display_name": "Inkling 2 Small",
+      "provider": "Thinking Machines",
+      "composite_rank": 35,
+      "composite_score": 54.18,
+      "pillars_covered": 2,
+      "pillar_scores": {
+        "human_preference": 68.21,
+        "objective_agentic": 44.67
+      },
+      "appearances": 6,
+      "scores": {
+        "arena_text": 1412.2,
+        "arena_coding": 1639.91,
+        "arena_vision": 1222.36,
+        "arena_agent": 0.0,
+        "livebench": 66.33,
+        "benchlm": 65.8,
+        "tokenews_plans": 0.0069
+      },
+      "ranks": {
+        "arena_text": 156,
+        "arena_coding": 30,
+        "arena_vision": 80,
+        "arena_agent": 33,
+        "livebench": 29,
+        "benchlm": 33,
+        "tokenews_plans": 36
+      },
+      "economics": {
+        "input_usd_1m": 0.3,
+        "input_price_source": "tokenews_plans",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
+        "output_usd_1m": 1.0,
+        "output_price_source": "tokenews_plans",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
+        "best_sub_usd_1m": 0.0069,
+        "best_sub_plan": "Command Code Go"
       }
     },
     {
@@ -1551,11 +1551,11 @@
       "display_name": "MiMo V2.6 Pro",
       "provider": "Xiaomi",
       "composite_rank": 36,
-      "composite_score": 53.5,
+      "composite_score": 53.32,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 78.47,
-        "objective_agentic": 53.53,
+        "objective_agentic": 53.0,
         "private_rolling": 27.21
       },
       "appearances": 8,
@@ -1566,7 +1566,7 @@
         "arena_agent": 0.0,
         "livebench": 69.89,
         "llm2014_code": 8.62,
-        "benchlm": 62.8,
+        "benchlm": 62.9,
         "rank_agent": 39.1,
         "tokenews_plans": 0.0031
       },
@@ -1575,7 +1575,7 @@
         "arena_coding": 35,
         "arena_vision": 60,
         "arena_agent": 36,
-        "livebench": 24,
+        "livebench": 25,
         "llm2014_code": 21,
         "benchlm": 44,
         "rank_agent": 17,
@@ -1584,10 +1584,10 @@
       "economics": {
         "input_usd_1m": 0.435,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 0.87,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0031,
         "best_sub_plan": "Command Code Go"
       }
@@ -1611,7 +1611,7 @@
         "arena_agent": -0.03,
         "llm2014_logic": 36.38,
         "rank_hle": 60.0,
-        "benchlm": 61.7,
+        "benchlm": 61.0,
         "tokenews_plans": 0.0159
       },
       "ranks": {
@@ -1620,16 +1620,16 @@
         "arena_agent": 49,
         "llm2014_logic": 25,
         "rank_hle": 14,
-        "benchlm": 47,
+        "benchlm": 50,
         "tokenews_plans": 59
       },
       "economics": {
         "input_usd_1m": 1.32,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 3.96,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0159,
         "best_sub_plan": "Ollama Pro (Legacy)"
       }
@@ -1639,11 +1639,11 @@
       "display_name": "Qwen3.8 Max",
       "provider": "Alibaba / Qwen",
       "composite_rank": 38,
-      "composite_score": 51.66,
+      "composite_score": 51.53,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 83.06,
-        "objective_agentic": 41.03,
+        "objective_agentic": 40.66,
         "private_rolling": 30.33
       },
       "appearances": 7,
@@ -1662,9 +1662,9 @@
         "arena_coding": 21,
         "arena_vision": 6,
         "arena_agent": 44,
-        "livebench": 30,
+        "livebench": 31,
         "llm2014_code": 19,
-        "benchlm": 34,
+        "benchlm": 35,
         "tokenews_plans": 78
       },
       "economics": {
@@ -1690,7 +1690,7 @@
         "arena_vision": 1261.05,
         "arena_agent": 0.01,
         "rank_hle": 57.4,
-        "benchlm": 61.3,
+        "benchlm": 61.0,
         "tokenews_plans": 0.0031
       },
       "ranks": {
@@ -1699,16 +1699,16 @@
         "arena_vision": 47,
         "arena_agent": 31,
         "rank_hle": 20,
-        "benchlm": 48,
+        "benchlm": 49,
         "tokenews_plans": 21
       },
       "economics": {
         "input_usd_1m": 2.0,
         "input_price_source": "rank_hle",
-        "input_price_fetched_at": "2026-12-08T04:51:48+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:12+00:00",
         "output_usd_1m": 10.0,
         "output_price_source": "rank_hle",
-        "output_price_fetched_at": "2026-12-08T04:51:48+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:12+00:00",
         "tokens_per_sec": 82.708,
         "best_sub_usd_1m": 0.0031,
         "best_sub_plan": "Claude Pro"
@@ -1719,11 +1719,11 @@
       "display_name": "GLM-5.3-Flash",
       "provider": "Zhipu AI",
       "composite_rank": 40,
-      "composite_score": 50.15,
+      "composite_score": 50.01,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 76.66,
-        "objective_agentic": 42.2,
+        "objective_agentic": 41.8,
         "private_rolling": 31.35
       },
       "appearances": 9,
@@ -1744,7 +1744,7 @@
         "arena_coding": 42,
         "arena_vision": 36,
         "arena_agent": 55,
-        "livebench": 29,
+        "livebench": 30,
         "llm2014_logic": 29,
         "llm2014_code": 25,
         "benchlm": 65,
@@ -1754,10 +1754,10 @@
       "economics": {
         "input_usd_1m": 0.15,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 0.5,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "tokens_per_sec": 75.174,
         "best_sub_usd_1m": 0.0029,
         "best_sub_plan": "GLM Coding Pro (老客 ¥149) 闲时"
@@ -1768,11 +1768,11 @@
       "display_name": "Ergo",
       "provider": "Amazon",
       "composite_rank": 41,
-      "composite_score": 49.77,
+      "composite_score": 49.66,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 64.49,
-        "objective_agentic": 37.81,
+        "objective_agentic": 37.49,
         "private_rolling": 49.9
       },
       "appearances": 4,
@@ -1785,7 +1785,7 @@
       "ranks": {
         "arena_coding": 39,
         "arena_agent": 39,
-        "livebench": 32,
+        "livebench": 33,
         "llm2014_logic": 23
       },
       "economics": {}
@@ -1819,11 +1819,11 @@
       "display_name": "Claude Haiku 5.5",
       "provider": "Anthropic",
       "composite_rank": 43,
-      "composite_score": 46.68,
+      "composite_score": 46.5,
       "pillars_covered": 4,
       "pillar_scores": {
         "human_preference": 67.81,
-        "objective_agentic": 57.77,
+        "objective_agentic": 57.16,
         "private_rolling": 29.24,
         "frontier_exam": 11.32
       },
@@ -1836,7 +1836,7 @@
         "llm2014_logic": 24.67,
         "llm2014_code": 7.4,
         "rank_hle": 57.4,
-        "benchlm": 63.8,
+        "benchlm": 63.3,
         "rank_agent": 46.2,
         "tokenews_plans": 0.0003
       },
@@ -1844,21 +1844,21 @@
         "arena_text": 139,
         "arena_coding": 45,
         "arena_agent": 34,
-        "livebench": 21,
+        "livebench": 22,
         "llm2014_logic": 33,
         "llm2014_code": 22,
         "rank_hle": 19,
-        "benchlm": 37,
+        "benchlm": 38,
         "rank_agent": 14,
         "tokenews_plans": 1
       },
       "economics": {
         "input_usd_1m": 0.5,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 2.5,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0003,
         "best_sub_plan": "Claude Pro"
       }
@@ -1892,11 +1892,11 @@
       "display_name": "MiniMax M3.1 Flash Preview",
       "provider": "MiniMax",
       "composite_rank": 45,
-      "composite_score": 46.32,
+      "composite_score": 46.16,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 53.91,
-        "objective_agentic": 49.4,
+        "objective_agentic": 48.92,
         "private_rolling": 36.74
       },
       "appearances": 7,
@@ -1913,7 +1913,7 @@
       "ranks": {
         "arena_coding": 49,
         "arena_agent": 56,
-        "livebench": 26,
+        "livebench": 27,
         "llm2014_logic": 20,
         "llm2014_code": 26,
         "benchlm": 28,
@@ -1923,10 +1923,10 @@
       "economics": {
         "input_usd_1m": 0.15,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 0.6,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "tokens_per_sec": 325.756,
         "best_sub_usd_1m": 0.003,
         "best_sub_plan": "MiniMax M Plan Build (CN Annual)"
@@ -1937,24 +1937,24 @@
       "display_name": "Qwen4-35B-A3B",
       "provider": "Alibaba / Qwen",
       "composite_rank": 46,
-      "composite_score": 45.81,
+      "composite_score": 45.64,
       "pillars_covered": 2,
       "pillar_scores": {
         "human_preference": 55.86,
-        "objective_agentic": 39.58
+        "objective_agentic": 39.23
       },
       "appearances": 4,
       "scores": {
         "arena_coding": 1563.21,
         "arena_agent": -0.01,
         "livebench": 64.43,
-        "benchlm": 52.3
+        "benchlm": 52.4
       },
       "ranks": {
         "arena_coding": 56,
         "arena_agent": 46,
-        "livebench": 31,
-        "benchlm": 83
+        "livebench": 32,
+        "benchlm": 82
       },
       "economics": {}
     },
@@ -1963,11 +1963,11 @@
       "display_name": "Step 5",
       "provider": "StepFun",
       "composite_rank": 47,
-      "composite_score": 44.9,
+      "composite_score": 44.84,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 68.63,
-        "objective_agentic": 25.65,
+        "objective_agentic": 25.47,
         "private_rolling": 42.64
       },
       "appearances": 8,
@@ -1979,7 +1979,7 @@
         "livebench": 57.91,
         "llm2014_logic": 34.1,
         "llm2014_code": 16.08,
-        "benchlm": 72.4,
+        "benchlm": 72.5,
         "tokenews_plans": 0.0025
       },
       "ranks": {
@@ -1987,7 +1987,7 @@
         "arena_coding": 54,
         "arena_vision": 61,
         "arena_agent": 57,
-        "livebench": 37,
+        "livebench": 38,
         "llm2014_logic": 27,
         "llm2014_code": 14,
         "benchlm": 19,
@@ -2038,11 +2038,11 @@
       "display_name": "GPT-6 Luna",
       "provider": "OpenAI",
       "composite_rank": 49,
-      "composite_score": 43.72,
+      "composite_score": 43.62,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 70.13,
-        "objective_agentic": 36.43,
+        "objective_agentic": 36.14,
         "private_rolling": 23.82
       },
       "appearances": 8,
@@ -2053,7 +2053,7 @@
         "arena_agent": -0.0,
         "livebench": 63.66,
         "llm2014_logic": 20.04,
-        "benchlm": 61.2,
+        "benchlm": 61.3,
         "rank_agent": 24.4,
         "tokenews_plans": 0.002
       },
@@ -2062,19 +2062,19 @@
         "arena_coding": 53,
         "arena_vision": 70,
         "arena_agent": 38,
-        "livebench": 33,
+        "livebench": 34,
         "llm2014_logic": 39,
-        "benchlm": 49,
+        "benchlm": 47,
         "rank_agent": 23,
         "tokenews_plans": 13
       },
       "economics": {
         "input_usd_1m": 0.1,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 0.5,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.002,
         "best_sub_plan": "Droid Max"
       }
@@ -2084,11 +2084,11 @@
       "display_name": "Qwen3.8 27B",
       "provider": "Alibaba / Qwen",
       "composite_rank": 50,
-      "composite_score": 40.53,
+      "composite_score": 40.48,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 67.54,
-        "objective_agentic": 23.63,
+        "objective_agentic": 23.47,
         "private_rolling": 31.22
       },
       "appearances": 7,
@@ -2107,7 +2107,7 @@
         "arena_coding": 46,
         "arena_vision": 59,
         "arena_agent": 60,
-        "livebench": 38,
+        "livebench": 39,
         "llm2014_logic": 35,
         "benchlm": 79,
         "tokenews_plans": 45
@@ -2135,7 +2135,7 @@
         "arena_vision": 1255.59,
         "arena_agent": -0.05,
         "llm2014_code": 3.09,
-        "benchlm": 60.6,
+        "benchlm": 61.0,
         "tokenews_plans": 0.0014
       },
       "ranks": {
@@ -2144,16 +2144,16 @@
         "arena_vision": 51,
         "arena_agent": 54,
         "llm2014_code": 28,
-        "benchlm": 53,
+        "benchlm": 51,
         "tokenews_plans": 11
       },
       "economics": {
         "input_usd_1m": 0.2,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 1.2,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0014,
         "best_sub_plan": "ChatGPT Pro 10x"
       }
@@ -2163,11 +2163,11 @@
       "display_name": "Inkling 2 Mini",
       "provider": "Thinking Machines",
       "composite_rank": 52,
-      "composite_score": 38.91,
+      "composite_score": 38.81,
       "pillars_covered": 2,
       "pillar_scores": {
         "human_preference": 53.65,
-        "objective_agentic": 27.41
+        "objective_agentic": 27.2
       },
       "appearances": 6,
       "scores": {
@@ -2176,7 +2176,7 @@
         "arena_vision": 1172.13,
         "arena_agent": -0.1,
         "livebench": 58.47,
-        "benchlm": 55.9,
+        "benchlm": 56.0,
         "tokenews_plans": 0.003
       },
       "ranks": {
@@ -2184,17 +2184,17 @@
         "arena_coding": 57,
         "arena_vision": 112,
         "arena_agent": 64,
-        "livebench": 36,
-        "benchlm": 68,
+        "livebench": 37,
+        "benchlm": 67,
         "tokenews_plans": 18
       },
       "economics": {
         "input_usd_1m": 0.075,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 0.3,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.003,
         "best_sub_plan": "Command Code Go"
       }
@@ -2204,11 +2204,11 @@
       "display_name": "Mistral Large 4",
       "provider": "Mistral",
       "composite_rank": 53,
-      "composite_score": 37.49,
+      "composite_score": 37.4,
       "pillars_covered": 3,
       "pillar_scores": {
         "human_preference": 63.35,
-        "objective_agentic": 34.39,
+        "objective_agentic": 34.13,
         "private_rolling": 12.78
       },
       "appearances": 7,
@@ -2219,16 +2219,16 @@
         "arena_agent": -0.09,
         "livebench": 62.84,
         "llm2014_logic": 4.37,
-        "benchlm": 56.7
+        "benchlm": 55.8
       },
       "ranks": {
         "arena_text": 133,
         "arena_coding": 55,
         "arena_vision": 73,
         "arena_agent": 62,
-        "livebench": 34,
+        "livebench": 35,
         "llm2014_logic": 44,
-        "benchlm": 67
+        "benchlm": 68
       },
       "economics": {}
     },
@@ -2255,7 +2255,7 @@
         "arena_text": 84,
         "arena_coding": 125,
         "arena_vision": 41,
-        "livebench": 45,
+        "livebench": 46,
         "benchlm": 115
       },
       "economics": {}
@@ -2265,11 +2265,11 @@
       "display_name": "Muse Spark Open",
       "provider": "Meta",
       "composite_rank": 55,
-      "composite_score": 35.9,
+      "composite_score": 35.84,
       "pillars_covered": 2,
       "pillar_scores": {
         "human_preference": 57.14,
-        "objective_agentic": 17.66
+        "objective_agentic": 17.53
       },
       "appearances": 3,
       "scores": {
@@ -2280,17 +2280,17 @@
       },
       "ranks": {
         "arena_coding": 70,
-        "livebench": 39,
+        "livebench": 40,
         "benchlm": 73,
         "tokenews_plans": 74
       },
       "economics": {
         "input_usd_1m": 1.25,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 4.25,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.033,
         "best_sub_plan": "Command Code Go"
       }
@@ -2300,11 +2300,11 @@
       "display_name": "Inkling",
       "provider": "Thinking Machines",
       "composite_rank": 56,
-      "composite_score": 32.62,
+      "composite_score": 32.59,
       "pillars_covered": 2,
       "pillar_scores": {
         "human_preference": 55.63,
-        "objective_agentic": 12.33
+        "objective_agentic": 12.27
       },
       "appearances": 6,
       "scores": {
@@ -2320,7 +2320,7 @@
         "arena_text": 98,
         "arena_coding": 108,
         "arena_agent": 76,
-        "livebench": 42,
+        "livebench": 43,
         "benchlm": 97,
         "rank_agent": 26,
         "tokenews_plans": 62
@@ -2328,10 +2328,10 @@
       "economics": {
         "input_usd_1m": 1.0,
         "input_price_source": "rank_agent",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 4.05,
         "output_price_source": "rank_agent",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0198,
         "best_sub_plan": "Droid Max"
       }
@@ -2455,7 +2455,7 @@
         "arena_text": 1501.17,
         "arena_coding": 1557.46,
         "arena_vision": 1298.86,
-        "benchlm": 63.2
+        "benchlm": 63.1
       },
       "ranks": {
         "arena_text": 10,
@@ -2480,7 +2480,7 @@
         "arena_text": 1502.87,
         "arena_coding": 1546.53,
         "arena_vision": 1298.09,
-        "benchlm": 59.9
+        "benchlm": 59.7
       },
       "ranks": {
         "arena_text": 7,
@@ -2585,7 +2585,7 @@
         "arena_text": 1482.49,
         "arena_coding": 1537.8,
         "arena_vision": 1279.89,
-        "benchlm": 61.9,
+        "benchlm": 61.7,
         "tokenews_plans": 0.008
       },
       "ranks": {
@@ -2616,7 +2616,7 @@
         "arena_coding": 1673.98,
         "arena_vision": 1257.76,
         "arena_agent": 0.08,
-        "benchlm": 73.6,
+        "benchlm": 73.8,
         "tokenews_plans": 0.0182
       },
       "ranks": {
@@ -2647,23 +2647,23 @@
         "arena_text": 1465.61,
         "arena_coding": 1552.27,
         "arena_vision": 1280.24,
-        "benchlm": 60.7,
+        "benchlm": 60.5,
         "tokenews_plans": 0.0258
       },
       "ranks": {
         "arena_text": 59,
         "arena_coding": 61,
         "arena_vision": 27,
-        "benchlm": 52,
+        "benchlm": 53,
         "tokenews_plans": 69
       },
       "economics": {
         "input_usd_1m": 2.0,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 6.0,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0258,
         "best_sub_plan": "Cursor Ultra (Legacy)"
       }
@@ -2684,7 +2684,7 @@
         "arena_coding": 1588.51,
         "arena_vision": 1294.31,
         "arena_agent": -0.04,
-        "benchlm": 66.7,
+        "benchlm": 66.6,
         "tokenews_plans": 0.0148
       },
       "ranks": {
@@ -2692,16 +2692,16 @@
         "arena_coding": 47,
         "arena_vision": 7,
         "arena_agent": 53,
-        "benchlm": 30,
+        "benchlm": 29,
         "tokenews_plans": 57
       },
       "economics": {
         "input_usd_1m": 0.75,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 3.75,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0148,
         "best_sub_plan": "Droid Max"
       }
@@ -2721,7 +2721,7 @@
         "arena_text": 1478.24,
         "arena_coding": 1499.72,
         "arena_vision": 1281.73,
-        "benchlm": 60.0
+        "benchlm": 59.9
       },
       "ranks": {
         "arena_text": 34,
@@ -2752,7 +2752,7 @@
         "arena_text": 24,
         "arena_coding": 96,
         "arena_vision": 15,
-        "benchlm": 55
+        "benchlm": 54
       },
       "economics": {}
     },
@@ -2814,7 +2814,7 @@
       "scores": {
         "arena_text": 1442.56,
         "arena_vision": 1238.12,
-        "benchlm": 31.5
+        "benchlm": 31.4
       },
       "ranks": {
         "arena_text": 101,
@@ -2836,7 +2836,7 @@
       "appearances": 2,
       "scores": {
         "arena_text": 1434.45,
-        "benchlm": 34.5
+        "benchlm": 34.6
       },
       "ranks": {
         "arena_text": 114,
@@ -2901,7 +2901,7 @@
         "arena_text": 1475.21,
         "arena_coding": 1607.7,
         "arena_agent": -0.01,
-        "benchlm": 58.8,
+        "benchlm": 58.6,
         "tokenews_plans": 0.0277
       },
       "ranks": {
@@ -3028,7 +3028,7 @@
         "arena_text": 50,
         "arena_coding": 97,
         "arena_vision": 37,
-        "benchlm": 82
+        "benchlm": 83
       },
       "economics": {}
     },
@@ -3048,7 +3048,7 @@
         "arena_coding": 1512.36,
         "arena_vision": 1284.73,
         "arena_agent": -0.01,
-        "benchlm": 69.1,
+        "benchlm": 69.3,
         "tokenews_plans": 0.02
       },
       "ranks": {
@@ -3062,10 +3062,10 @@
       "economics": {
         "input_usd_1m": 5.0,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 30.0,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.02,
         "best_sub_plan": "ChatGPT Pro 20x"
       }
@@ -3122,10 +3122,10 @@
       "economics": {
         "input_usd_1m": 0.44,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 1.32,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0016,
         "best_sub_plan": "Command Code GOAT"
       }
@@ -3162,11 +3162,11 @@
       "appearances": 2,
       "scores": {
         "arena_text": 1421.38,
-        "benchlm": 44.3
+        "benchlm": 44.2
       },
       "ranks": {
         "arena_text": 138,
-        "benchlm": 120
+        "benchlm": 121
       },
       "economics": {}
     },
@@ -3184,7 +3184,7 @@
       "scores": {
         "arena_text": 1431.54,
         "arena_vision": 1216.31,
-        "benchlm": 55.9
+        "benchlm": 55.8
       },
       "ranks": {
         "arena_text": 119,
@@ -3209,7 +3209,7 @@
         "arena_coding": 1637.73,
         "arena_vision": 1246.24,
         "arena_agent": -0.02,
-        "benchlm": 62.5,
+        "benchlm": 62.6,
         "tokenews_plans": 0.0013
       },
       "ranks": {
@@ -3223,10 +3223,10 @@
       "economics": {
         "input_usd_1m": 0.14,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 0.28,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0013,
         "best_sub_plan": "Command Code Go"
       }
@@ -3361,7 +3361,7 @@
         "arena_coding": 1461.63,
         "arena_vision": 1281.5,
         "arena_agent": -0.01,
-        "benchlm": 63.0,
+        "benchlm": 63.1,
         "tokenews_plans": 0.38
       },
       "ranks": {
@@ -3369,16 +3369,16 @@
         "arena_coding": 91,
         "arena_vision": 24,
         "arena_agent": 47,
-        "benchlm": 43,
+        "benchlm": 41,
         "tokenews_plans": 109
       },
       "economics": {
         "input_usd_1m": 2.5,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 15.0,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.38,
         "best_sub_plan": "GPT-5.4 API · OpenAI API · standard · <272K input"
       }
@@ -3437,7 +3437,7 @@
         "arena_coding": 1446.67,
         "arena_vision": 1280.26,
         "arena_agent": -0.06,
-        "benchlm": 61.0,
+        "benchlm": 61.2,
         "tokenews_plans": 0.304
       },
       "ranks": {
@@ -3445,16 +3445,16 @@
         "arena_coding": 94,
         "arena_vision": 26,
         "arena_agent": 58,
-        "benchlm": 50,
+        "benchlm": 48,
         "tokenews_plans": 107
       },
       "economics": {
         "input_usd_1m": 2.0,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 12.0,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.304,
         "best_sub_plan": "Gemini 3.1 Pro Preview API · Paid · standard · ≤200K input"
       }
@@ -3508,10 +3508,10 @@
       "economics": {
         "input_usd_1m": 0.3,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 2.5,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0491,
         "best_sub_plan": "Gemini 3.5 Flash-Lite API · Paid · standard"
       }
@@ -3531,7 +3531,7 @@
         "arena_text": 1455.44,
         "arena_vision": 1261.98,
         "arena_agent": -0.11,
-        "benchlm": 53.4,
+        "benchlm": 53.5,
         "tokenews_plans": 0.0095
       },
       "ranks": {
@@ -3544,10 +3544,10 @@
       "economics": {
         "input_usd_1m": 0.4,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 1.6,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0095,
         "best_sub_plan": "OpenCode Go"
       }
@@ -3756,13 +3756,13 @@
       "scores": {
         "arena_text": 1442.83,
         "arena_coding": 1462.08,
-        "benchlm": 49.8,
+        "benchlm": 49.9,
         "tokenews_plans": 0.0377
       },
       "ranks": {
         "arena_text": 100,
         "arena_coding": 90,
-        "benchlm": 91,
+        "benchlm": 90,
         "tokenews_plans": 75
       },
       "economics": {
@@ -3848,7 +3848,7 @@
         "arena_text": 1473.75,
         "arena_coding": 1515.73,
         "arena_agent": -0.11,
-        "benchlm": 58.1,
+        "benchlm": 58.5,
         "tokenews_plans": 0.1773
       },
       "ranks": {
@@ -3922,7 +3922,7 @@
         "arena_text": 1447.13,
         "arena_coding": 1398.1,
         "arena_vision": 1249.84,
-        "benchlm": 50.0,
+        "benchlm": 50.1,
         "tokenews_plans": 0.114
       },
       "ranks": {
@@ -3935,10 +3935,10 @@
       "economics": {
         "input_usd_1m": 0.75,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 4.5,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.114,
         "best_sub_plan": "GPT-5.4 mini API · OpenAI API · standard"
       }
@@ -3963,10 +3963,10 @@
       "economics": {
         "input_usd_1m": 25.0,
         "input_price_source": "rank_hle",
-        "input_price_fetched_at": "2026-12-08T04:51:48+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:12+00:00",
         "output_usd_1m": 125.0,
         "output_price_source": "rank_hle",
-        "output_price_fetched_at": "2026-12-08T04:51:48+00:00"
+        "output_price_fetched_at": "2026-12-09T01:44:12+00:00"
       }
     },
     {
@@ -3983,12 +3983,31 @@
       "scores": {
         "arena_text": 1455.98,
         "arena_coding": 1393.83,
-        "benchlm": 46.9
+        "benchlm": 47.0
       },
       "ranks": {
         "arena_text": 76,
         "arena_coding": 118,
-        "benchlm": 103
+        "benchlm": 102
+      },
+      "economics": {}
+    },
+    {
+      "canonical_id": "muse-ember-1.1",
+      "display_name": "muse-ember-1.1",
+      "provider": "Meta",
+      "composite_rank": null,
+      "composite_score": 61.96,
+      "pillars_covered": 1,
+      "pillar_scores": {
+        "objective_agentic": 65.91
+      },
+      "appearances": 1,
+      "scores": {
+        "livebench": 73.47
+      },
+      "ranks": {
+        "livebench": 17
       },
       "economics": {}
     },
@@ -4006,12 +4025,12 @@
       "scores": {
         "arena_text": 1441.29,
         "arena_coding": 1435.82,
-        "benchlm": 43.8
+        "benchlm": 43.9
       },
       "ranks": {
         "arena_text": 104,
         "arena_coding": 101,
-        "benchlm": 123
+        "benchlm": 122
       },
       "economics": {}
     },
@@ -4077,13 +4096,13 @@
         "arena_text": 1437.31,
         "arena_coding": 1419.04,
         "arena_vision": 1242.76,
-        "benchlm": 60.3
+        "benchlm": 59.9
       },
       "ranks": {
         "arena_text": 108,
         "arena_coding": 106,
         "arena_vision": 64,
-        "benchlm": 54
+        "benchlm": 56
       },
       "economics": {}
     },
@@ -4177,7 +4196,7 @@
       "scores": {
         "arena_text": 1401.14,
         "arena_vision": 1198.5,
-        "benchlm": 43.7
+        "benchlm": 43.6
       },
       "ranks": {
         "arena_text": 171,
@@ -4205,7 +4224,7 @@
       "ranks": {
         "arena_text": 168,
         "arena_vision": 100,
-        "benchlm": 122
+        "benchlm": 123
       },
       "economics": {}
     },
@@ -4298,10 +4317,10 @@
       "economics": {
         "input_usd_1m": 0.08,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 0.33,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0058,
         "best_sub_plan": "Command Code GOAT"
       }
@@ -4342,7 +4361,7 @@
         "arena_text": 1435.0,
         "arena_coding": 1417.44,
         "arena_vision": 1211.73,
-        "benchlm": 54.9
+        "benchlm": 55.5
       },
       "ranks": {
         "arena_text": 113,
@@ -4420,10 +4439,10 @@
       "economics": {
         "input_usd_1m": 1.0,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 3.0,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0094,
         "best_sub_plan": "Command Code GOAT"
       }
@@ -4477,10 +4496,10 @@
       "economics": {
         "input_usd_1m": 1.25,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 2.5,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.2378,
         "best_sub_plan": "Grok 4.3 API · xAI API · global · standard · <200K input"
       }
@@ -4696,10 +4715,10 @@
       "economics": {
         "input_usd_1m": 10.0,
         "input_price_source": "rank_hle",
-        "input_price_fetched_at": "2026-12-08T04:51:48+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:12+00:00",
         "output_usd_1m": 50.0,
         "output_price_source": "rank_hle",
-        "output_price_fetched_at": "2026-12-08T04:51:48+00:00"
+        "output_price_fetched_at": "2026-12-09T01:44:12+00:00"
       }
     },
     {
@@ -4760,7 +4779,7 @@
         "arena_coding": 1483.92,
         "arena_vision": 1230.84,
         "arena_agent": -0.13,
-        "benchlm": 51.7,
+        "benchlm": 51.8,
         "tokenews_plans": 0.0059
       },
       "ranks": {
@@ -4768,16 +4787,16 @@
         "arena_coding": 84,
         "arena_vision": 74,
         "arena_agent": 70,
-        "benchlm": 86,
+        "benchlm": 85,
         "tokenews_plans": 34
       },
       "economics": {
         "input_usd_1m": 0.3,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 1.2,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0059,
         "best_sub_plan": "Droid Max"
       }
@@ -4887,7 +4906,7 @@
       "ranks": {
         "arena_coding": 33,
         "arena_agent": 59,
-        "benchlm": 56
+        "benchlm": 55
       },
       "economics": {}
     },
@@ -4927,11 +4946,11 @@
       "appearances": 2,
       "scores": {
         "arena_text": 1363.56,
-        "benchlm": 43.8
+        "benchlm": 43.7
       },
       "ranks": {
         "arena_text": 215,
-        "benchlm": 124
+        "benchlm": 125
       },
       "economics": {}
     },
@@ -4961,10 +4980,10 @@
       "economics": {
         "input_usd_1m": 0.3,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 1.2,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.012,
         "best_sub_plan": "MiniMax Token Plan Plus"
       }
@@ -5032,7 +5051,7 @@
         "arena_text": 145,
         "arena_coding": 129,
         "arena_vision": 79,
-        "benchlm": 130
+        "benchlm": 129
       },
       "economics": {}
     },
@@ -5090,7 +5109,7 @@
       "scores": {
         "arena_text": 1374.31,
         "arena_vision": 1161.76,
-        "benchlm": 39.0
+        "benchlm": 39.1
       },
       "ranks": {
         "arena_text": 204,
@@ -5160,7 +5179,7 @@
         "arena_text": 118,
         "arena_coding": 151,
         "arena_vision": 71,
-        "benchlm": 134
+        "benchlm": 133
       },
       "economics": {}
     },
@@ -5198,13 +5217,13 @@
         "arena_text": 1433.69,
         "arena_coding": 1437.19,
         "arena_agent": -0.11,
-        "benchlm": 43.3
+        "benchlm": 42.7
       },
       "ranks": {
         "arena_text": 117,
         "arena_coding": 99,
         "arena_agent": 67,
-        "benchlm": 129
+        "benchlm": 135
       },
       "economics": {}
     },
@@ -5430,7 +5449,7 @@
       "scores": {
         "arena_text": 1351.37,
         "arena_vision": 1180.09,
-        "benchlm": 35.6
+        "benchlm": 35.5
       },
       "ranks": {
         "arena_text": 228,
@@ -5535,7 +5554,7 @@
       "scores": {
         "arena_text": 1414.03,
         "arena_coding": 1329.93,
-        "benchlm": 34.4
+        "benchlm": 34.5
       },
       "ranks": {
         "arena_text": 154,
@@ -5913,7 +5932,7 @@
         "arena_text": 151,
         "arena_coding": 157,
         "arena_vision": 95,
-        "benchlm": 163
+        "benchlm": 164
       },
       "economics": {}
     },
@@ -6183,21 +6202,21 @@
       "appearances": 2,
       "scores": {
         "arena_coding": 1474.82,
-        "benchlm": 51.7,
+        "benchlm": 51.6,
         "tokenews_plans": 0.021
       },
       "ranks": {
         "arena_coding": 87,
-        "benchlm": 85,
+        "benchlm": 86,
         "tokenews_plans": 66
       },
       "economics": {
         "input_usd_1m": 0.95,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 4.0,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.021,
         "best_sub_plan": "Kimi Allegro"
       }
@@ -6858,7 +6877,7 @@
       "scores": {
         "arena_text": 1317.54,
         "arena_vision": 1097.22,
-        "benchlm": 30.6
+        "benchlm": 30.5
       },
       "ranks": {
         "arena_text": 277,
@@ -7042,7 +7061,7 @@
       "appearances": 2,
       "scores": {
         "arena_text": 1289.36,
-        "benchlm": 31.1
+        "benchlm": 31.2
       },
       "ranks": {
         "arena_text": 304,
@@ -7427,10 +7446,10 @@
       "economics": {
         "input_usd_1m": 0.07,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 0.281,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0006,
         "best_sub_plan": "OpenCode Go"
       }
@@ -7938,12 +7957,12 @@
       "scores": {
         "arena_text": 1261.77,
         "arena_vision": 1000.73,
-        "benchlm": 34.7
+        "benchlm": 34.8
       },
       "ranks": {
         "arena_text": 328,
         "arena_vision": 160,
-        "benchlm": 181
+        "benchlm": 180
       },
       "economics": {}
     },
@@ -8079,16 +8098,16 @@
       },
       "ranks": {
         "llm2014_logic": 37,
-        "benchlm": 31,
+        "benchlm": 30,
         "tokenews_plans": 37
       },
       "economics": {
         "input_usd_1m": 0.3,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 0.9,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.007,
         "best_sub_plan": "Command Code GOAT"
       }
@@ -8167,7 +8186,7 @@
       },
       "ranks": {
         "arena_coding": 135,
-        "benchlm": 180
+        "benchlm": 181
       },
       "economics": {}
     },
@@ -8304,7 +8323,7 @@
       },
       "ranks": {
         "arena_coding": 139,
-        "benchlm": 125
+        "benchlm": 124
       },
       "economics": {}
     },
@@ -8444,10 +8463,10 @@
       "economics": {
         "input_usd_1m": 30.0,
         "input_price_source": "rank_hle",
-        "input_price_fetched_at": "2026-12-08T04:51:48+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:12+00:00",
         "output_usd_1m": 180.0,
         "output_price_source": "rank_hle",
-        "output_price_fetched_at": "2026-12-08T04:51:48+00:00"
+        "output_price_fetched_at": "2026-12-09T01:44:12+00:00"
       }
     },
     {
@@ -8757,10 +8776,10 @@
       "economics": {
         "input_usd_1m": 0.3,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 1.2,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0032,
         "best_sub_plan": "OpenCode Go"
       }
@@ -9108,25 +9127,6 @@
       "economics": {}
     },
     {
-      "canonical_id": "smaug-nemotron-3.5-nvfp4",
-      "display_name": "smaug-nemotron-3.5-nvfp4",
-      "provider": "NVIDIA",
-      "composite_rank": null,
-      "composite_score": 13.77,
-      "pillars_covered": 1,
-      "pillar_scores": {
-        "objective_agentic": 14.65
-      },
-      "appearances": 1,
-      "scores": {
-        "livebench": 50.86
-      },
-      "ranks": {
-        "livebench": 40
-      },
-      "economics": {}
-    },
-    {
       "canonical_id": "vicuna-13b",
       "display_name": "Vicuna 13B",
       "provider": "Other",
@@ -9142,6 +9142,25 @@
       },
       "ranks": {
         "arena_text": 393
+      },
+      "economics": {}
+    },
+    {
+      "canonical_id": "smaug-nemotron-3.5-nvfp4",
+      "display_name": "smaug-nemotron-3.5-nvfp4",
+      "provider": "NVIDIA",
+      "composite_rank": null,
+      "composite_score": 13.68,
+      "pillars_covered": 1,
+      "pillar_scores": {
+        "objective_agentic": 14.55
+      },
+      "appearances": 1,
+      "scores": {
+        "livebench": 50.86
+      },
+      "ranks": {
+        "livebench": 41
       },
       "economics": {}
     },
@@ -9378,17 +9397,17 @@
       "display_name": "nemotron-super-vl-3.5",
       "provider": "NVIDIA",
       "composite_rank": null,
-      "composite_score": 12.68,
+      "composite_score": 12.61,
       "pillars_covered": 1,
       "pillar_scores": {
-        "objective_agentic": 13.49
+        "objective_agentic": 13.41
       },
       "appearances": 1,
       "scores": {
         "livebench": 50.57
       },
       "ranks": {
-        "livebench": 41
+        "livebench": 42
       },
       "economics": {}
     },
@@ -9881,17 +9900,17 @@
       "display_name": "nemotron-super-vl-3.5-nvfp4",
       "provider": "NVIDIA",
       "composite_rank": null,
-      "composite_score": 10.49,
+      "composite_score": 10.47,
       "pillars_covered": 1,
       "pillar_scores": {
-        "objective_agentic": 11.16
+        "objective_agentic": 11.14
       },
       "appearances": 1,
       "scores": {
         "livebench": 46.31
       },
       "ranks": {
-        "livebench": 43
+        "livebench": 44
       },
       "economics": {}
     },
@@ -9984,7 +10003,7 @@
       "appearances": 2,
       "scores": {
         "arena_coding": 1165.76,
-        "benchlm": 40.0
+        "benchlm": 40.1
       },
       "ranks": {
         "arena_coding": 163,
@@ -10248,7 +10267,7 @@
         "benchlm": 44.2
       },
       "ranks": {
-        "benchlm": 121
+        "benchlm": 120
       },
       "economics": {}
     },
@@ -10262,7 +10281,7 @@
       "pillar_scores": {},
       "appearances": 1,
       "scores": {
-        "benchlm": 33.5
+        "benchlm": 33.6
       },
       "ranks": {
         "benchlm": 189
@@ -10364,7 +10383,7 @@
       "pillar_scores": {},
       "appearances": 1,
       "scores": {
-        "benchlm": 45.8
+        "benchlm": 45.7
       },
       "ranks": {
         "benchlm": 106
@@ -10384,7 +10403,7 @@
         "benchlm": 63.6
       },
       "ranks": {
-        "benchlm": 38
+        "benchlm": 37
       },
       "economics": {}
     },
@@ -10401,7 +10420,7 @@
         "benchlm": 70.2
       },
       "ranks": {
-        "benchlm": 21
+        "benchlm": 22
       },
       "economics": {}
     },
@@ -10418,7 +10437,7 @@
         "benchlm": 49.8
       },
       "ranks": {
-        "benchlm": 90
+        "benchlm": 91
       },
       "economics": {}
     },
@@ -10432,10 +10451,10 @@
       "pillar_scores": {},
       "appearances": 1,
       "scores": {
-        "benchlm": 42.7
+        "benchlm": 42.8
       },
       "ranks": {
-        "benchlm": 135
+        "benchlm": 134
       },
       "economics": {}
     },
@@ -10449,7 +10468,7 @@
       "pillar_scores": {},
       "appearances": 1,
       "scores": {
-        "benchlm": 38.0
+        "benchlm": 38.1
       },
       "ranks": {
         "benchlm": 162
@@ -10483,7 +10502,7 @@
       "pillar_scores": {},
       "appearances": 1,
       "scores": {
-        "benchlm": 35.8
+        "benchlm": 35.9
       },
       "ranks": {
         "benchlm": 175
@@ -10520,7 +10539,7 @@
         "benchlm": 47.0
       },
       "ranks": {
-        "benchlm": 102
+        "benchlm": 103
       },
       "economics": {}
     },
@@ -10602,7 +10621,7 @@
       "pillar_scores": {},
       "appearances": 1,
       "scores": {
-        "benchlm": 14.1
+        "benchlm": 14.2
       },
       "ranks": {
         "benchlm": 208
@@ -10724,7 +10743,7 @@
         "benchlm": 43.2
       },
       "ranks": {
-        "benchlm": 131
+        "benchlm": 130
       },
       "economics": {}
     },
@@ -10758,7 +10777,7 @@
         "benchlm": 45.6
       },
       "ranks": {
-        "benchlm": 108
+        "benchlm": 109
       },
       "economics": {}
     },
@@ -10806,10 +10825,10 @@
       "pillar_scores": {},
       "appearances": 1,
       "scores": {
-        "benchlm": 63.2
+        "benchlm": 63.0
       },
       "ranks": {
-        "benchlm": 42
+        "benchlm": 43
       },
       "economics": {}
     },
@@ -10877,7 +10896,7 @@
         "benchlm": 43.1
       },
       "ranks": {
-        "benchlm": 133
+        "benchlm": 132
       },
       "economics": {}
     },
@@ -10894,7 +10913,7 @@
         "benchlm": 43.2
       },
       "ranks": {
-        "benchlm": 132
+        "benchlm": 131
       },
       "economics": {}
     },
@@ -10908,10 +10927,10 @@
       "pillar_scores": {},
       "appearances": 1,
       "scores": {
-        "benchlm": 37.7
+        "benchlm": 37.8
       },
       "ranks": {
-        "benchlm": 164
+        "benchlm": 163
       },
       "economics": {}
     },
@@ -10947,7 +10966,7 @@
       "pillar_scores": {},
       "appearances": 1,
       "scores": {
-        "benchlm": 58.9,
+        "benchlm": 59.0,
         "tokenews_plans": 0.0036
       },
       "ranks": {
@@ -10957,10 +10976,10 @@
       "economics": {
         "input_usd_1m": 0.15,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 0.47,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0036,
         "best_sub_plan": "Command Code Go"
       }
@@ -11009,7 +11028,7 @@
       "pillar_scores": {},
       "appearances": 1,
       "scores": {
-        "benchlm": 27.2
+        "benchlm": 27.1
       },
       "ranks": {
         "benchlm": 202
@@ -11082,10 +11101,10 @@
       "pillar_scores": {},
       "appearances": 1,
       "scores": {
-        "benchlm": 45.6
+        "benchlm": 45.7
       },
       "ranks": {
-        "benchlm": 109
+        "benchlm": 108
       },
       "economics": {}
     },
@@ -11124,10 +11143,10 @@
       "economics": {
         "input_usd_1m": 1.25,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 3.0,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0126,
         "best_sub_plan": "Command Code Go"
       }
@@ -11150,10 +11169,10 @@
       "economics": {
         "input_usd_1m": 0.4,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 1.2,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0548,
         "best_sub_plan": "Beam 1.0 API · Baseten Model API · Standard"
       }
@@ -11176,10 +11195,10 @@
       "economics": {
         "input_usd_1m": 0.5,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 2.5,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.01,
         "best_sub_plan": "Cursor Ultra (Standard) (Legacy)"
       }
@@ -11322,10 +11341,10 @@
       "economics": {
         "input_usd_1m": 0.37,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 1.25,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0147,
         "best_sub_plan": "Command Code Go"
       }
@@ -11428,10 +11447,10 @@
       "economics": {
         "input_usd_1m": 4.35,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 8.7,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.1872,
         "best_sub_plan": "MiMo V2.6 Pro UltraSpeed API"
       }
@@ -11474,10 +11493,10 @@
       "economics": {
         "input_usd_1m": 0.1,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 0.2,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0009,
         "best_sub_plan": "Command Code Go"
       }
@@ -11500,10 +11519,10 @@
       "economics": {
         "input_usd_1m": 0.2,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 0.5,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0077,
         "best_sub_plan": "Command Code Go"
       }
@@ -11526,10 +11545,10 @@
       "economics": {
         "input_usd_1m": 0.16,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 0.64,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0044,
         "best_sub_plan": "Command Code Go"
       }
@@ -11552,10 +11571,10 @@
       "economics": {
         "input_usd_1m": 5.0,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 12.0,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.335,
         "best_sub_plan": "Command Code GOAT"
       }
@@ -11578,10 +11597,10 @@
       "economics": {
         "input_usd_1m": 0.1,
         "input_price_source": "tokenews_plans",
-        "input_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "input_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "output_usd_1m": 0.5,
         "output_price_source": "tokenews_plans",
-        "output_price_fetched_at": "2026-12-08T04:51:49+00:00",
+        "output_price_fetched_at": "2026-12-09T01:44:13+00:00",
         "best_sub_usd_1m": 0.0024,
         "best_sub_plan": "Command Code Go"
       }
