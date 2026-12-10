@@ -11,7 +11,7 @@
   "dataset_url": "https://livebench.ai/data/20261106/table.csv",
   "license_note": "Primary source · Official LiveBench 2.0 CSV & Apache-2.0 harness",
   "published_at": "2026-11-06",
-  "fetched_at": "2026-12-09T01:44:10+00:00",
+  "fetched_at": "2026-12-10T06:09:26+00:00",
   "status": "ok",
   "row_count": 46,
   "entries": [
