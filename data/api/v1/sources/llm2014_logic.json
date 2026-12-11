@@ -11,7 +11,7 @@
   "dataset_url": "https://llm2014.github.io/llm_benchmark/data/logic/2026-12.csv",
   "license_note": "Primary source · Private rolling anti-contamination logic benchmark (attribution preserved)",
   "published_at": "2026-12",
-  "fetched_at": "2026-12-10T06:09:27+00:00",
+  "fetched_at": "2026-12-11T07:58:01+00:00",
   "status": "ok",
   "row_count": 41,
   "entries": [

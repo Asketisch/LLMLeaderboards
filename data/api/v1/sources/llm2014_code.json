@@ -11,7 +11,7 @@
   "dataset_url": "https://llm2014.github.io/llm_benchmark/data/code_v3/2026-12.csv",
   "license_note": "Primary source · Private rolling multi-language engineering tasks (attribution preserved)",
   "published_at": "2026-12",
-  "fetched_at": "2026-12-10T06:09:27+00:00",
+  "fetched_at": "2026-12-11T07:58:01+00:00",
   "status": "ok",
   "row_count": 29,
   "entries": [
@@ -71,16 +71,16 @@
       "model_name": "MiniMax-M4 (max)",
       "canonical_id": "minimax-m4",
       "provider": "MiniMax",
-      "score": 52.06,
+      "score": 51.62,
       "metrics": {
-        "tasks_passed": 7,
+        "tasks_passed": 8,
         "scaffold": "Claude Code",
-        "eval_cost_usd": 38.57,
+        "eval_cost_usd": 46.55,
         "Simple Model(H)": "4/A",
         "Animation(J)": "7/A",
         "Data Process(K)": "6/B+",
         "Science(M)": "7/A",
-        "Debug(O)": "22/C"
+        "Rust App(N)": "18/B"
       }
     },
     {
