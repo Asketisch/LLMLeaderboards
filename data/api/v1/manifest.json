@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-11T07:58:03+00:00",
+  "generated_at": "2026-12-12T08:05:02+00:00",
   "total_redistributable_sources": 11,
   "primary_composite_sources": 8,
-  "unified_model_count": 496,
-  "ranked_composite_count": 58,
+  "unified_model_count": 498,
+  "ranked_composite_count": 56,
   "http_stats": {
     "unique_requests": 18,
     "deduplicated_cache_hits": 3
@@ -32,7 +32,7 @@
       "status": "ok",
       "row_count": 427,
       "published_at": "2026-11-22",
-      "fetched_at": "2026-12-11T07:58:00+00:00",
+      "fetched_at": "2026-12-12T08:05:00+00:00",
       "last_sync_attempt": null
     },
     {
@@ -52,7 +52,7 @@
       "status": "ok",
       "row_count": 166,
       "published_at": "2026-12-10",
-      "fetched_at": "2026-12-11T07:58:00+00:00",
+      "fetched_at": "2026-12-12T08:05:00+00:00",
       "last_sync_attempt": null
     },
     {
@@ -72,7 +72,7 @@
       "status": "ok",
       "row_count": 170,
       "published_at": "2026-11-25",
-      "fetched_at": "2026-12-11T07:58:00+00:00",
+      "fetched_at": "2026-12-12T08:05:00+00:00",
       "last_sync_attempt": null
     },
     {
@@ -92,7 +92,7 @@
       "status": "ok",
       "row_count": 75,
       "published_at": "2026-12-10",
-      "fetched_at": "2026-12-11T07:58:00+00:00",
+      "fetched_at": "2026-12-12T08:05:00+00:00",
       "last_sync_attempt": null
     },
     {
@@ -110,9 +110,9 @@
       "dataset_url": "https://livebench.ai/data/20261106/table.csv",
       "license_note": "Primary source · Official LiveBench 2.0 CSV & Apache-2.0 harness",
       "status": "ok",
-      "row_count": 46,
+      "row_count": 47,
       "published_at": "2026-11-06",
-      "fetched_at": "2026-12-11T07:58:01+00:00",
+      "fetched_at": "2026-12-12T08:05:00+00:00",
       "last_sync_attempt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "ok",
       "row_count": 41,
       "published_at": "2026-12",
-      "fetched_at": "2026-12-11T07:58:01+00:00",
+      "fetched_at": "2026-12-12T08:05:00+00:00",
       "last_sync_attempt": null
     },
     {
@@ -150,9 +150,9 @@
       "dataset_url": "https://llm2014.github.io/llm_benchmark/data/code_v3/2026-12.csv",
       "license_note": "Primary source · Private rolling multi-language engineering tasks (attribution preserved)",
       "status": "ok",
-      "row_count": 29,
+      "row_count": 25,
       "published_at": "2026-12",
-      "fetched_at": "2026-12-11T07:58:01+00:00",
+      "fetched_at": "2026-12-12T08:05:01+00:00",
       "last_sync_attempt": null
     },
     {
@@ -171,8 +171,8 @@
       "license_note": "HLE reports compiled by Rank; third-party source terms also apply · Rank Data Reuse v1.0",
       "status": "ok",
       "row_count": 20,
-      "published_at": "2026-11-19T19:30:08.259Z",
-      "fetched_at": "2026-12-11T07:58:02+00:00",
+      "published_at": "2026-12-12T02:53:09.544Z",
+      "fetched_at": "2026-12-12T08:05:01+00:00",
       "last_sync_attempt": null
     },
     {
@@ -190,9 +190,9 @@
       "dataset_url": "https://benchlm.ai/data/leaderboard.json",
       "license_note": "CC BY-NC 4.0 (Data from BenchLM.ai; excluded from our composite to avoid double-counting LiveBench/Vals)",
       "status": "ok",
-      "row_count": 209,
-      "published_at": "December 11, 2026",
-      "fetched_at": "2026-12-11T07:58:02+00:00",
+      "row_count": 210,
+      "published_at": "December 12, 2026",
+      "fetched_at": "2026-12-12T08:05:01+00:00",
       "last_sync_attempt": null
     },
     {
@@ -210,9 +210,9 @@
       "dataset_url": "https://llmleaderboard.com/benchmarks/agent-index",
       "license_note": "Rank Data Reuse v1.0 (excluded from our composite to avoid double-counting LiveBench Agentic/Browser)",
       "status": "ok",
-      "row_count": 26,
+      "row_count": 29,
       "published_at": null,
-      "fetched_at": "2026-12-11T07:58:03+00:00",
+      "fetched_at": "2026-12-12T08:05:02+00:00",
       "last_sync_attempt": null
     },
     {
@@ -230,9 +230,9 @@
       "dataset_url": "https://tokenews.xyz/data/explorer.json",
       "license_note": "Unique subscription quota cost-effectiveness only (duplicated Arena/AA scoreboards stripped)",
       "status": "ok",
-      "row_count": 109,
+      "row_count": 112,
       "published_at": "2026-12-02",
-      "fetched_at": "2026-12-11T07:58:03+00:00",
+      "fetched_at": "2026-12-12T08:05:02+00:00",
       "last_sync_attempt": null
     }
   ],

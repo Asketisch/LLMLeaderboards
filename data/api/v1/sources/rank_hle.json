@@ -10,8 +10,8 @@
   "upstream_url": "https://llmleaderboard.com/",
   "dataset_url": "https://llmleaderboard.com/api/benchmarks/hle?type=all",
   "license_note": "HLE reports compiled by Rank; third-party source terms also apply · Rank Data Reuse v1.0",
-  "published_at": "2026-11-19T19:30:08.259Z",
-  "fetched_at": "2026-12-11T07:58:02+00:00",
+  "published_at": "2026-12-12T02:53:09.544Z",
+  "fetched_at": "2026-12-12T08:05:01+00:00",
   "status": "ok",
   "row_count": 20,
   "entries": [
