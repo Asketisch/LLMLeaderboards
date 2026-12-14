@@ -114,7 +114,29 @@ class CollectorPipelineTest(unittest.TestCase):
         self.assertEqual(entries[0].canonical_id, "claude-opus-5.5")
         self.assertGreater(entries[0].score, 85.0)
         self.assertEqual(entries[0].metrics["tasks_passed"], 3)
+        # Pending 计入暂估，不把待测当 0 分
+        self.assertEqual(entries[0].metrics["score_status"], "provisional")
+        self.assertEqual(entries[0].metrics["tasks_pending"], 1)
         self.assertEqual(entries[1].canonical_id, "qwen4-max")
+        # Skip/Failed 视为已结算 0 分，整行可进综合
+        self.assertEqual(entries[1].metrics["score_status"], "final")
+        self.assertEqual(entries[1].metrics["tasks_settled"], 4)
+
+    def test_llm2014_timeout_marks_provisional_not_zero(self) -> None:
+        """Timeout 等无法判定结果应标 provisional，不得当成失败 0 分拉低均分。"""
+        score, metrics = LLM2014GitHubFetcher._extract_code_v3_score(
+            {
+                "Model": "MiniMax-M4 (max)",
+                "Simple": "Pass",
+                "Metal": "Timeout(132.23)",
+                "Science": "7/A",
+            }
+        )
+        self.assertIsNotNone(score)
+        self.assertGreater(float(score), 70.0)
+        self.assertEqual(metrics["score_status"], "provisional")
+        self.assertEqual(metrics["tasks_unresolved"], 1)
+        self.assertEqual(metrics["tasks_settled"], 2)
 
     def test_livebench_csv_parser_computes_average(self) -> None:
         csv_sample = (
@@ -128,6 +150,50 @@ class CollectorPipelineTest(unittest.TestCase):
         self.assertEqual(entries[0].canonical_id, "claude-3.5-sonnet")
         self.assertEqual(entries[0].score, 60.0)
         self.assertEqual(entries[0].rank, 1)
+
+    def test_livebench_applies_official_overall_weights(self) -> None:
+        """无显式总分时，应读取顶层 _overall_weights（Long Agentic×2, Coding/Design×1.5）。"""
+        csv_sample = (
+            "model,Long Agentic,Reasoning,Coding,Browser,Data Analysis,Research,Design\n"
+            "gemini-4-neon,82.6,89.6,89.7,95.6,85.3,94.5,81.5\n"
+            "gpt-6.3-astra,74.4,90.1,89.1,96.6,82.9,86.8,84.3\n"
+        )
+        categories = {
+            "Long Agentic": ["long_agentic"],
+            "Reasoning": ["reasoning"],
+            "Coding": ["coding"],
+            "Browser": ["browser"],
+            "Data Analysis": ["data_analysis"],
+            "Research": ["research"],
+            "Design": ["design"],
+            "_overall_weights": {
+                "Long Agentic": 2.0,
+                "Coding": 1.5,
+                "Design": 1.5,
+            },
+        }
+        fetcher = LiveBenchFetcher(self.dummy_meta, self.normalizer)
+        entries = fetcher.parse_csv_text(csv_sample, categories_meta=categories)
+        by_id = {e.canonical_id: e for e in entries}
+        # 官方加权均分，而非七项等权
+        self.assertEqual(by_id["gemini-4-neon"].score, 87.44)
+        self.assertEqual(by_id["gpt-6.3-astra"].score, 85.03)
+        self.assertEqual(by_id["gemini-4-neon"].rank, 1)
+
+    def test_livebench_prefers_explicit_overall_over_weights(self) -> None:
+        csv_sample = (
+            "model,Global Average,Coding,Design,Long Agentic\n"
+            "model-a,99.0,10.0,10.0,10.0\n"
+        )
+        categories = {
+            "Coding": ["coding"],
+            "Design": ["design"],
+            "Long Agentic": ["long_agentic"],
+            "_overall_weights": {"Coding": 1.5, "Design": 1.5, "Long Agentic": 2.0},
+        }
+        fetcher = LiveBenchFetcher(self.dummy_meta, self.normalizer)
+        entries = fetcher.parse_csv_text(csv_sample, categories_meta=categories)
+        self.assertEqual(entries[0].score, 99.0)
 
     def test_arena_rows_parser_filters_overall_and_sorts(self) -> None:
         rows = [
@@ -252,6 +318,225 @@ class CollectorPipelineTest(unittest.TestCase):
 
         neon = [m for m in unified["models"] if m["canonical_id"] == "gemini-4-neon"][0]
         self.assertEqual(neon["economics"]["best_sub_usd_1m"], 0.045)
+
+    def test_provisional_scores_excluded_from_board_normalization(self) -> None:
+        """含 Pending 的工程分可展示，但不进入该榜归一化，也不抬高综合分。"""
+        meta_map = {
+            "llm2014_code": {
+                "pillar": "private_rolling",
+                "pillar_subweight": 1.0,
+                "include_in_composite": True,
+                "higher_is_better": True,
+                "category": "coding",
+            },
+            "livebench": {
+                "pillar": "objective_agentic",
+                "pillar_subweight": 1.0,
+                "include_in_composite": True,
+                "higher_is_better": True,
+                "category": "general",
+            },
+        }
+        unified = build_unified_models(
+            [
+                {
+                    "source_id": "llm2014_code",
+                    "entries": [
+                        {
+                            "rank": 1,
+                            "model_name": "Gemini 4 Neon",
+                            "canonical_id": "gemini-4-neon",
+                            "provider": "Google",
+                            "score": 99.0,
+                            "metrics": {"score_status": "provisional", "tasks_pending": 2},
+                        },
+                        {
+                            "rank": 2,
+                            "model_name": "GPT-6.3 Astra",
+                            "canonical_id": "gpt-6.3-astra",
+                            "provider": "OpenAI",
+                            "score": 65.0,
+                            "metrics": {"score_status": "final", "tasks_pending": 0},
+                        },
+                    ],
+                },
+                {
+                    "source_id": "livebench",
+                    "entries": [
+                        {
+                            "rank": 1,
+                            "model_name": "Gemini 4 Neon",
+                            "canonical_id": "gemini-4-neon",
+                            "provider": "Google",
+                            "score": 88.0,
+                        },
+                        {
+                            "rank": 2,
+                            "model_name": "GPT-6.3 Astra",
+                            "canonical_id": "gpt-6.3-astra",
+                            "provider": "OpenAI",
+                            "score": 86.0,
+                        },
+                    ],
+                },
+            ],
+            catalog_meta=meta_map,
+        )
+        by_id = {m["canonical_id"]: m for m in unified["models"]}
+        # 展示仍保留暂估工程分
+        self.assertEqual(by_id["gemini-4-neon"]["scores"]["llm2014_code"], 99.0)
+        self.assertIn("llm2014_code", by_id["gemini-4-neon"].get("provisional_sources", []))
+        # Neon 的工程暂估分不进 private_rolling；Astra 正式分可撑起该维
+        self.assertNotIn("private_rolling", by_id["gemini-4-neon"]["pillar_scores"])
+        self.assertIn("private_rolling", by_id["gpt-6.3-astra"]["pillar_scores"])
+        self.assertIn("sources_used", by_id["gpt-6.3-astra"]["composite_breakdown"])
+        self.assertIn(
+            "llm2014_code",
+            by_id["gemini-4-neon"]["composite_breakdown"]["provisional_sources_excluded"],
+        )
+
+    def test_provider_label_swap_does_not_change_composite(self) -> None:
+        """交换厂商标签不得改变综合分（无厂商特判加权）。"""
+        meta_map = {
+            "livebench": {
+                "pillar": "objective_agentic",
+                "pillar_subweight": 1.0,
+                "include_in_composite": True,
+                "higher_is_better": True,
+                "category": "general",
+            },
+            "arena_coding": {
+                "pillar": "human_preference",
+                "pillar_subweight": 1.0,
+                "include_in_composite": True,
+                "higher_is_better": True,
+                "category": "coding",
+            },
+        }
+        base_entries = [
+            {
+                "source_id": "livebench",
+                "entries": [
+                    {
+                        "rank": 1,
+                        "model_name": "Model A",
+                        "canonical_id": "model-a",
+                        "provider": "Google",
+                        "score": 90.0,
+                    },
+                    {
+                        "rank": 2,
+                        "model_name": "Model B",
+                        "canonical_id": "model-b",
+                        "provider": "OpenAI",
+                        "score": 80.0,
+                    },
+                ],
+            },
+            {
+                "source_id": "arena_coding",
+                "entries": [
+                    {
+                        "rank": 1,
+                        "model_name": "Model A",
+                        "canonical_id": "model-a",
+                        "provider": "Google",
+                        "score": 1700.0,
+                    },
+                    {
+                        "rank": 2,
+                        "model_name": "Model B",
+                        "canonical_id": "model-b",
+                        "provider": "OpenAI",
+                        "score": 1600.0,
+                    },
+                ],
+            },
+        ]
+        swapped = json.loads(json.dumps(base_entries))
+        for snap in swapped:
+            for entry in snap["entries"]:
+                entry["provider"] = (
+                    "OpenAI" if entry["provider"] == "Google" else "Google"
+                )
+
+        base = build_unified_models(base_entries, catalog_meta=meta_map)
+        alt = build_unified_models(swapped, catalog_meta=meta_map)
+        base_scores = {
+            m["canonical_id"]: m["composite_score"] for m in base["models"] if m["composite_rank"]
+        }
+        alt_scores = {
+            m["canonical_id"]: m["composite_score"] for m in alt["models"] if m["composite_rank"]
+        }
+        self.assertEqual(base_scores, alt_scores)
+
+    def test_methodology_documents_effective_weights_and_external_reference(self) -> None:
+        unified = build_unified_models(
+            [
+                {
+                    "source_id": "livebench",
+                    "entries": [
+                        {
+                            "rank": 1,
+                            "model_name": "A",
+                            "canonical_id": "a",
+                            "provider": "Other",
+                            "score": 10,
+                        },
+                        {
+                            "rank": 2,
+                            "model_name": "B",
+                            "canonical_id": "b",
+                            "provider": "Other",
+                            "score": 9,
+                        },
+                    ],
+                },
+                {
+                    "source_id": "rank_hle",
+                    "entries": [
+                        {
+                            "rank": 1,
+                            "model_name": "A",
+                            "canonical_id": "a",
+                            "provider": "Other",
+                            "score": 50,
+                        },
+                        {
+                            "rank": 2,
+                            "model_name": "B",
+                            "canonical_id": "b",
+                            "provider": "Other",
+                            "score": 40,
+                        },
+                    ],
+                },
+            ],
+            catalog_meta={
+                "livebench": {
+                    "pillar": "objective_agentic",
+                    "pillar_subweight": 1.0,
+                    "include_in_composite": True,
+                    "category": "general",
+                },
+                "rank_hle": {
+                    "pillar": "frontier_exam",
+                    "pillar_subweight": 1.0,
+                    "include_in_composite": True,
+                    "category": "reasoning",
+                },
+            },
+        )
+        method = unified["methodology"]
+        self.assertIn("provisional", method["description"].lower())
+        self.assertIn("reference-only", method["description"].lower())
+        self.assertEqual(method["provisional_policy"], "exclude_from_board_normalization")
+        model_a = next(m for m in unified["models"] if m["canonical_id"] == "a")
+        breakdown = model_a["composite_breakdown"]
+        self.assertAlmostEqual(
+            sum(breakdown["effective_pillar_weights"].values()), 1.0, places=3
+        )
+        self.assertEqual(breakdown["confidence_factor"], 0.96)
 
     def test_offline_init_generates_complete_api_tree(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:

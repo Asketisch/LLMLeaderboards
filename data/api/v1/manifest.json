@@ -1,13 +1,13 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-14T06:11:35+00:00",
+  "generated_at": "2026-12-14T09:47:42+00:00",
   "total_redistributable_sources": 11,
   "primary_composite_sources": 8,
   "unified_model_count": 499,
   "ranked_composite_count": 57,
   "http_stats": {
-    "unique_requests": 18,
-    "deduplicated_cache_hits": 3
+    "unique_requests": 7,
+    "deduplicated_cache_hits": 1
   },
   "endpoints": {
     "manifest": "/api/v1/manifest.json",
@@ -112,7 +112,7 @@
       "status": "ok",
       "row_count": 47,
       "published_at": "2026-11-06",
-      "fetched_at": "2026-12-14T06:11:33+00:00",
+      "fetched_at": "2026-12-14T09:47:40+00:00",
       "last_sync_attempt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "ok",
       "row_count": 41,
       "published_at": "2026-12",
-      "fetched_at": "2026-12-14T06:11:33+00:00",
+      "fetched_at": "2026-12-14T09:47:41+00:00",
       "last_sync_attempt": null
     },
     {
@@ -152,7 +152,7 @@
       "status": "ok",
       "row_count": 26,
       "published_at": "2026-12",
-      "fetched_at": "2026-12-14T06:11:33+00:00",
+      "fetched_at": "2026-12-14T09:47:42+00:00",
       "last_sync_attempt": null
     },
     {

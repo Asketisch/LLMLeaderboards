@@ -90,6 +90,7 @@ def build_unified_models(
     meta_by_id = catalog_meta or {}
 
     models_index: Dict[str, Dict[str, Any]] = {}
+    # 仅用已结算（非 provisional）成绩做分榜归一化，避免 Pending 行抬高或压低他人
     normalized_by_source: Dict[str, Dict[str, float]] = {}
 
     for snap in snapshots:
@@ -113,6 +114,9 @@ def build_unified_models(
                 continue
 
             score = float(raw_sc)
+            emetrics = entry.get("metrics") or {}
+            # score_status=provisional：仍有 Pending/异常，保留展示分，不进综合归一化
+            is_provisional = str(emetrics.get("score_status") or "") == "provisional"
             prov = ModelNormalizer.canonicalize_provider(str(entry.get("provider", "Other")))
             record = models_index.setdefault(
                 cid,
@@ -128,29 +132,48 @@ def build_unified_models(
                     "scores": {},
                     "ranks": {},
                     "economics": {},
+                    "provisional_sources": [],
+                    "composite_breakdown": {},
                 },
             )
 
             prev = record["scores"].get(source_id)
-            is_better = (
+            is_better_display = (
                 prev is None
                 or (higher_is_better and score > float(prev))
                 or (not higher_is_better and score < float(prev))
             )
-            if is_better:
+            # 展示分：正式与暂估成绩中取更优（用户仍能看到 Pending 行的暂估分）
+            if is_better_display:
                 record["scores"][source_id] = round(score, 4 if not higher_is_better else 2)
                 record["ranks"][source_id] = rank
-                best_raw_for_source[cid] = score
-                # Prefer nicely capitalized human-readable model display names without variant parens
                 mname = str(entry.get("model_name") or cid)
                 if "(" not in mname and any(ch.isupper() for ch in mname):
                     record["display_name"] = mname
+
+            if is_provisional:
+                # 仅当本榜还没有正式分时标记暂估（避免正式分后再被 Pending 行刷回）
+                if cid not in best_raw_for_source and source_id not in record["provisional_sources"]:
+                    record["provisional_sources"].append(source_id)
+            else:
+                # 综合归一化只看已结算成绩，与展示分优劣无关
+                prev_final = best_raw_for_source.get(cid)
+                is_better_final = (
+                    prev_final is None
+                    or (higher_is_better and score > float(prev_final))
+                    or (not higher_is_better and score < float(prev_final))
+                )
+                if is_better_final:
+                    best_raw_for_source[cid] = score
+                if source_id in record["provisional_sources"]:
+                    record["provisional_sources"] = [
+                        s for s in record["provisional_sources"] if s != source_id
+                    ]
 
             if record["provider"] == "Other" and prov != "Other":
                 record["provider"] = prov
 
             # Harvest unified pricing & throughput metadata without duplicating benchmark scores
-            emetrics = entry.get("metrics") or {}
             econ = record["economics"]
             if emetrics.get("input_usd_1m") is not None:
                 econ["input_usd_1m"] = emetrics["input_usd_1m"]
@@ -193,6 +216,7 @@ def build_unified_models(
         record["appearances"] = len(eval_boards)
 
         pillar_buckets: Dict[str, List[tuple[float, float]]] = {}
+        sources_used: List[str] = []
         for sid, norm_map in normalized_by_source.items():
             if cid not in norm_map:
                 continue
@@ -201,6 +225,7 @@ def build_unified_models(
             subw = float(smeta.get("pillar_subweight") or 1.0)
             if pillar:
                 pillar_buckets.setdefault(pillar, []).append((norm_map[cid], subw))
+                sources_used.append(sid)
 
         pillar_scores: Dict[str, float] = {}
         for pillar, pairs in pillar_buckets.items():
@@ -210,15 +235,41 @@ def build_unified_models(
 
         record["pillar_scores"] = pillar_scores
         record["pillars_covered"] = len(pillar_scores)
+        sources_used.sort()
 
         if pillar_scores:
             covered_w = sum(p_weights.get(p, 0.25) for p in pillar_scores)
+            # 缺项后按已覆盖维度重归一：有效权重 = 名义权重 / 已覆盖权重之和
+            effective_weights = {
+                p: round(p_weights.get(p, 0.25) / covered_w, 4)
+                for p in pillar_scores
+            }
             raw_comp = sum(
                 pillar_scores[p] * p_weights.get(p, 0.25) for p in pillar_scores
             ) / (covered_w if covered_w > 0 else 1.0)
-            # Confidence factor rewards independent cross-ecosystem verification (2..4 pillars)
+            # 覆盖系数：2 维 0.94 … 4 维 1.00，奖励跨生态交叉验证
             confidence_factor = 0.92 + 0.02 * min(4, len(pillar_scores))
             record["composite_score"] = round(raw_comp * confidence_factor, 2)
+            record["composite_breakdown"] = {
+                "sources_used": sources_used,
+                "nominal_pillar_weights": {
+                    p: p_weights.get(p, 0.25) for p in pillar_scores
+                },
+                "effective_pillar_weights": effective_weights,
+                "confidence_factor": round(confidence_factor, 4),
+                "provisional_sources_excluded": sorted(record.get("provisional_sources") or []),
+            }
+        else:
+            record["composite_breakdown"] = {
+                "sources_used": [],
+                "nominal_pillar_weights": {},
+                "effective_pillar_weights": {},
+                "confidence_factor": None,
+                "provisional_sources_excluded": sorted(record.get("provisional_sources") or []),
+            }
+
+        if not record.get("provisional_sources"):
+            record.pop("provisional_sources", None)
 
     # Rank models verified by >= 2 independent primary pillars first, sorted by composite_score
     qualified = [m for m in models_index.values() if m["pillars_covered"] >= 2]
@@ -243,9 +294,26 @@ def build_unified_models(
         "schema_version": "2.0.0",
         "generated_at": utc_now_iso(),
         "methodology": {
-            "description": "Relative four-dimension composite based on Arena, LiveBench, LLM2014 and HLE reports aggregated by Rank. Coverage differs by model and overlap cannot be ruled out. BenchLM, Rank Agent Index and pricing tables are excluded from the composite.",
+            "description": (
+                "Relative four-dimension composite based on Arena, LiveBench, LLM2014 and HLE "
+                "reports aggregated by Rank. Each board is normalized within its own candidate set "
+                "(50% percentile + 50% p10-to-max). Missing pillars are omitted and remaining "
+                "weights are renormalized; a coverage factor 0.92–1.00 scales by pillar count. "
+                "Entries marked score_status=provisional (e.g. Pending tasks) are shown but excluded "
+                "from board normalization. BenchLM, Rank Agent Index, pricing tables and external "
+                "aggregators (AIHOT, Artificial Analysis) are reference-only and never calibrate ranks."
+            ),
+            "description_zh": (
+                "四维相对综合分：Arena、LiveBench、LLM2014、Rank 汇集的 HLE。"
+                "各榜在各自候选集内归一化（50% 分位 + 50% p10–max）；缺维不补零，"
+                "按已覆盖维度重归一权重，再乘覆盖系数 0.92–1.00。"
+                "含 Pending 等未结算任务的成绩标为 provisional，仅展示、不进归一化。"
+                "BenchLM、Rank Agent、定价表及 AIHOT/AA 等外部综合榜仅供核对，不按厂商调名次。"
+            ),
             "pillar_weights": p_weights,
+            "coverage_factor": "0.92 + 0.02 * pillars_covered (max 1.00)",
             "min_pillars_for_official_rank": 2,
+            "provisional_policy": "exclude_from_board_normalization",
         },
         "model_count": len(sorted_models),
         "ranked_composite_count": len(qualified),

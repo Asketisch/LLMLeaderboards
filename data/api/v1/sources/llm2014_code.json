@@ -11,7 +11,7 @@
   "dataset_url": "https://llm2014.github.io/llm_benchmark/data/code_v3/2026-12.csv",
   "license_note": "Primary source · Private rolling multi-language engineering tasks (attribution preserved)",
   "published_at": "2026-12",
-  "fetched_at": "2026-12-14T06:11:33+00:00",
+  "fetched_at": "2026-12-14T09:47:42+00:00",
   "status": "ok",
   "row_count": 26,
   "entries": [
@@ -22,14 +22,19 @@
       "provider": "Google",
       "score": 70.74,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 7,
+        "tasks_pending": 2,
+        "tasks_unresolved": 0,
         "tasks_passed": 7,
+        "score_status": "provisional",
         "scaffold": "OpenCode CLI",
         "eval_cost_usd": 27.64,
         "Simple Model(H)": "4/A",
         "Animation(J)": "6/A+",
         "Data Process(K)": "Pass",
-        "Science(M)": "8/B+",
-        "Debug(O)": "10/B+"
+        "Metal(L)": "Pending",
+        "Science(M)": "8/B+"
       }
     },
     {
@@ -39,7 +44,12 @@
       "provider": "Anthropic",
       "score": 67.14,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 8,
+        "tasks_pending": 1,
+        "tasks_unresolved": 0,
         "tasks_passed": 7,
+        "score_status": "provisional",
         "scaffold": "Claude Code",
         "eval_cost_usd": 515.59,
         "Simple Model(H)": "Pass",
@@ -56,14 +66,19 @@
       "provider": "OpenAI",
       "score": 65.29,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 8,
+        "score_status": "final",
         "scaffold": "Codex CLI",
         "eval_cost_usd": 34.07,
         "Simple Model(H)": "Pass",
         "Animation(J)": "Perfect",
         "Data Process(K)": "Pass",
-        "Science(M)": "8/A",
-        "Rust App(N)": "2/A+"
+        "Metal(L)": "Skip",
+        "Science(M)": "8/A"
       }
     },
     {
@@ -73,7 +88,12 @@
       "provider": "OpenAI",
       "score": 61.72,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 8,
+        "score_status": "final",
         "scaffold": "Codex CLI",
         "eval_cost_usd": 42.28,
         "Simple Model(H)": "Pass",
@@ -90,14 +110,19 @@
       "provider": "MiniMax",
       "score": 51.62,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 8,
+        "tasks_pending": 0,
+        "tasks_unresolved": 1,
         "tasks_passed": 8,
+        "score_status": "provisional",
         "scaffold": "Claude Code",
         "eval_cost_usd": 46.55,
         "Simple Model(H)": "4/A",
         "Animation(J)": "7/A",
         "Data Process(K)": "6/B+",
-        "Science(M)": "7/A",
-        "Rust App(N)": "18/B"
+        "Metal(L)": "Timeout(132.23)",
+        "Science(M)": "7/A"
       }
     },
     {
@@ -107,14 +132,19 @@
       "provider": "Google",
       "score": 47.0,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 8,
+        "score_status": "final",
         "scaffold": "OpenCode CLI",
         "eval_cost_usd": 12.39,
         "Simple Model(H)": "6/B+",
         "Animation(J)": "10/B",
         "Data Process(K)": "Pass",
-        "Science(M)": "10/B",
-        "Rust App(N)": "13/B"
+        "Metal(L)": "Skip",
+        "Science(M)": "10/B"
       }
     },
     {
@@ -124,14 +154,19 @@
       "provider": "OpenAI",
       "score": 43.97,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 6,
+        "score_status": "final",
         "scaffold": "Codex CLI",
         "eval_cost_usd": 24.39,
         "Simple Model(H)": "Pass",
         "Animation(J)": "10/A",
         "Data Process(K)": "6/A",
-        "Science(M)": "9/A",
-        "Rust App(N)": "16/B"
+        "Metal(L)": "Skip",
+        "Science(M)": "9/A"
       }
     },
     {
@@ -141,7 +176,12 @@
       "provider": "DeepSeek",
       "score": 41.43,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 8,
+        "score_status": "final",
         "scaffold": "DSH",
         "eval_cost_usd": 11.59,
         "Simple Model(H)": "10/B+",
@@ -158,7 +198,12 @@
       "provider": "Tencent",
       "score": 40.97,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 9,
+        "score_status": "final",
         "scaffold": "Claude Code",
         "eval_cost_usd": 51.89,
         "Simple Model(H)": "10/B",
@@ -175,7 +220,12 @@
       "provider": "OpenAI",
       "score": 39.72,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 5,
+        "score_status": "final",
         "scaffold": "Codex CLI",
         "eval_cost_usd": 55.73,
         "Simple Model(H)": "5/A+",
@@ -192,7 +242,12 @@
       "provider": "Moonshot AI",
       "score": 30.12,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 8,
+        "score_status": "final",
         "scaffold": "Kimi Code",
         "eval_cost_usd": 113.18,
         "Simple Model(H)": "5/B+",
@@ -209,14 +264,19 @@
       "provider": "Google",
       "score": 28.43,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 5,
+        "score_status": "final",
         "scaffold": "OpenCode CLI",
         "eval_cost_usd": 13.53,
         "Simple Model(H)": "10/B",
         "Animation(J)": "11/B",
         "Data Process(K)": "5/A",
         "Metal(L)": "13/C+",
-        "Rust App(N)": "13/B"
+        "Science(M)": "Skip"
       }
     },
     {
@@ -226,14 +286,19 @@
       "provider": "Zhipu AI",
       "score": 25.83,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 6,
+        "score_status": "final",
         "scaffold": "Claude Code",
         "eval_cost_usd": 147.28,
         "Simple Model(H)": "6/B+",
         "Animation(J)": "14/B",
         "Data Process(K)": "Failed",
-        "Science(M)": "22/B",
-        "Debug(O)": "22/D"
+        "Metal(L)": "Skip",
+        "Science(M)": "22/B"
       }
     },
     {
@@ -243,14 +308,19 @@
       "provider": "Alibaba / Qwen",
       "score": 24.46,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 7,
+        "score_status": "final",
         "scaffold": "Claude Code",
         "eval_cost_usd": 16.5,
         "Simple Model(H)": "10/B",
         "Animation(J)": "20/C",
         "Data Process(K)": "8/B",
-        "Science(M)": "19/C",
-        "Debug(O)": "20/C"
+        "Metal(L)": "Skip",
+        "Science(M)": "19/C"
       }
     },
     {
@@ -260,14 +330,19 @@
       "provider": "StepFun",
       "score": 16.08,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 5,
+        "score_status": "final",
         "scaffold": "Claude Code",
         "eval_cost_usd": 40.63,
         "Simple Model(H)": "8/B",
         "Animation(J)": "23/C",
         "Data Process(K)": "15/C",
-        "Science(M)": "20/C",
-        "Debug(O)": "Failed"
+        "Metal(L)": "Skip",
+        "Science(M)": "20/C"
       }
     },
     {
@@ -277,7 +352,12 @@
       "provider": "Zhipu AI",
       "score": 15.64,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 5,
+        "score_status": "final",
         "scaffold": "Claude Code",
         "eval_cost_usd": 116.61,
         "Simple Model(H)": "8/B+",
@@ -294,12 +374,19 @@
       "provider": "xAI",
       "score": 14.14,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 3,
+        "score_status": "final",
         "scaffold": "Grok Build",
         "eval_cost_usd": 32.79,
         "Simple Model(H)": "8/B",
         "Animation(J)": "14/C+",
-        "Data Process(K)": "12/C+"
+        "Data Process(K)": "12/C+",
+        "Metal(L)": "Skip",
+        "Science(M)": "Skip"
       }
     },
     {
@@ -309,13 +396,19 @@
       "provider": "Meta",
       "score": 12.57,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 4,
+        "score_status": "final",
         "scaffold": "Claude Code",
         "eval_cost_usd": 0.4,
         "Simple Model(H)": "12/B",
         "Animation(J)": "26/C",
-        "Science(M)": "22/C",
-        "Debug(O)": "26/D"
+        "Data Process(K)": "Skip",
+        "Metal(L)": "Skip",
+        "Science(M)": "22/C"
       }
     },
     {
@@ -325,13 +418,19 @@
       "provider": "Tencent",
       "score": 11.77,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 3,
+        "score_status": "final",
         "scaffold": "Claude Code",
         "eval_cost_usd": 0.52,
         "Simple Model(H)": "8/B",
         "Animation(J)": "22/C",
-        "Science(M)": "21/C",
-        "Debug(O)": "Failed"
+        "Data Process(K)": "Skip",
+        "Metal(L)": "Skip",
+        "Science(M)": "21/C"
       }
     },
     {
@@ -341,12 +440,18 @@
       "provider": "Alibaba / Qwen",
       "score": 10.51,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 4,
+        "score_status": "final",
         "scaffold": "Claude Code",
         "eval_cost_usd": 102.92,
         "Simple Model(H)": "8/B",
         "Animation(J)": "21/C",
         "Data Process(K)": "13/D",
+        "Metal(L)": "Skip",
         "Science(M)": "26/D"
       }
     },
@@ -357,12 +462,18 @@
       "provider": "Xiaomi",
       "score": 8.62,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 2,
+        "score_status": "final",
         "scaffold": "Claude Code",
         "eval_cost_usd": 2.59,
         "Simple Model(H)": "16/C",
         "Animation(J)": "14/B",
         "Data Process(K)": "Failed",
+        "Metal(L)": "Skip",
         "Science(M)": "Failed"
       }
     },
@@ -373,12 +484,19 @@
       "provider": "Anthropic",
       "score": 7.4,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 2,
+        "score_status": "final",
         "scaffold": "Claude Code",
         "eval_cost_usd": 4.0,
         "Simple Model(H)": "14/B",
         "Animation(J)": "Failed",
-        "Data Process(K)": "28/D+"
+        "Data Process(K)": "28/D+",
+        "Metal(L)": "Skip",
+        "Science(M)": "Skip"
       }
     },
     {
@@ -388,12 +506,19 @@
       "provider": "ByteDance",
       "score": 6.3,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 2,
+        "score_status": "final",
         "scaffold": "Claude Code",
         "eval_cost_usd": 13.83,
         "Simple Model(H)": "11/B",
         "Animation(J)": "Failed",
-        "Data Process(K)": "30/D"
+        "Data Process(K)": "30/D",
+        "Metal(L)": "Skip",
+        "Science(M)": "Skip"
       }
     },
     {
@@ -403,11 +528,19 @@
       "provider": "Baidu",
       "score": 5.48,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 1,
+        "score_status": "final",
         "scaffold": "Claude Code",
         "eval_cost_usd": 1.03,
         "Simple Model(H)": "8/B",
-        "Animation(J)": "Failed"
+        "Animation(J)": "Failed",
+        "Data Process(K)": "Skip",
+        "Metal(L)": "Skip",
+        "Science(M)": "Skip"
       }
     },
     {
@@ -417,11 +550,19 @@
       "provider": "Zhipu AI",
       "score": 5.48,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 1,
+        "score_status": "final",
         "scaffold": "Claude Code",
         "eval_cost_usd": 0.63,
         "Simple Model(H)": "9/B",
-        "Animation(J)": "Failed"
+        "Animation(J)": "Failed",
+        "Data Process(K)": "Skip",
+        "Metal(L)": "Skip",
+        "Science(M)": "Skip"
       }
     },
     {
@@ -431,12 +572,19 @@
       "provider": "MiniMax",
       "score": 3.2,
       "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
         "tasks_passed": 1,
+        "score_status": "final",
         "scaffold": "Claude Code",
         "eval_cost_usd": 0.57,
         "Simple Model(H)": "15/C",
         "Animation(J)": "Failed",
-        "Rust App(N)": "Failed"
+        "Data Process(K)": "Skip",
+        "Metal(L)": "Skip",
+        "Science(M)": "Skip"
       }
     }
   ],

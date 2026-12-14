@@ -164,12 +164,18 @@ class LLM2014GitHubFetcher(BaseFetcher):
     def _extract_code_v3_score(
         cls, row: Dict[str, Any]
     ) -> Tuple[Optional[float], Dict[str, Any]]:
-        """Scores LLM2014 code_v3 engineering tasks using benchmark-domain.js grade hierarchy
-        (Perfect=100, Pass=90, A+=80, A=70, B+=60, B=50, C+=40, C=30, D+=20, D=10, Failed/Skip=0;
-        Pending tasks are still in progress and excluded from the denominator)."""
+        """按 LLM2014 code_v3 等级计分。
+
+        等级：Perfect=100, Pass=90, A+=80 … D=10；Failed/Skip=0。
+        Pending / Timeout / 无法解析的单元格记为未结算：仍可算出暂估均分供展示，
+        但会标记 score_status=provisional，综合榜归一化时排除该条。
+        """
         aux_cols = {"模型", "model", "name", "scaffold", "ide/cli", "think", "unprompted", "总扣分"}
         task_points: List[float] = []
         passed_count = 0
+        pending_count = 0
+        unresolved_count = 0
+        tasks_total = 0
         total_cost_usd = 0.0
         has_cost = False
         compact_grades: Dict[str, Any] = {}
@@ -181,17 +187,27 @@ class LLM2014GitHubFetcher(BaseFetcher):
             if col.lower() in aux_cols:
                 continue
             cell = str(raw_val or "").strip()
-            if not cell or cell.lower().startswith("pending"):
+            if not cell:
                 continue
 
+            tasks_total += 1
             lower_cell = cell.lower()
+
+            # 待测：不计入均分分母，标记暂估
+            if lower_cell.startswith("pending"):
+                pending_count += 1
+                compact_grades[col] = "Pending"
+                continue
+
             if lower_cell == "pass":
                 task_points.append(90.0)
                 passed_count += 1
                 compact_grades[col] = "Pass"
                 continue
             if lower_cell == "skip":
+                # Skip 视为已结算的 0 分
                 task_points.append(0.0)
+                compact_grades[col] = "Skip"
                 continue
             if lower_cell.startswith("failed"):
                 task_points.append(0.0)
@@ -226,12 +242,35 @@ class LLM2014GitHubFetcher(BaseFetcher):
                         has_cost = True
                     except ValueError:
                         pass
+                continue
 
-        if not task_points:
+            # Timeout 等无法判定结果：不进分母，标记暂估
+            unresolved_count += 1
+            compact_grades[col] = cell[:32]
+
+        if not task_points and pending_count == 0 and unresolved_count == 0:
             return None, {}
+        if not task_points:
+            return None, {
+                "tasks_total": tasks_total,
+                "tasks_settled": 0,
+                "tasks_pending": pending_count,
+                "tasks_unresolved": unresolved_count,
+                "tasks_passed": 0,
+                "score_status": "provisional",
+            }
 
         overall = round(sum(task_points) / len(task_points), 2)
-        metrics: Dict[str, Any] = {"tasks_passed": passed_count}
+        is_provisional = pending_count > 0 or unresolved_count > 0
+        metrics: Dict[str, Any] = {
+            "tasks_total": tasks_total,
+            "tasks_settled": len(task_points),
+            "tasks_pending": pending_count,
+            "tasks_unresolved": unresolved_count,
+            "tasks_passed": passed_count,
+            # final=全部题目已结算；provisional=仍有 Pending/异常，仅供展示
+            "score_status": "provisional" if is_provisional else "final",
+        }
         scaffold = str(row.get("Scaffold") or row.get("IDE/CLI") or "").strip()
         if scaffold:
             metrics["scaffold"] = scaffold

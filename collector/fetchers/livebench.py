@@ -127,22 +127,33 @@ class LiveBenchFetcher(BaseFetcher):
 
                 col_clean = col.strip()
                 if col_clean.lower() in {"global average", "overall", "average", "score"}:
+                    # 上游若已给出总分，优先采用，不再自行加权
                     explicit_overall = round(val, 2)
                 else:
                     raw_values[col_clean] = val
 
+            # 先按任务聚合分项；若 CSV 已是分项分（列名=分项名），直接复用
             category_scores: Dict[str, float] = {}
             if category_tasks:
-                weighted_sum = 0.0
-                weight_total = 0.0
                 for cat_name, task_list in category_tasks.items():
                     present = [raw_values[t] for t in task_list if t in raw_values]
                     if present:
-                        cat_avg = sum(present) / len(present)
-                        category_scores[cat_name] = round(cat_avg, 2)
-                        w = category_weights.get(cat_name, 1.0)
-                        weighted_sum += cat_avg * w
-                        weight_total += w
+                        category_scores[cat_name] = round(sum(present) / len(present), 2)
+                    elif cat_name in raw_values:
+                        category_scores[cat_name] = raw_values[cat_name]
+            elif category_weights:
+                for cat_name in category_weights:
+                    if cat_name in raw_values:
+                        category_scores[cat_name] = raw_values[cat_name]
+
+            if category_scores:
+                weighted_sum = sum(
+                    category_scores[c] * category_weights.get(c, 1.0)
+                    for c in category_scores
+                )
+                weight_total = sum(
+                    category_weights.get(c, 1.0) for c in category_scores
+                )
                 if explicit_overall is not None:
                     overall = explicit_overall
                 elif weight_total > 0:
@@ -155,6 +166,7 @@ class LiveBenchFetcher(BaseFetcher):
                 if explicit_overall is not None:
                     overall = explicit_overall
                 elif raw_values:
+                    # 无分项元数据时退化为等权平均，兼容旧 CSV
                     overall = round(sum(raw_values.values()) / len(raw_values), 2)
                 else:
                     continue
@@ -182,25 +194,48 @@ class LiveBenchFetcher(BaseFetcher):
     def _extract_category_map(
         categories_meta: Optional[Any],
     ) -> Tuple[Dict[str, List[str]], Dict[str, float]]:
+        """解析 LiveBench categories.json。
+
+        支持：
+        - 顶层 `_overall_weights`（官方加权：Long Agentic×2, Coding/Design×1.5）
+        - 分项内嵌 `weight`
+        - 旧版无权重时默认等权 1.0
+        """
         tasks_map: Dict[str, List[str]] = {}
         weights_map: Dict[str, float] = {}
         if not categories_meta:
             return tasks_map, weights_map
 
+        overall_weights: Dict[str, float] = {}
         if isinstance(categories_meta, dict):
-            source_dict = (
-                categories_meta["categories"]
-                if isinstance(categories_meta.get("categories"), dict)
-                else categories_meta
-            )
+            raw_ow = categories_meta.get("_overall_weights")
+            if isinstance(raw_ow, dict):
+                for key, val in raw_ow.items():
+                    if isinstance(val, (int, float)):
+                        overall_weights[str(key)] = float(val)
+
+            if isinstance(categories_meta.get("categories"), dict):
+                source_dict = categories_meta["categories"]
+            else:
+                # 跳过以 _ 开头的元数据键，避免把 _overall_weights 当成分项
+                source_dict = {
+                    k: v
+                    for k, v in categories_meta.items()
+                    if not str(k).startswith("_")
+                }
+
             for cat_name, spec in source_dict.items():
+                cname = str(cat_name)
                 if isinstance(spec, list):
-                    tasks_map[str(cat_name)] = [str(t) for t in spec]
-                    weights_map[str(cat_name)] = 1.0
+                    tasks_map[cname] = [str(t) for t in spec]
+                    weights_map[cname] = overall_weights.get(cname, 1.0)
                 elif isinstance(spec, dict) and isinstance(spec.get("tasks"), list):
-                    tasks_map[str(cat_name)] = [str(t) for t in spec["tasks"]]
-                    w = spec.get("weight", 1.0)
-                    weights_map[str(cat_name)] = float(w) if isinstance(w, (int, float)) else 1.0
+                    tasks_map[cname] = [str(t) for t in spec["tasks"]]
+                    embedded = spec.get("weight")
+                    if isinstance(embedded, (int, float)):
+                        weights_map[cname] = float(embedded)
+                    else:
+                        weights_map[cname] = overall_weights.get(cname, 1.0)
         elif isinstance(categories_meta, list):
             for item in categories_meta:
                 if isinstance(item, dict) and item.get("name") and isinstance(item.get("tasks"), list):
@@ -208,5 +243,9 @@ class LiveBenchFetcher(BaseFetcher):
                     tasks_map[cname] = [str(t) for t in item["tasks"]]
                     w = item.get("weight", 1.0)
                     weights_map[cname] = float(w) if isinstance(w, (int, float)) else 1.0
+
+        # 补齐仅出现在官方权重表、尚未写入 weights_map 的分项
+        for cat_name, weight in overall_weights.items():
+            weights_map.setdefault(cat_name, weight)
 
         return tasks_map, weights_map
