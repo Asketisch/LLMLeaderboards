@@ -10,8 +10,8 @@
   "upstream_url": "https://benchlm.ai/",
   "dataset_url": "https://benchlm.ai/data/leaderboard.json",
   "license_note": "CC BY-NC 4.0 (Data from BenchLM.ai; excluded from our composite to avoid double-counting LiveBench/Vals)",
-  "published_at": "December 12, 2026",
-  "fetched_at": "2026-12-13T06:17:40+00:00",
+  "published_at": "December 13, 2026",
+  "fetched_at": "2026-12-14T06:11:34+00:00",
   "status": "ok",
   "row_count": 211,
   "entries": [
@@ -32,12 +32,12 @@
       "model_name": "GPT-6.3 Astra",
       "canonical_id": "gpt-6.3-astra",
       "provider": "OpenAI",
-      "score": 93.1,
+      "score": 93.0,
       "metrics": {
         "benchmarks_used": 3,
         "context": "1.05M"
       },
-      "confidence_interval": "+6.9/-11.2"
+      "confidence_interval": "+7.0/-10.8"
     },
     {
       "rank": 3,
@@ -61,7 +61,7 @@
         "benchmarks_used": 16,
         "context": "1.05M"
       },
-      "confidence_interval": "+4.3/-4.3"
+      "confidence_interval": "+4.3/-4.2"
     },
     {
       "rank": 5,
@@ -288,7 +288,7 @@
         "benchmarks_used": 11,
         "context": "1M"
       },
-      "confidence_interval": "+5.1/-5.2"
+      "confidence_interval": "+5.2/-5.2"
     },
     {
       "rank": 24,
@@ -571,19 +571,19 @@
       "model_name": "MiMo-V2.6-Pro",
       "canonical_id": "mimo-v2.6-pro",
       "provider": "Xiaomi",
-      "score": 62.9,
+      "score": 62.8,
       "metrics": {
         "benchmarks_used": 17,
         "context": "1M"
       },
-      "confidence_interval": "+7.6/-7.6"
+      "confidence_interval": "+7.7/-7.6"
     },
     {
       "rank": 48,
       "model_name": "MiMo-V2.6-Flash",
       "canonical_id": "mimo-v2.6-flash",
       "provider": "Xiaomi",
-      "score": 62.6,
+      "score": 62.5,
       "metrics": {
         "benchmarks_used": 18,
         "context": "1M"
@@ -660,7 +660,7 @@
         "benchmarks_used": 39,
         "context": "1.05M"
       },
-      "confidence_interval": "+4.1/-4.0"
+      "confidence_interval": "+4.1/-4.1"
     },
     {
       "rank": 55,
@@ -780,7 +780,7 @@
         "benchmarks_used": 32,
         "context": "1M"
       },
-      "confidence_interval": "+5.0/-4.9"
+      "confidence_interval": "+5.0/-5.0"
     },
     {
       "rank": 65,
@@ -847,12 +847,12 @@
       "model_name": "Qwen4-35B-A3B",
       "canonical_id": "qwen4-35b-a3b",
       "provider": "Alibaba / Qwen",
-      "score": 57.2,
+      "score": 57.1,
       "metrics": {
         "benchmarks_used": 11,
         "context": "1M"
       },
-      "confidence_interval": "+6.2/-6.3"
+      "confidence_interval": "+6.3/-6.2"
     },
     {
       "rank": 71,
@@ -936,7 +936,7 @@
         "benchmarks_used": 16,
         "context": "1M"
       },
-      "confidence_interval": "+9.6/-9.5"
+      "confidence_interval": "+9.5/-9.5"
     },
     {
       "rank": 78,
@@ -1120,18 +1120,6 @@
     },
     {
       "rank": 93,
-      "model_name": "Hy3",
-      "canonical_id": "hy3",
-      "provider": "Tencent",
-      "score": 49.9,
-      "metrics": {
-        "benchmarks_used": 6,
-        "context": "256K"
-      },
-      "confidence_interval": "+12.2/-12.2"
-    },
-    {
-      "rank": 94,
       "model_name": "Qwen3.6 Plus",
       "canonical_id": "qwen3.6-plus",
       "provider": "Alibaba / Qwen",
@@ -1143,7 +1131,7 @@
       "confidence_interval": "+4.1/-4.1"
     },
     {
-      "rank": 95,
+      "rank": 94,
       "model_name": "Grok 4.20",
       "canonical_id": "grok-4.20",
       "provider": "xAI",
@@ -1153,6 +1141,18 @@
         "context": "2M"
       },
       "confidence_interval": "+6.0/-5.9"
+    },
+    {
+      "rank": 95,
+      "model_name": "Hy3",
+      "canonical_id": "hy3",
+      "provider": "Tencent",
+      "score": 49.8,
+      "metrics": {
+        "benchmarks_used": 6,
+        "context": "256K"
+      },
+      "confidence_interval": "+12.2/-12.1"
     },
     {
       "rank": 96,
@@ -1188,7 +1188,7 @@
         "benchmarks_used": 13,
         "context": "1M"
       },
-      "confidence_interval": "+11.1/-11.2"
+      "confidence_interval": "+11.1/-11.1"
     },
     {
       "rank": 99,
@@ -1368,7 +1368,7 @@
         "benchmarks_used": 24,
         "context": "1M"
       },
-      "confidence_interval": "+8.9/-8.8"
+      "confidence_interval": "+8.9/-8.9"
     },
     {
       "rank": 114,
@@ -1528,6 +1528,18 @@
     },
     {
       "rank": 127,
+      "model_name": "GPT-5.1-Codex",
+      "canonical_id": "gpt-5.1-codex",
+      "provider": "OpenAI",
+      "score": 43.7,
+      "metrics": {
+        "benchmarks_used": 10,
+        "context": "400K"
+      },
+      "confidence_interval": "+16.2/-16.3"
+    },
+    {
+      "rank": 128,
       "model_name": "o3-mini",
       "canonical_id": "o3-mini",
       "provider": "OpenAI",
@@ -1537,18 +1549,6 @@
         "context": "200K"
       },
       "confidence_interval": "+9.8/-9.8"
-    },
-    {
-      "rank": 128,
-      "model_name": "GPT-5.1-Codex",
-      "canonical_id": "gpt-5.1-codex",
-      "provider": "OpenAI",
-      "score": 43.6,
-      "metrics": {
-        "benchmarks_used": 10,
-        "context": "400K"
-      },
-      "confidence_interval": "+16.3/-16.2"
     },
     {
       "rank": 129,
@@ -1636,6 +1636,18 @@
     },
     {
       "rank": 136,
+      "model_name": "Beam 1.0 501B-A23B",
+      "canonical_id": "beam-1.0-501b-a23b",
+      "provider": "Reflection AI",
+      "score": 42.8,
+      "metrics": {
+        "benchmarks_used": 25,
+        "context": "1M"
+      },
+      "confidence_interval": "+11.8/-11.9"
+    },
+    {
+      "rank": 137,
       "model_name": "Laguna S 2.1",
       "canonical_id": "laguna-s-2.1",
       "provider": "Poolside",
@@ -1645,18 +1657,6 @@
         "context": "1M"
       },
       "confidence_interval": "+10.5/-10.5"
-    },
-    {
-      "rank": 137,
-      "model_name": "Beam 1.0 501B-A23B",
-      "canonical_id": "beam-1.0-501b-a23b",
-      "provider": "Reflection AI",
-      "score": 42.7,
-      "metrics": {
-        "benchmarks_used": 25,
-        "context": "1M"
-      },
-      "confidence_interval": "+11.9/-11.9"
     },
     {
       "rank": 138,
@@ -1680,7 +1680,7 @@
         "benchmarks_used": 10,
         "context": "1M"
       },
-      "confidence_interval": "+9.9/-10.0"
+      "confidence_interval": "+9.9/-9.9"
     },
     {
       "rank": 140,
@@ -1908,7 +1908,7 @@
         "benchmarks_used": 8,
         "context": "200K"
       },
-      "confidence_interval": "+15.5/-15.6"
+      "confidence_interval": "+15.6/-15.6"
     },
     {
       "rank": 159,
@@ -2040,7 +2040,7 @@
         "benchmarks_used": 3,
         "context": "200K"
       },
-      "confidence_interval": "+24.2/-24.1"
+      "confidence_interval": "+24.2/-24.2"
     },
     {
       "rank": 170,
@@ -2076,7 +2076,7 @@
         "benchmarks_used": 12,
         "context": "260K"
       },
-      "confidence_interval": "+11.6/-11.6"
+      "confidence_interval": "+11.6/-11.5"
     },
     {
       "rank": 173,
@@ -2184,7 +2184,7 @@
         "benchmarks_used": 10,
         "context": "256K"
       },
-      "confidence_interval": "+12.8/-12.8"
+      "confidence_interval": "+12.8/-12.7"
     },
     {
       "rank": 182,
@@ -2424,7 +2424,7 @@
         "benchmarks_used": 10,
         "context": "128K"
       },
-      "confidence_interval": "+9.9/-9.8"
+      "confidence_interval": "+9.9/-9.9"
     },
     {
       "rank": 202,
@@ -2479,12 +2479,12 @@
       "model_name": "Sarvam 105B",
       "canonical_id": "sarvam-105b",
       "provider": "Sarvam",
-      "score": 26.2,
+      "score": 26.3,
       "metrics": {
         "benchmarks_used": 15,
         "context": "128K"
       },
-      "confidence_interval": "+19.0/-18.9"
+      "confidence_interval": "+18.9/-19.0"
     },
     {
       "rank": 207,
