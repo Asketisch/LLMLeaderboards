@@ -1,13 +1,13 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-14T09:47:42+00:00",
+  "generated_at": "2026-12-15T12:31:09+00:00",
   "total_redistributable_sources": 11,
   "primary_composite_sources": 8,
   "unified_model_count": 499,
   "ranked_composite_count": 57,
   "http_stats": {
-    "unique_requests": 7,
-    "deduplicated_cache_hits": 1
+    "unique_requests": 18,
+    "deduplicated_cache_hits": 3
   },
   "endpoints": {
     "manifest": "/api/v1/manifest.json",
@@ -32,7 +32,7 @@
       "status": "ok",
       "row_count": 427,
       "published_at": "2026-11-22",
-      "fetched_at": "2026-12-14T06:11:33+00:00",
+      "fetched_at": "2026-12-15T12:31:07+00:00",
       "last_sync_attempt": null
     },
     {
@@ -52,7 +52,7 @@
       "status": "ok",
       "row_count": 168,
       "published_at": "2026-12-13",
-      "fetched_at": "2026-12-14T06:11:33+00:00",
+      "fetched_at": "2026-12-15T12:31:07+00:00",
       "last_sync_attempt": null
     },
     {
@@ -72,7 +72,7 @@
       "status": "ok",
       "row_count": 170,
       "published_at": "2026-11-25",
-      "fetched_at": "2026-12-14T06:11:33+00:00",
+      "fetched_at": "2026-12-15T12:31:07+00:00",
       "last_sync_attempt": null
     },
     {
@@ -92,7 +92,7 @@
       "status": "ok",
       "row_count": 76,
       "published_at": "2026-12-12",
-      "fetched_at": "2026-12-14T06:11:33+00:00",
+      "fetched_at": "2026-12-15T12:31:07+00:00",
       "last_sync_attempt": null
     },
     {
@@ -110,9 +110,9 @@
       "dataset_url": "https://livebench.ai/data/20261106/table.csv",
       "license_note": "Primary source · Official LiveBench 2.0 CSV & Apache-2.0 harness",
       "status": "ok",
-      "row_count": 47,
+      "row_count": 48,
       "published_at": "2026-11-06",
-      "fetched_at": "2026-12-14T09:47:40+00:00",
+      "fetched_at": "2026-12-15T12:31:07+00:00",
       "last_sync_attempt": null
     },
     {
@@ -130,9 +130,9 @@
       "dataset_url": "https://llm2014.github.io/llm_benchmark/data/logic/2026-12.csv",
       "license_note": "Primary source · Private rolling anti-contamination logic benchmark (attribution preserved)",
       "status": "ok",
-      "row_count": 41,
+      "row_count": 43,
       "published_at": "2026-12",
-      "fetched_at": "2026-12-14T09:47:41+00:00",
+      "fetched_at": "2026-12-15T12:31:08+00:00",
       "last_sync_attempt": null
     },
     {
@@ -152,7 +152,7 @@
       "status": "ok",
       "row_count": 26,
       "published_at": "2026-12",
-      "fetched_at": "2026-12-14T09:47:42+00:00",
+      "fetched_at": "2026-12-15T12:31:08+00:00",
       "last_sync_attempt": null
     },
     {
@@ -172,7 +172,7 @@
       "status": "ok",
       "row_count": 20,
       "published_at": "2026-12-12T02:53:09.544Z",
-      "fetched_at": "2026-12-14T06:11:34+00:00",
+      "fetched_at": "2026-12-15T12:31:08+00:00",
       "last_sync_attempt": null
     },
     {
@@ -190,9 +190,9 @@
       "dataset_url": "https://benchlm.ai/data/leaderboard.json",
       "license_note": "CC BY-NC 4.0 (Data from BenchLM.ai; excluded from our composite to avoid double-counting LiveBench/Vals)",
       "status": "ok",
-      "row_count": 211,
-      "published_at": "December 13, 2026",
-      "fetched_at": "2026-12-14T06:11:34+00:00",
+      "row_count": 212,
+      "published_at": "December 15, 2026",
+      "fetched_at": "2026-12-15T12:31:08+00:00",
       "last_sync_attempt": null
     },
     {
@@ -212,7 +212,7 @@
       "status": "ok",
       "row_count": 29,
       "published_at": null,
-      "fetched_at": "2026-12-14T06:11:35+00:00",
+      "fetched_at": "2026-12-15T12:31:09+00:00",
       "last_sync_attempt": null
     },
     {
@@ -232,7 +232,7 @@
       "status": "ok",
       "row_count": 112,
       "published_at": "2026-12-02",
-      "fetched_at": "2026-12-14T06:11:35+00:00",
+      "fetched_at": "2026-12-15T12:31:09+00:00",
       "last_sync_attempt": null
     }
   ],

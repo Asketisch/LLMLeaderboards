@@ -11,7 +11,7 @@
   "dataset_url": "https://llm2014.github.io/llm_benchmark/data/code_v3/2026-12.csv",
   "license_note": "Primary source · Private rolling multi-language engineering tasks (attribution preserved)",
   "published_at": "2026-12",
-  "fetched_at": "2026-12-14T09:47:42+00:00",
+  "fetched_at": "2026-12-15T12:31:08+00:00",
   "status": "ok",
   "row_count": 26,
   "entries": [
@@ -105,6 +105,28 @@
     },
     {
       "rank": 5,
+      "model_name": "DeepSeek V4.1 Flash 1214 (max)",
+      "canonical_id": "deepseek-v4.1-flash",
+      "provider": "DeepSeek",
+      "score": 53.69,
+      "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
+        "tasks_passed": 9,
+        "score_status": "final",
+        "scaffold": "DSH",
+        "eval_cost_usd": 9.91,
+        "Simple Model(H)": "7/B+",
+        "Animation(J)": "7/A",
+        "Data Process(K)": "Pass",
+        "Metal(L)": "6/A",
+        "Science(M)": "9/B+"
+      }
+    },
+    {
+      "rank": 6,
       "model_name": "MiniMax-M4 (max)",
       "canonical_id": "minimax-m4",
       "provider": "MiniMax",
@@ -126,7 +148,7 @@
       }
     },
     {
-      "rank": 6,
+      "rank": 7,
       "model_name": "Gemini 4 Hydrogen (high)",
       "canonical_id": "gemini-4-hydrogen",
       "provider": "Google",
@@ -148,7 +170,7 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "model_name": "GPT-6.1 Sol (max)",
       "canonical_id": "gpt-6.1-sol",
       "provider": "OpenAI",
@@ -170,7 +192,7 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 9,
       "model_name": "DeepSeek V4.1 Flash 1017 (max)",
       "canonical_id": "deepseek-v4.1-flash",
       "provider": "DeepSeek",
@@ -192,7 +214,7 @@
       }
     },
     {
-      "rank": 9,
+      "rank": 10,
       "model_name": "Hy4 (high)",
       "canonical_id": "hy4",
       "provider": "Tencent",
@@ -214,7 +236,7 @@
       }
     },
     {
-      "rank": 10,
+      "rank": 11,
       "model_name": "GPT-6 Astra (max)",
       "canonical_id": "gpt-6-astra",
       "provider": "OpenAI",
@@ -236,7 +258,7 @@
       }
     },
     {
-      "rank": 11,
+      "rank": 12,
       "model_name": "Kimi-K3.1-Pro (max)",
       "canonical_id": "kimi-k3.1-pro",
       "provider": "Moonshot AI",
@@ -255,28 +277,6 @@
         "Data Process(K)": "11/B",
         "Metal(L)": "13/D+",
         "Science(M)": "16/B"
-      }
-    },
-    {
-      "rank": 12,
-      "model_name": "Gemini 4 Argon (high)",
-      "canonical_id": "gemini-4-argon",
-      "provider": "Google",
-      "score": 28.43,
-      "metrics": {
-        "tasks_total": 9,
-        "tasks_settled": 9,
-        "tasks_pending": 0,
-        "tasks_unresolved": 0,
-        "tasks_passed": 5,
-        "score_status": "final",
-        "scaffold": "OpenCode CLI",
-        "eval_cost_usd": 13.53,
-        "Simple Model(H)": "10/B",
-        "Animation(J)": "11/B",
-        "Data Process(K)": "5/A",
-        "Metal(L)": "13/C+",
-        "Science(M)": "Skip"
       }
     },
     {

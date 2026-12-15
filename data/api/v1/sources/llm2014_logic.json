@@ -11,9 +11,9 @@
   "dataset_url": "https://llm2014.github.io/llm_benchmark/data/logic/2026-12.csv",
   "license_note": "Primary source · Private rolling anti-contamination logic benchmark (attribution preserved)",
   "published_at": "2026-12",
-  "fetched_at": "2026-12-14T09:47:41+00:00",
+  "fetched_at": "2026-12-15T12:31:08+00:00",
   "status": "ok",
-  "row_count": 41,
+  "row_count": 43,
   "entries": [
     {
       "rank": 1,
@@ -85,6 +85,23 @@
     },
     {
       "rank": 5,
+      "model_name": "DeepSeek V4.1 Flash 1214 (max)",
+      "canonical_id": "deepseek-v4.1-flash",
+      "provider": "DeepSeek",
+      "score": 64.19,
+      "metrics": {
+        "极限分数": 76.23,
+        "中位分数": 64.19,
+        "中位差距": 15.79,
+        "平均耗时(秒)": 616.0,
+        "Token": 52409.0,
+        "测试成本(元)": 11.74,
+        "价格(元/百万)": 8.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 6,
       "model_name": "Fable 5.1 (xhigh ~Estimated)",
       "canonical_id": "claude-fable-5.1",
       "provider": "Anthropic",
@@ -101,7 +118,7 @@
       }
     },
     {
-      "rank": 6,
+      "rank": 7,
       "model_name": "Opus 5.5 (xhigh w/ refuse)",
       "canonical_id": "claude-opus-5.5",
       "provider": "Anthropic",
@@ -118,7 +135,7 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "model_name": "Gemini 4 Hydrogen (high)",
       "canonical_id": "gemini-4-hydrogen",
       "provider": "Google",
@@ -135,7 +152,7 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 9,
       "model_name": "Kimi-K3.1-Pro (max)",
       "canonical_id": "kimi-k3.1-pro",
       "provider": "Moonshot AI",
@@ -152,7 +169,7 @@
       }
     },
     {
-      "rank": 9,
+      "rank": 10,
       "model_name": "Fable 5.1 (xhigh w/ refuse)",
       "canonical_id": "claude-fable-5.1",
       "provider": "Anthropic",
@@ -169,7 +186,7 @@
       }
     },
     {
-      "rank": 10,
+      "rank": 11,
       "model_name": "Muse Wonder 1.0 (xhigh)",
       "canonical_id": "muse-wonder-1.0",
       "provider": "Meta",
@@ -186,7 +203,7 @@
       }
     },
     {
-      "rank": 11,
+      "rank": 12,
       "model_name": "DeepSeek V4.1 Flash 1017 (max)",
       "canonical_id": "deepseek-v4.1-flash",
       "provider": "DeepSeek",
@@ -203,7 +220,7 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 13,
       "model_name": "Muse Ember 1.1 (max)",
       "canonical_id": "muse-ember-1.1",
       "provider": "Meta",
@@ -220,7 +237,7 @@
       }
     },
     {
-      "rank": 13,
+      "rank": 14,
       "model_name": "Hy4 (high)",
       "canonical_id": "hy4",
       "provider": "Tencent",
@@ -237,7 +254,7 @@
       }
     },
     {
-      "rank": 14,
+      "rank": 15,
       "model_name": "Sonnet 5.5 (xhigh)",
       "canonical_id": "claude-sonnet-5.5",
       "provider": "Anthropic",
@@ -254,7 +271,7 @@
       }
     },
     {
-      "rank": 15,
+      "rank": 16,
       "model_name": "Qwen4-Max (xhigh)",
       "canonical_id": "qwen4-max",
       "provider": "Alibaba / Qwen",
@@ -271,7 +288,7 @@
       }
     },
     {
-      "rank": 16,
+      "rank": 17,
       "model_name": "MiniMax-M4 (max)",
       "canonical_id": "minimax-m4",
       "provider": "MiniMax",
@@ -288,7 +305,7 @@
       }
     },
     {
-      "rank": 17,
+      "rank": 18,
       "model_name": "GLM-5.4 (max)",
       "canonical_id": "glm-5.4",
       "provider": "Zhipu AI",
@@ -305,7 +322,7 @@
       }
     },
     {
-      "rank": 18,
+      "rank": 19,
       "model_name": "Opus 5.5 (low)",
       "canonical_id": "claude-opus-5.5",
       "provider": "Anthropic",
@@ -322,7 +339,7 @@
       }
     },
     {
-      "rank": 19,
+      "rank": 20,
       "model_name": "Grok 4.7 (xhigh)",
       "canonical_id": "grok-4.7",
       "provider": "xAI",
@@ -339,7 +356,24 @@
       }
     },
     {
-      "rank": 20,
+      "rank": 21,
+      "model_name": "DeepSeek V4.1 Flash 1214 (low)",
+      "canonical_id": "deepseek-v4.1-flash",
+      "provider": "DeepSeek",
+      "score": 39.38,
+      "metrics": {
+        "极限分数": 62.04,
+        "中位分数": 39.38,
+        "中位差距": 36.52,
+        "平均耗时(秒)": 434.0,
+        "Token": 26529.0,
+        "测试成本(元)": 5.94,
+        "价格(元/百万)": 8.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 22,
       "model_name": "MiniMax-M3.1-Flash (max)",
       "canonical_id": "minimax-m3.1-flash",
       "provider": "MiniMax",
@@ -356,7 +390,7 @@
       }
     },
     {
-      "rank": 21,
+      "rank": 23,
       "model_name": "Seed-2.1-pro 0915 (high)",
       "canonical_id": "seed-2.1-pro",
       "provider": "ByteDance",
@@ -373,7 +407,7 @@
       }
     },
     {
-      "rank": 22,
+      "rank": 24,
       "model_name": "Amazon Ergo (max)",
       "canonical_id": "amazon-ergo",
       "provider": "Amazon",
@@ -390,7 +424,7 @@
       }
     },
     {
-      "rank": 23,
+      "rank": 25,
       "model_name": "Muse Ember (xhigh)",
       "canonical_id": "muse-ember",
       "provider": "Meta",
@@ -407,7 +441,7 @@
       }
     },
     {
-      "rank": 24,
+      "rank": 26,
       "model_name": "DeepSeek V4 Pro 0813 (max)",
       "canonical_id": "deepseek-v4-pro",
       "provider": "DeepSeek",
@@ -424,7 +458,7 @@
       }
     },
     {
-      "rank": 25,
+      "rank": 27,
       "model_name": "DeepSeek V4.1 Flash 1017 (low)",
       "canonical_id": "deepseek-v4.1-flash",
       "provider": "DeepSeek",
@@ -441,7 +475,7 @@
       }
     },
     {
-      "rank": 26,
+      "rank": 28,
       "model_name": "Step 5 (max)",
       "canonical_id": "step-5",
       "provider": "StepFun",
@@ -458,7 +492,7 @@
       }
     },
     {
-      "rank": 27,
+      "rank": 29,
       "model_name": "GLM-5.3-Flash (max)",
       "canonical_id": "glm-5.3-flash",
       "provider": "Zhipu AI",
@@ -475,7 +509,7 @@
       }
     },
     {
-      "rank": 28,
+      "rank": 30,
       "model_name": "Hy4 flash (high)",
       "canonical_id": "hy4-flash",
       "provider": "Tencent",
@@ -492,7 +526,7 @@
       }
     },
     {
-      "rank": 29,
+      "rank": 31,
       "model_name": "Qwen3.8-Flash (xhigh)",
       "canonical_id": "qwen3.8-flash",
       "provider": "Alibaba / Qwen",
@@ -509,7 +543,7 @@
       }
     },
     {
-      "rank": 30,
+      "rank": 32,
       "model_name": "Haiku 5.5 (xhigh)",
       "canonical_id": "claude-haiku-5.5",
       "provider": "Anthropic",
@@ -526,7 +560,7 @@
       }
     },
     {
-      "rank": 31,
+      "rank": 33,
       "model_name": "Kimi-K3.1-Pro (low)",
       "canonical_id": "kimi-k3.1-pro",
       "provider": "Moonshot AI",
@@ -543,7 +577,7 @@
       }
     },
     {
-      "rank": 32,
+      "rank": 34,
       "model_name": "GLM-5.4 (low)",
       "canonical_id": "glm-5.4",
       "provider": "Zhipu AI",
@@ -560,7 +594,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 35,
       "model_name": "Ling-3.1-flash (xhigh)",
       "canonical_id": "ling-3.1-flash",
       "provider": "Ant Group",
@@ -575,7 +609,7 @@
       }
     },
     {
-      "rank": 34,
+      "rank": 36,
       "model_name": "Qwen3.8-27B (xhigh)",
       "canonical_id": "qwen3.8-27b",
       "provider": "Alibaba / Qwen",
@@ -592,7 +626,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 37,
       "model_name": "ERNIE-5.5-Flash-Preview (max)",
       "canonical_id": "ernie-5.5-flash",
       "provider": "Baidu",
@@ -609,7 +643,7 @@
       }
     },
     {
-      "rank": 36,
+      "rank": 38,
       "model_name": "Spark X2.6",
       "canonical_id": "spark-x2.6",
       "provider": "iFlytek",
@@ -626,7 +660,7 @@
       }
     },
     {
-      "rank": 37,
+      "rank": 39,
       "model_name": "GPT-6.2 Sol (low)",
       "canonical_id": "gpt-6.2-sol",
       "provider": "OpenAI",
@@ -643,7 +677,7 @@
       }
     },
     {
-      "rank": 38,
+      "rank": 40,
       "model_name": "GPT-6 Luna (xhigh)",
       "canonical_id": "gpt-6-luna",
       "provider": "OpenAI",
@@ -660,7 +694,7 @@
       }
     },
     {
-      "rank": 39,
+      "rank": 41,
       "model_name": "LongCat-2.5",
       "canonical_id": "longcat-2.5",
       "provider": "Meituan",
@@ -677,7 +711,7 @@
       }
     },
     {
-      "rank": 40,
+      "rank": 42,
       "model_name": "openPangu-2.1-Pro",
       "canonical_id": "openpangu-2.1-pro",
       "provider": "Huawei",
@@ -694,7 +728,7 @@
       }
     },
     {
-      "rank": 41,
+      "rank": 43,
       "model_name": "Mistral Large 4 (high)",
       "canonical_id": "mistral-large-4",
       "provider": "Mistral",
