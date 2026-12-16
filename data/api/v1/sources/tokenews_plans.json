@@ -11,7 +11,7 @@
   "dataset_url": "https://tokenews.xyz/data/explorer.json",
   "license_note": "Unique subscription quota cost-effectiveness only (duplicated Arena/AA scoreboards stripped)",
   "published_at": "2026-12-02",
-  "fetched_at": "2026-12-16T07:38:39+00:00",
+  "fetched_at": "2026-12-16T22:56:59+00:00",
   "status": "ok",
   "row_count": 112,
   "entries": [
@@ -259,21 +259,6 @@
     },
     {
       "rank": 13,
-      "model_name": "Solar Mini 4.5",
-      "canonical_id": "solar-mini-4.5",
-      "provider": "Upstage",
-      "score": 0.0014,
-      "metrics": {
-        "best_plan": "Solar Mini 4.5 API · 90% off through Dec 15, 2026 UTC",
-        "data_date": "2026-12-11",
-        "price_source": "https://www.upstage.ai/pricing/api?model=solar-mini-4-5",
-        "billing": "metered",
-        "api_input_usd_1m": 0.01,
-        "api_output_usd_1m": 0.04
-      }
-    },
-    {
-      "rank": 14,
       "model_name": "DeepSeek V4 Flash",
       "canonical_id": "deepseek-v4-flash",
       "provider": "DeepSeek",
@@ -294,7 +279,7 @@
       }
     },
     {
-      "rank": 15,
+      "rank": 14,
       "model_name": "SubQ Savant 1.4",
       "canonical_id": "subq-savant-1.4",
       "provider": "Subquadratic",
@@ -315,7 +300,7 @@
       }
     },
     {
-      "rank": 16,
+      "rank": 15,
       "model_name": "Step 5",
       "canonical_id": "step-5",
       "provider": "StepFun",
@@ -334,7 +319,7 @@
       }
     },
     {
-      "rank": 17,
+      "rank": 16,
       "model_name": "Claude Sonnet 5.5",
       "canonical_id": "claude-sonnet-5.5",
       "provider": "Anthropic",
@@ -355,7 +340,7 @@
       }
     },
     {
-      "rank": 18,
+      "rank": 17,
       "model_name": "GLM 5.3 Flash (v2)",
       "canonical_id": "glm-5.3-flash",
       "provider": "Zhipu AI",
@@ -376,7 +361,7 @@
       }
     },
     {
-      "rank": 19,
+      "rank": 18,
       "model_name": "Inkling 2 Mini",
       "canonical_id": "inkling-2-mini",
       "provider": "Thinking Machines",
@@ -397,7 +382,7 @@
       }
     },
     {
-      "rank": 20,
+      "rank": 19,
       "model_name": "MiniMax M3.1 Flash Preview",
       "canonical_id": "minimax-m3.1-flash",
       "provider": "MiniMax",
@@ -416,7 +401,7 @@
       }
     },
     {
-      "rank": 21,
+      "rank": 20,
       "model_name": "Qwen3.8 Flash",
       "canonical_id": "qwen3.8-flash",
       "provider": "Alibaba / Qwen",
@@ -435,7 +420,7 @@
       }
     },
     {
-      "rank": 22,
+      "rank": 21,
       "model_name": "Claude Sonnet 5",
       "canonical_id": "claude-sonnet-5",
       "provider": "Anthropic",
@@ -456,7 +441,7 @@
       }
     },
     {
-      "rank": 23,
+      "rank": 22,
       "model_name": "MiMo V2.6 Pro",
       "canonical_id": "mimo-v2.6-pro",
       "provider": "Xiaomi",
@@ -477,7 +462,7 @@
       }
     },
     {
-      "rank": 24,
+      "rank": 23,
       "model_name": "Gemini 3.8 Flash",
       "canonical_id": "gemini-3.8-flash",
       "provider": "Google",
@@ -496,7 +481,7 @@
       }
     },
     {
-      "rank": 25,
+      "rank": 24,
       "model_name": "LongCat 2.5",
       "canonical_id": "longcat-2.5",
       "provider": "Meituan",
@@ -517,7 +502,7 @@
       }
     },
     {
-      "rank": 26,
+      "rank": 25,
       "model_name": "Qwen3.7 Flash",
       "canonical_id": "qwen3.7-flash",
       "provider": "Alibaba / Qwen",
@@ -536,7 +521,7 @@
       }
     },
     {
-      "rank": 27,
+      "rank": 26,
       "model_name": "Qwen3.8 Omni Flash",
       "canonical_id": "qwen3.8-omni-flash",
       "provider": "Alibaba / Qwen",
@@ -557,7 +542,7 @@
       }
     },
     {
-      "rank": 28,
+      "rank": 27,
       "model_name": "DeepSeek V4.1 Flash Fast",
       "canonical_id": "deepseek-v4.1-flash-fast",
       "provider": "DeepSeek",
@@ -576,7 +561,7 @@
       }
     },
     {
-      "rank": 29,
+      "rank": 28,
       "model_name": "LongCat 2.0",
       "canonical_id": "longcat-2.0",
       "provider": "Meituan",
@@ -595,7 +580,7 @@
       }
     },
     {
-      "rank": 30,
+      "rank": 29,
       "model_name": "Muse Ember",
       "canonical_id": "muse-ember",
       "provider": "Muse",
@@ -616,7 +601,7 @@
       }
     },
     {
-      "rank": 31,
+      "rank": 30,
       "model_name": "Ornith 1.5 122B",
       "canonical_id": "ornith-1.5-122b",
       "provider": "Ornith",
@@ -637,7 +622,7 @@
       }
     },
     {
-      "rank": 32,
+      "rank": 31,
       "model_name": "DeepSeek V4 Flash Vision Exp",
       "canonical_id": "deepseek-v4-flash-vision",
       "provider": "DeepSeek",
@@ -656,7 +641,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 32,
       "model_name": "Muse Ember 1.1",
       "canonical_id": "muse-ember-1.1",
       "provider": "Meta",
@@ -671,7 +656,7 @@
       }
     },
     {
-      "rank": 34,
+      "rank": 33,
       "model_name": "Claude Opus 5.5",
       "canonical_id": "claude-opus-5.5",
       "provider": "Anthropic",
@@ -692,7 +677,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 34,
       "model_name": "Hy3",
       "canonical_id": "hy3",
       "provider": "Tencent",
@@ -713,7 +698,7 @@
       }
     },
     {
-      "rank": 36,
+      "rank": 35,
       "model_name": "MiniMax M3",
       "canonical_id": "minimax-m3",
       "provider": "MiniMax",
@@ -734,7 +719,7 @@
       }
     },
     {
-      "rank": 37,
+      "rank": 36,
       "model_name": "GPT-6.1 Sol",
       "canonical_id": "gpt-6.1-sol",
       "provider": "OpenAI",
@@ -755,7 +740,7 @@
       }
     },
     {
-      "rank": 38,
+      "rank": 37,
       "model_name": "GPT-6.1 Terra",
       "canonical_id": "gpt-6.1-terra",
       "provider": "OpenAI",
@@ -776,7 +761,7 @@
       }
     },
     {
-      "rank": 39,
+      "rank": 38,
       "model_name": "GPT-6.2 Sol",
       "canonical_id": "gpt-6.2-sol",
       "provider": "OpenAI",
@@ -797,7 +782,7 @@
       }
     },
     {
-      "rank": 40,
+      "rank": 39,
       "model_name": "Inkling 2 Small",
       "canonical_id": "inkling-2-small",
       "provider": "Thinking Machines",
@@ -818,7 +803,7 @@
       }
     },
     {
-      "rank": 41,
+      "rank": 40,
       "model_name": "Ling 3.1 Flash",
       "canonical_id": "ling-3.1-flash",
       "provider": "Ant Group",
@@ -839,7 +824,7 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 41,
       "model_name": "Gemini 4 Hydrogen",
       "canonical_id": "gemini-4-hydrogen",
       "provider": "Google",
@@ -857,6 +842,21 @@
         "monthly_100m_tokens": 283.1,
         "api_input_usd_1m": 1.5,
         "api_output_usd_1m": 7.5
+      }
+    },
+    {
+      "rank": 42,
+      "model_name": "Solar Mini 4.5",
+      "canonical_id": "solar-mini-4.5",
+      "provider": "Upstage",
+      "score": 0.0071,
+      "metrics": {
+        "best_plan": "Solar Mini 4.5 API · From Dec 16, 2026 UTC",
+        "data_date": "2026-12-11",
+        "price_source": "https://www.upstage.ai/pricing/api?model=solar-mini-4-5",
+        "billing": "metered",
+        "api_input_usd_1m": 0.05,
+        "api_output_usd_1m": 0.2
       }
     },
     {

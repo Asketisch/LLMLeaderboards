@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-16T07:38:39+00:00",
+  "generated_at": "2026-12-16T22:56:59+00:00",
   "total_redistributable_sources": 11,
   "primary_composite_sources": 8,
-  "unified_model_count": 499,
-  "ranked_composite_count": 58,
+  "unified_model_count": 498,
+  "ranked_composite_count": 51,
   "http_stats": {
     "unique_requests": 18,
     "deduplicated_cache_hits": 3
@@ -32,7 +32,7 @@
       "status": "ok",
       "row_count": 429,
       "published_at": "2026-12-15",
-      "fetched_at": "2026-12-16T07:38:29+00:00",
+      "fetched_at": "2026-12-16T22:56:56+00:00",
       "last_sync_attempt": null
     },
     {
@@ -52,7 +52,7 @@
       "status": "ok",
       "row_count": 170,
       "published_at": "2026-12-15",
-      "fetched_at": "2026-12-16T07:38:29+00:00",
+      "fetched_at": "2026-12-16T22:56:56+00:00",
       "last_sync_attempt": null
     },
     {
@@ -72,7 +72,7 @@
       "status": "ok",
       "row_count": 170,
       "published_at": "2026-11-25",
-      "fetched_at": "2026-12-16T07:38:29+00:00",
+      "fetched_at": "2026-12-16T22:56:56+00:00",
       "last_sync_attempt": null
     },
     {
@@ -92,7 +92,7 @@
       "status": "ok",
       "row_count": 77,
       "published_at": "2026-12-15",
-      "fetched_at": "2026-12-16T07:38:29+00:00",
+      "fetched_at": "2026-12-16T22:56:56+00:00",
       "last_sync_attempt": null
     },
     {
@@ -107,12 +107,12 @@
       "higher_is_better": true,
       "endpoint": "/api/v1/sources/livebench.json",
       "upstream_url": "https://livebench.ai/#/",
-      "dataset_url": "https://livebench.ai/data/20261106/table.csv",
+      "dataset_url": "https://livebench.ai/data/20261216/table.csv",
       "license_note": "Primary source · Official LiveBench 2.0 CSV & Apache-2.0 harness",
       "status": "ok",
-      "row_count": 48,
-      "published_at": "2026-11-06",
-      "fetched_at": "2026-12-16T07:38:29+00:00",
+      "row_count": 31,
+      "published_at": "2026-12-16",
+      "fetched_at": "2026-12-16T22:56:56+00:00",
       "last_sync_attempt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "ok",
       "row_count": 41,
       "published_at": "2026-12",
-      "fetched_at": "2026-12-16T07:38:29+00:00",
+      "fetched_at": "2026-12-16T22:56:57+00:00",
       "last_sync_attempt": null
     },
     {
@@ -152,7 +152,7 @@
       "status": "ok",
       "row_count": 26,
       "published_at": "2026-12",
-      "fetched_at": "2026-12-16T07:38:29+00:00",
+      "fetched_at": "2026-12-16T22:56:57+00:00",
       "last_sync_attempt": null
     },
     {
@@ -172,7 +172,7 @@
       "status": "ok",
       "row_count": 20,
       "published_at": "2026-12-12T02:53:09.544Z",
-      "fetched_at": "2026-12-16T07:38:30+00:00",
+      "fetched_at": "2026-12-16T22:56:57+00:00",
       "last_sync_attempt": null
     },
     {
@@ -190,9 +190,9 @@
       "dataset_url": "https://benchlm.ai/data/leaderboard.json",
       "license_note": "CC BY-NC 4.0 (Data from BenchLM.ai; excluded from our composite to avoid double-counting LiveBench/Vals)",
       "status": "ok",
-      "row_count": 212,
-      "published_at": "December 15, 2026",
-      "fetched_at": "2026-12-16T07:38:38+00:00",
+      "row_count": 213,
+      "published_at": "December 16, 2026",
+      "fetched_at": "2026-12-16T22:56:58+00:00",
       "last_sync_attempt": null
     },
     {
@@ -212,7 +212,7 @@
       "status": "ok",
       "row_count": 29,
       "published_at": null,
-      "fetched_at": "2026-12-16T07:38:39+00:00",
+      "fetched_at": "2026-12-16T22:56:58+00:00",
       "last_sync_attempt": null
     },
     {
@@ -232,7 +232,7 @@
       "status": "ok",
       "row_count": 112,
       "published_at": "2026-12-02",
-      "fetched_at": "2026-12-16T07:38:39+00:00",
+      "fetched_at": "2026-12-16T22:56:59+00:00",
       "last_sync_attempt": null
     }
   ],
