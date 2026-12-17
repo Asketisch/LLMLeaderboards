@@ -11,9 +11,9 @@
   "dataset_url": "https://tokenews.xyz/data/explorer.json",
   "license_note": "Unique subscription quota cost-effectiveness only (duplicated Arena/AA scoreboards stripped)",
   "published_at": "2026-12-02",
-  "fetched_at": "2026-12-16T22:56:59+00:00",
+  "fetched_at": "2026-12-17T20:23:23+00:00",
   "status": "ok",
-  "row_count": 112,
+  "row_count": 116,
   "entries": [
     {
       "rank": 1,
@@ -97,47 +97,28 @@
     },
     {
       "rank": 5,
-      "model_name": "Muse Spark 1.2 Contributor",
-      "canonical_id": "muse-spark-1.2-contributor",
-      "provider": "Muse",
+      "model_name": "Muse Ember 1.1",
+      "canonical_id": "muse-ember-1.1",
+      "provider": "Meta",
       "score": 0.0009,
       "metrics": {
         "best_plan": "OpenCode Go",
         "plan_monthly_usd": 10.0,
         "original_price": 10,
         "original_currency": "USD",
-        "data_date": "2026-09-30",
-        "price_source": "https://opencode.ai/docs/go/ official per-model Usage and three-part pricing; opencode-go-round5-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "price_source_en": "https://opencode.ai/docs/go/ official per-model Usage and three-part pricing; opencode-go-round5-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "estimated_monthly_tokens": 11029400000,
+        "data_date": "2026-12-16",
+        "price_source": "https://opencode.ai/inference/go/v1/models",
+        "price_source_en": "https://opencode.ai/inference/go/v1/models",
+        "estimated_monthly_tokens": 11029411764.705881,
         "billing": "subscription",
-        "monthly_100m_tokens": 110.29
+        "monthly_100m_tokens": 110.29,
+        "api_input_usd_1m": 0.07,
+        "api_output_usd_1m": 0.35
       }
     },
     {
       "rank": 6,
-      "model_name": "Muse Spark 1.3 Contributor",
-      "canonical_id": "muse-spark-1.3-contributor",
-      "provider": "Meta",
-      "score": 0.0009,
-      "metrics": {
-        "best_plan": "Command Code Go",
-        "plan_monthly_usd": 1.0,
-        "original_price": 1,
-        "original_currency": "USD",
-        "data_date": "2026-11-04",
-        "price_source": "https://commandcode.ai/docs/plans/go",
-        "price_source_en": "https://commandcode.ai/docs/plans/go",
-        "estimated_monthly_tokens": 1102941176.470588,
-        "billing": "subscription",
-        "monthly_100m_tokens": 11.03,
-        "api_input_usd_1m": 0.1,
-        "api_output_usd_1m": 0.2
-      }
-    },
-    {
-      "rank": 7,
-      "model_name": "DeepSeek V4.1 Flash 1017",
+      "model_name": "DeepSeek V4.1 Flash 1214",
       "canonical_id": "deepseek-v4.1-flash",
       "provider": "DeepSeek",
       "score": 0.001,
@@ -146,9 +127,9 @@
         "plan_monthly_usd": 10.0,
         "original_price": 10,
         "original_currency": "USD",
-        "data_date": "2026-11-04",
-        "price_source": "https://opencode.ai/v2/docs/console/go/",
-        "price_source_en": "https://opencode.ai/v2/docs/console/go/",
+        "data_date": "2026-12-16",
+        "price_source": "https://opencode.ai/inference/go/v1/models",
+        "price_source_en": "https://opencode.ai/inference/go/v1/models",
         "estimated_monthly_tokens": 10351966873.706005,
         "billing": "subscription",
         "monthly_100m_tokens": 103.52,
@@ -157,7 +138,7 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 7,
       "model_name": "GPT-6 Luna",
       "canonical_id": "gpt-6-luna",
       "provider": "OpenAI",
@@ -178,7 +159,7 @@
       }
     },
     {
-      "rank": 9,
+      "rank": 8,
       "model_name": "Step 3.7 Flash",
       "canonical_id": "step-3.7-flash",
       "provider": "StepFun",
@@ -197,26 +178,7 @@
       }
     },
     {
-      "rank": 10,
-      "model_name": "MiMo V2.5",
-      "canonical_id": "mimo-v2.5",
-      "provider": "Xiaomi",
-      "score": 0.0013,
-      "metrics": {
-        "best_plan": "OpenCode Go",
-        "plan_monthly_usd": 10.0,
-        "original_price": 10,
-        "original_currency": "USD",
-        "data_date": "2026-09-30",
-        "price_source": "https://opencode.ai/docs/go/ official per-model Usage and three-part pricing; opencode-go-round5-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "price_source_en": "https://opencode.ai/docs/go/ official per-model Usage and three-part pricing; opencode-go-round5-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "estimated_monthly_tokens": 7878200000,
-        "billing": "subscription",
-        "monthly_100m_tokens": 78.78
-      }
-    },
-    {
-      "rank": 11,
+      "rank": 9,
       "model_name": "MiMo V2.6 Flash",
       "canonical_id": "mimo-v2.6-flash",
       "provider": "Xiaomi",
@@ -237,7 +199,7 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 10,
       "model_name": "GPT 5.6 Luna",
       "canonical_id": "gpt-5.6-luna",
       "provider": "OpenAI",
@@ -258,7 +220,28 @@
       }
     },
     {
-      "rank": 13,
+      "rank": 11,
+      "model_name": "Muse Ember",
+      "canonical_id": "muse-ember",
+      "provider": "Meta",
+      "score": 0.0015,
+      "metrics": {
+        "best_plan": "Command Code Go",
+        "plan_monthly_usd": 1.0,
+        "original_price": 1,
+        "original_currency": "USD",
+        "data_date": "2026-12-16",
+        "price_source": "https://commandcode.ai/docs/plans/go",
+        "price_source_en": "https://commandcode.ai/docs/plans/go",
+        "estimated_monthly_tokens": 675675675.6756756,
+        "billing": "subscription",
+        "monthly_100m_tokens": 6.76,
+        "api_input_usd_1m": 0.1,
+        "api_output_usd_1m": 0.5
+      }
+    },
+    {
+      "rank": 12,
       "model_name": "DeepSeek V4 Flash",
       "canonical_id": "deepseek-v4-flash",
       "provider": "DeepSeek",
@@ -276,6 +259,27 @@
         "monthly_100m_tokens": 62.11,
         "api_input_usd_1m": 0.44,
         "api_output_usd_1m": 1.32
+      }
+    },
+    {
+      "rank": 13,
+      "model_name": "LongCat 2.0",
+      "canonical_id": "longcat-2.0",
+      "provider": "Meituan",
+      "score": 0.0019,
+      "metrics": {
+        "best_plan": "Command Code Go",
+        "plan_monthly_usd": 1.0,
+        "original_price": 1,
+        "original_currency": "USD",
+        "data_date": "2026-12-16",
+        "price_source": "https://commandcode.ai/docs/plans/go",
+        "price_source_en": "https://commandcode.ai/docs/plans/go",
+        "estimated_monthly_tokens": 517598343.6853003,
+        "billing": "subscription",
+        "monthly_100m_tokens": 5.18,
+        "api_input_usd_1m": 0.3,
+        "api_output_usd_1m": 1.2
       }
     },
     {
@@ -562,46 +566,27 @@
     },
     {
       "rank": 28,
-      "model_name": "LongCat 2.0",
-      "canonical_id": "longcat-2.0",
-      "provider": "Meituan",
-      "score": 0.0039,
+      "model_name": "Hy3",
+      "canonical_id": "hy3",
+      "provider": "Tencent",
+      "score": 0.004,
       "metrics": {
-        "best_plan": "Command Code GOAT",
-        "plan_monthly_usd": 10.0,
-        "original_price": 10,
+        "best_plan": "Command Code Go",
+        "plan_monthly_usd": 1.0,
+        "original_price": 1,
         "original_currency": "USD",
-        "data_date": "2026-09-30",
-        "price_source": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "price_source_en": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "estimated_monthly_tokens": 2588000000,
+        "data_date": "2026-12-16",
+        "price_source": "https://commandcode.ai/docs/plans/go",
+        "price_source_en": "https://commandcode.ai/docs/plans/go",
+        "estimated_monthly_tokens": 247831474.59727383,
         "billing": "subscription",
-        "monthly_100m_tokens": 25.88
+        "monthly_100m_tokens": 2.48,
+        "api_input_usd_1m": 0.14,
+        "api_output_usd_1m": 0.58
       }
     },
     {
       "rank": 29,
-      "model_name": "Muse Ember",
-      "canonical_id": "muse-ember",
-      "provider": "Muse",
-      "score": 0.0044,
-      "metrics": {
-        "best_plan": "Command Code GOAT",
-        "plan_monthly_usd": 10.0,
-        "original_price": 10,
-        "original_currency": "USD",
-        "data_date": "2026-11-10",
-        "price_source": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "price_source_en": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "estimated_monthly_tokens": 2252300000,
-        "billing": "subscription",
-        "monthly_100m_tokens": 22.52,
-        "api_input_usd_1m": 0.1,
-        "api_output_usd_1m": 0.5
-      }
-    },
-    {
-      "rank": 30,
       "model_name": "Ornith 1.5 122B",
       "canonical_id": "ornith-1.5-122b",
       "provider": "Ornith",
@@ -622,7 +607,7 @@
       }
     },
     {
-      "rank": 31,
+      "rank": 30,
       "model_name": "DeepSeek V4 Flash Vision Exp",
       "canonical_id": "deepseek-v4-flash-vision",
       "provider": "DeepSeek",
@@ -641,18 +626,43 @@
       }
     },
     {
-      "rank": 32,
-      "model_name": "Muse Ember 1.1",
-      "canonical_id": "muse-ember-1.1",
-      "provider": "Meta",
-      "score": 0.0054,
+      "rank": 31,
+      "model_name": "MiMo V2.5",
+      "canonical_id": "mimo-v2.5",
+      "provider": "Xiaomi",
+      "score": 0.0053,
       "metrics": {
-        "best_plan": "Muse Ember 1.1 API · Standard list price",
-        "data_date": "2026-12-11",
-        "price_source": "https://dev.meta.ai/docs/pricing-rate-limits",
-        "billing": "metered",
-        "api_input_usd_1m": 0.07,
-        "api_output_usd_1m": 0.35
+        "best_plan": "MiMo Token Plan Max (Night 0.8x)",
+        "plan_monthly_usd": 100.0,
+        "original_price": 659,
+        "original_currency": "CNY",
+        "data_date": "2026-09-22",
+        "price_source": "https://mimo.mi.com/docs Token Plan 官方档位/Credits池/burn率/夜间0.8×/首购88折；mimo-token-plan-round1-2026-09-22.json",
+        "price_source_en": "https://mimo.mi.com/docs Token Plan official tiers/Credits pool/burn rate/night 0.8×/88% of list price for the first purchase; mimo-token-plan-round1-2026-09-22.json",
+        "estimated_monthly_tokens": 18842000000,
+        "billing": "subscription",
+        "monthly_100m_tokens": 188.42
+      }
+    },
+    {
+      "rank": 32,
+      "model_name": "Beam 1.0",
+      "canonical_id": "beam-1.0",
+      "provider": "Reflection",
+      "score": 0.0055,
+      "metrics": {
+        "best_plan": "Ollama Pro (Annual)",
+        "plan_monthly_usd": 16.67,
+        "original_price": 16.67,
+        "original_currency": "USD",
+        "data_date": "2026-12-16",
+        "price_source": "https://ollama.com/pricing",
+        "price_source_en": "https://ollama.com/pricing",
+        "estimated_monthly_tokens": 3049555273.189327,
+        "billing": "subscription",
+        "monthly_100m_tokens": 30.5,
+        "api_input_usd_1m": 0.125,
+        "api_output_usd_1m": 0.4
       }
     },
     {
@@ -678,23 +688,23 @@
     },
     {
       "rank": 34,
-      "model_name": "Hy3",
-      "canonical_id": "hy3",
-      "provider": "Tencent",
-      "score": 0.0058,
+      "model_name": "gpt-oss-120b",
+      "canonical_id": "gpt-oss-120b",
+      "provider": "OpenAI",
+      "score": 0.0056,
       "metrics": {
-        "best_plan": "Command Code GOAT",
-        "plan_monthly_usd": 10.0,
-        "original_price": 10,
+        "best_plan": "Ollama Pro (Annual)",
+        "plan_monthly_usd": 16.67,
+        "original_price": 16.67,
         "original_currency": "USD",
-        "data_date": "2026-09-30",
-        "price_source": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "price_source_en": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "estimated_monthly_tokens": 1734800000,
+        "data_date": "2026-12-16",
+        "price_source": "https://ollama.com/pricing",
+        "price_source_en": "https://ollama.com/pricing",
+        "estimated_monthly_tokens": 2951303492.3757997,
         "billing": "subscription",
-        "monthly_100m_tokens": 17.35,
-        "api_input_usd_1m": 0.08,
-        "api_output_usd_1m": 0.33
+        "monthly_100m_tokens": 29.51,
+        "api_input_usd_1m": 0.15,
+        "api_output_usd_1m": 0.6
       }
     },
     {
@@ -1006,67 +1016,27 @@
     },
     {
       "rank": 50,
-      "model_name": "Qwen3.8 27B",
-      "canonical_id": "qwen3.8-27b",
-      "provider": "Alibaba / Qwen",
-      "score": 0.0091,
-      "metrics": {
-        "best_plan": "Command Code GOAT",
-        "plan_monthly_usd": 10.0,
-        "original_price": 10,
-        "original_currency": "USD",
-        "data_date": "2026-09-30",
-        "price_source": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "price_source_en": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "estimated_monthly_tokens": 1097200000,
-        "billing": "subscription",
-        "monthly_100m_tokens": 10.97
-      }
-    },
-    {
-      "rank": 51,
-      "model_name": "MiMo V2.5 Pro",
-      "canonical_id": "mimo-v2.5-pro",
-      "provider": "Xiaomi",
-      "score": 0.0094,
-      "metrics": {
-        "best_plan": "Command Code GOAT",
-        "plan_monthly_usd": 10.0,
-        "original_price": 10,
-        "original_currency": "USD",
-        "data_date": "2026-09-30",
-        "price_source": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "price_source_en": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "estimated_monthly_tokens": 1068500000,
-        "billing": "subscription",
-        "monthly_100m_tokens": 10.69,
-        "api_input_usd_1m": 1.0,
-        "api_output_usd_1m": 3.0
-      }
-    },
-    {
-      "rank": 52,
       "model_name": "Qwen3.7 Plus",
       "canonical_id": "qwen3.7-plus",
       "provider": "Alibaba / Qwen",
-      "score": 0.0095,
+      "score": 0.0098,
       "metrics": {
-        "best_plan": "OpenCode Go",
-        "plan_monthly_usd": 10.0,
-        "original_price": 10,
+        "best_plan": "Command Code Go",
+        "plan_monthly_usd": 1.0,
+        "original_price": 1,
         "original_currency": "USD",
-        "data_date": "2026-09-30",
-        "price_source": "https://opencode.ai/docs/go/ official per-model Usage and three-part pricing; opencode-go-round5-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "price_source_en": "https://opencode.ai/docs/go/ official per-model Usage and three-part pricing; opencode-go-round5-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "estimated_monthly_tokens": 1056300000,
+        "data_date": "2026-12-16",
+        "price_source": "https://commandcode.ai/docs/plans/go",
+        "price_source_en": "https://commandcode.ai/docs/plans/go",
+        "estimated_monthly_tokens": 101936799.18450561,
         "billing": "subscription",
-        "monthly_100m_tokens": 10.56,
-        "api_input_usd_1m": 0.4,
+        "monthly_100m_tokens": 1.02,
+        "api_input_usd_1m": 0.5,
         "api_output_usd_1m": 1.6
       }
     },
     {
-      "rank": 53,
+      "rank": 51,
       "model_name": "Composer 2.5",
       "canonical_id": "composer-2.5",
       "provider": "Cursor",
@@ -1084,6 +1054,48 @@
         "monthly_100m_tokens": 199.61,
         "api_input_usd_1m": 0.5,
         "api_output_usd_1m": 2.5
+      }
+    },
+    {
+      "rank": 52,
+      "model_name": "gpt-oss-20b",
+      "canonical_id": "gpt-oss-20b",
+      "provider": "OpenAI",
+      "score": 0.0103,
+      "metrics": {
+        "best_plan": "Ollama Pro (Annual)",
+        "plan_monthly_usd": 16.67,
+        "original_price": 16.67,
+        "original_currency": "USD",
+        "data_date": "2026-12-16",
+        "price_source": "https://ollama.com/pricing",
+        "price_source_en": "https://ollama.com/pricing",
+        "estimated_monthly_tokens": 1612903225.8064516,
+        "billing": "subscription",
+        "monthly_100m_tokens": 16.13,
+        "api_input_usd_1m": 0.07,
+        "api_output_usd_1m": 0.3
+      }
+    },
+    {
+      "rank": 53,
+      "model_name": "Qwen3.8 27B",
+      "canonical_id": "qwen3.8-27b",
+      "provider": "Alibaba / Qwen",
+      "score": 0.0106,
+      "metrics": {
+        "best_plan": "Command Code Go",
+        "plan_monthly_usd": 1.0,
+        "original_price": 1,
+        "original_currency": "USD",
+        "data_date": "2026-12-16",
+        "price_source": "https://commandcode.ai/docs/plans/go",
+        "price_source_en": "https://commandcode.ai/docs/plans/go",
+        "estimated_monthly_tokens": 94043887.14733543,
+        "billing": "subscription",
+        "monthly_100m_tokens": 0.94,
+        "api_input_usd_1m": 0.4,
+        "api_output_usd_1m": 3.0
       }
     },
     {
@@ -1128,18 +1140,18 @@
     },
     {
       "rank": 56,
-      "model_name": "Hy4",
+      "model_name": "Hy4 Preview",
       "canonical_id": "hy4",
       "provider": "Tencent",
       "score": 0.0123,
       "metrics": {
-        "best_plan": "OpenCode Go",
+        "best_plan": "OpenDesign Go",
         "plan_monthly_usd": 10.0,
         "original_price": 10,
         "original_currency": "USD",
-        "data_date": "2026-11-05",
-        "price_source": "https://opencode.ai/docs/go/ official per-model Usage and three-part pricing; opencode-go-round5-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "price_source_en": "https://opencode.ai/docs/go/ official per-model Usage and three-part pricing; opencode-go-round5-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
+        "data_date": "2026-11-23",
+        "price_source": "https://open-design.ai/pricing/ 官方 $10/月、月度基础 $60 Coding Plan credits（7 天窗 $15、5 小时窗 $5），卡片 $220/$55/$18 为 0.27× 档的等效上限；https://open-design.ai/model-credits/ 官方 11 款模型 credit multiplier 与窗口规则；https://open-design.ai/cloud/workspace/models 云端目录（50 款，2026-11-23）；opendesign-go-round1-2026-11-23.json",
+        "price_source_en": "https://open-design.ai/pricing/ official $10/month, monthly base $60 Coding Plan credits (7-day window $15, 5-hour window $5), with the card's $220/$55/$18 as the 0.27× caps; https://open-design.ai/model-credits/ official 11-model credit multipliers and the window rules; https://open-design.ai/cloud/workspace/models catalogue (50 models, 2026-11-23); opendesign-go-round1-2026-11-23.json",
         "estimated_monthly_tokens": 809800000,
         "billing": "subscription",
         "monthly_100m_tokens": 8.1,
@@ -1149,6 +1161,27 @@
     },
     {
       "rank": 57,
+      "model_name": "Qwen3.6 Plus",
+      "canonical_id": "qwen3.6-plus",
+      "provider": "Alibaba / Qwen",
+      "score": 0.0124,
+      "metrics": {
+        "best_plan": "Command Code Go",
+        "plan_monthly_usd": 1.0,
+        "original_price": 1,
+        "original_currency": "USD",
+        "data_date": "2026-12-16",
+        "price_source": "https://commandcode.ai/docs/plans/go",
+        "price_source_en": "https://commandcode.ai/docs/plans/go",
+        "estimated_monthly_tokens": 80321285.14056225,
+        "billing": "subscription",
+        "monthly_100m_tokens": 0.8,
+        "api_input_usd_1m": 0.5,
+        "api_output_usd_1m": 3.0
+      }
+    },
+    {
+      "rank": 58,
       "model_name": "Amazon Ergo 1.0",
       "canonical_id": "amazon-ergo-1.0",
       "provider": "Amazon",
@@ -1169,7 +1202,49 @@
       }
     },
     {
-      "rank": 58,
+      "rank": 59,
+      "model_name": "MiMo V2.5 Pro",
+      "canonical_id": "mimo-v2.5-pro",
+      "provider": "Xiaomi",
+      "score": 0.0126,
+      "metrics": {
+        "best_plan": "MiMo Token Plan Max (Night 0.8x)",
+        "plan_monthly_usd": 100.0,
+        "original_price": 659,
+        "original_currency": "CNY",
+        "data_date": "2026-09-22",
+        "price_source": "https://mimo.mi.com/docs Token Plan 官方档位/Credits池/burn率/夜间0.8×/首购88折；mimo-token-plan-round1-2026-09-22.json",
+        "price_source_en": "https://mimo.mi.com/docs Token Plan official tiers/Credits pool/burn rate/night 0.8×/88% of list price for the first purchase; mimo-token-plan-round1-2026-09-22.json",
+        "estimated_monthly_tokens": 7930000000,
+        "billing": "subscription",
+        "monthly_100m_tokens": 79.3,
+        "api_input_usd_1m": 1.0,
+        "api_output_usd_1m": 3.0
+      }
+    },
+    {
+      "rank": 60,
+      "model_name": "DeepSeek V4 Pro 0813",
+      "canonical_id": "deepseek-v4-pro",
+      "provider": "DeepSeek",
+      "score": 0.0133,
+      "metrics": {
+        "best_plan": "Ollama Pro (Annual) · Off-peak",
+        "plan_monthly_usd": 16.67,
+        "original_price": 16.67,
+        "original_currency": "USD",
+        "data_date": "2026-12-16",
+        "price_source": "https://ollama.com/pricing",
+        "price_source_en": "https://ollama.com/pricing",
+        "estimated_monthly_tokens": 1256807708.4206119,
+        "billing": "subscription",
+        "monthly_100m_tokens": 12.57,
+        "api_input_usd_1m": 0.66,
+        "api_output_usd_1m": 1.98
+      }
+    },
+    {
+      "rank": 61,
       "model_name": "MiniMax M4",
       "canonical_id": "minimax-m4",
       "provider": "MiniMax",
@@ -1190,7 +1265,7 @@
       }
     },
     {
-      "rank": 59,
+      "rank": 62,
       "model_name": "Gemini 4 Neon",
       "canonical_id": "gemini-4-neon",
       "provider": "Google",
@@ -1211,7 +1286,7 @@
       }
     },
     {
-      "rank": 60,
+      "rank": 63,
       "model_name": "GLM 5.3 FlashX",
       "canonical_id": "glm-5.3-flashx",
       "provider": "Zhipu AI",
@@ -1232,7 +1307,7 @@
       }
     },
     {
-      "rank": 61,
+      "rank": 64,
       "model_name": "Gemini 3.7 Flash",
       "canonical_id": "gemini-3.7-flash",
       "provider": "Google",
@@ -1253,7 +1328,7 @@
       }
     },
     {
-      "rank": 62,
+      "rank": 65,
       "model_name": "GPT 5.6 Sol",
       "canonical_id": "gpt-5.6-sol",
       "provider": "OpenAI",
@@ -1274,28 +1349,7 @@
       }
     },
     {
-      "rank": 63,
-      "model_name": "DeepSeek V4 Pro",
-      "canonical_id": "deepseek-v4-pro",
-      "provider": "DeepSeek",
-      "score": 0.0159,
-      "metrics": {
-        "best_plan": "Ollama Pro (Legacy)",
-        "plan_monthly_usd": 20.0,
-        "original_price": 20,
-        "original_currency": "USD",
-        "data_date": "2026-09-06",
-        "price_source": "https://ollama.com/pricing 官方 usage credits 与三段价；https://ollama.com/blog/transparent-pricing；code-subscriptions-round1-2026-09-06.json；ollama-deepseek-v41-round1-2026-09-11.json",
-        "price_source_en": "https://ollama.com/pricing official usage credits and three-part pricing; https://ollama.com/blog/transparent-pricing; code-subscriptions-round1-2026-09-06.json; ollama-deepseek-v41-round1-2026-09-11.json",
-        "estimated_monthly_tokens": 1256800000,
-        "billing": "subscription",
-        "monthly_100m_tokens": 12.57,
-        "api_input_usd_1m": 1.32,
-        "api_output_usd_1m": 3.96
-      }
-    },
-    {
-      "rank": 64,
+      "rank": 66,
       "model_name": "Gemini 4 Carbon",
       "canonical_id": "gemini-4-carbon",
       "provider": "Google",
@@ -1316,7 +1370,28 @@
       }
     },
     {
-      "rank": 65,
+      "rank": 67,
+      "model_name": "Inkling Small",
+      "canonical_id": "inkling-small",
+      "provider": "Thinking Machines Lab",
+      "score": 0.0192,
+      "metrics": {
+        "best_plan": "Command Code Go",
+        "plan_monthly_usd": 1.0,
+        "original_price": 1,
+        "original_currency": "USD",
+        "data_date": "2026-12-16",
+        "price_source": "https://commandcode.ai/docs/plans/go",
+        "price_source_en": "https://commandcode.ai/docs/plans/go",
+        "estimated_monthly_tokens": 51948051.948051944,
+        "billing": "subscription",
+        "monthly_100m_tokens": 0.52,
+        "api_input_usd_1m": 0.5,
+        "api_output_usd_1m": 1.2
+      }
+    },
+    {
+      "rank": 68,
       "model_name": "Inkling",
       "canonical_id": "inkling",
       "provider": "other",
@@ -1335,7 +1410,7 @@
       }
     },
     {
-      "rank": 66,
+      "rank": 69,
       "model_name": "GPT 5.5",
       "canonical_id": "gpt-5.5",
       "provider": "OpenAI",
@@ -1356,7 +1431,7 @@
       }
     },
     {
-      "rank": 67,
+      "rank": 70,
       "model_name": "Kimi K3 (v1)",
       "canonical_id": "kimi-k3",
       "provider": "Kimi",
@@ -1377,7 +1452,7 @@
       }
     },
     {
-      "rank": 68,
+      "rank": 71,
       "model_name": "Qwen4 Max",
       "canonical_id": "qwen4-max",
       "provider": "Alibaba / Qwen",
@@ -1396,7 +1471,7 @@
       }
     },
     {
-      "rank": 69,
+      "rank": 72,
       "model_name": "Kimi K2.7 Code (v1)",
       "canonical_id": "kimi-k2.7-code",
       "provider": "Kimi",
@@ -1417,7 +1492,7 @@
       }
     },
     {
-      "rank": 70,
+      "rank": 73,
       "model_name": "MiniMax M2.5",
       "canonical_id": "minimax-m2.5",
       "provider": "MiniMax",
@@ -1436,7 +1511,7 @@
       }
     },
     {
-      "rank": 71,
+      "rank": 74,
       "model_name": "Kimi K2.8 Preview (v1)",
       "canonical_id": "kimi-k2.8",
       "provider": "Kimi",
@@ -1455,7 +1530,7 @@
       }
     },
     {
-      "rank": 72,
+      "rank": 75,
       "model_name": "Grok 4.5",
       "canonical_id": "grok-4.5",
       "provider": "SpaceXAI",
@@ -1476,7 +1551,7 @@
       }
     },
     {
-      "rank": 73,
+      "rank": 76,
       "model_name": "Grok 4.6",
       "canonical_id": "grok-4.6",
       "provider": "SpaceXAI",
@@ -1497,7 +1572,7 @@
       }
     },
     {
-      "rank": 74,
+      "rank": 77,
       "model_name": "GPT-6.3 Astra",
       "canonical_id": "gpt-6.3-astra",
       "provider": "OpenAI",
@@ -1518,7 +1593,7 @@
       }
     },
     {
-      "rank": 75,
+      "rank": 78,
       "model_name": "GLM 5.2",
       "canonical_id": "glm-5.2",
       "provider": "Zhipu AI",
@@ -1537,7 +1612,7 @@
       }
     },
     {
-      "rank": 76,
+      "rank": 79,
       "model_name": "Mistral Medium 3.5",
       "canonical_id": "mistral-medium-3.5",
       "provider": "Mistral",
@@ -1556,7 +1631,7 @@
       }
     },
     {
-      "rank": 77,
+      "rank": 80,
       "model_name": "Kimi K3.1 Pro (v1)",
       "canonical_id": "kimi-k3.1-pro",
       "provider": "Kimi",
@@ -1575,7 +1650,7 @@
       }
     },
     {
-      "rank": 78,
+      "rank": 81,
       "model_name": "Muse Spark Open",
       "canonical_id": "muse-spark-open",
       "provider": "Meta",
@@ -1596,26 +1671,7 @@
       }
     },
     {
-      "rank": 79,
-      "model_name": "Qwen3.6 Plus",
-      "canonical_id": "qwen3.6-plus",
-      "provider": "Alibaba / Qwen",
-      "score": 0.0377,
-      "metrics": {
-        "best_plan": "Command Code GOAT",
-        "plan_monthly_usd": 10.0,
-        "original_price": 10,
-        "original_currency": "USD",
-        "data_date": "2026-09-30",
-        "price_source": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "price_source_en": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "estimated_monthly_tokens": 265100000,
-        "billing": "subscription",
-        "monthly_100m_tokens": 2.65
-      }
-    },
-    {
-      "rank": 80,
+      "rank": 82,
       "model_name": "DeepSeek V4 Flash Fast",
       "canonical_id": "deepseek-v4-flash-fast",
       "provider": "DeepSeek",
@@ -1634,7 +1690,7 @@
       }
     },
     {
-      "rank": 81,
+      "rank": 83,
       "model_name": "Grok 4.7",
       "canonical_id": "grok-4.7",
       "provider": "SpaceXAI",
@@ -1655,7 +1711,7 @@
       }
     },
     {
-      "rank": 82,
+      "rank": 84,
       "model_name": "Qwen3.8 Max",
       "canonical_id": "qwen3.8-max",
       "provider": "Alibaba / Qwen",
@@ -1674,7 +1730,7 @@
       }
     },
     {
-      "rank": 83,
+      "rank": 85,
       "model_name": "GLM 5.2 Fast",
       "canonical_id": "glm-5.2-fast",
       "provider": "Zhipu AI",
@@ -1693,7 +1749,7 @@
       }
     },
     {
-      "rank": 84,
+      "rank": 86,
       "model_name": "Gemini 3.5 Flash-Lite",
       "canonical_id": "gemini-3.5-flash-lite",
       "provider": "Google",
@@ -1708,7 +1764,28 @@
       }
     },
     {
-      "rank": 85,
+      "rank": 87,
+      "model_name": "DeepSeek V4.1 Flash Ultrafast",
+      "canonical_id": "deepseek-v4.1-flash-ultrafast",
+      "provider": "DeepSeek",
+      "score": 0.0515,
+      "metrics": {
+        "best_plan": "Command Code Max 10×",
+        "plan_monthly_usd": 100.0,
+        "original_price": 100,
+        "original_currency": "USD",
+        "data_date": "2026-12-16",
+        "price_source": "https://commandcode.ai/docs/plans/max",
+        "price_source_en": "https://commandcode.ai/docs/plans/max",
+        "estimated_monthly_tokens": 1940993788.819876,
+        "billing": "subscription",
+        "monthly_100m_tokens": 19.41,
+        "api_input_usd_1m": 1.2,
+        "api_output_usd_1m": 4.8
+      }
+    },
+    {
+      "rank": 88,
       "model_name": "GPT-6 Astra",
       "canonical_id": "gpt-6-astra",
       "provider": "OpenAI",
@@ -1727,7 +1804,7 @@
       }
     },
     {
-      "rank": 86,
+      "rank": 89,
       "model_name": "GPT-6.2 Astra",
       "canonical_id": "gpt-6.2-astra",
       "provider": "OpenAI",
@@ -1748,7 +1825,7 @@
       }
     },
     {
-      "rank": 87,
+      "rank": 90,
       "model_name": "Claude Fable 5.2",
       "canonical_id": "claude-fable-5.2",
       "provider": "Anthropic",
@@ -1769,41 +1846,49 @@
       }
     },
     {
-      "rank": 88,
-      "model_name": "Beam 1.0",
-      "canonical_id": "beam-1.0",
-      "provider": "Reflection",
-      "score": 0.0548,
+      "rank": 91,
+      "model_name": "Kimi K2.6",
+      "canonical_id": "kimi-k2.6",
+      "provider": "Kimi",
+      "score": 0.0553,
       "metrics": {
-        "best_plan": "Beam 1.0 API · Baseten Model API · Standard",
-        "data_date": "2026-11-04",
-        "price_source": "https://www.baseten.co/library/beam/",
-        "billing": "metered",
-        "api_input_usd_1m": 0.4,
-        "api_output_usd_1m": 1.2
-      }
-    },
-    {
-      "rank": 89,
-      "model_name": "Inkling Small",
-      "canonical_id": "inkling-small",
-      "provider": "other",
-      "score": 0.0577,
-      "metrics": {
-        "best_plan": "Command Code GOAT",
-        "plan_monthly_usd": 10.0,
-        "original_price": 10,
+        "best_plan": "Ollama Pro (Annual)",
+        "plan_monthly_usd": 16.67,
+        "original_price": 16.67,
         "original_currency": "USD",
-        "data_date": "2026-09-30",
-        "price_source": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "price_source_en": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "estimated_monthly_tokens": 173200000,
+        "data_date": "2026-12-16",
+        "price_source": "https://ollama.com/pricing",
+        "price_source_en": "https://ollama.com/pricing",
+        "estimated_monthly_tokens": 301583312.3900477,
         "billing": "subscription",
-        "monthly_100m_tokens": 1.73
+        "monthly_100m_tokens": 3.02,
+        "api_input_usd_1m": 0.95,
+        "api_output_usd_1m": 4.0
       }
     },
     {
-      "rank": 90,
+      "rank": 92,
+      "model_name": "Qwen3.7 Max",
+      "canonical_id": "qwen3.7-max",
+      "provider": "Alibaba / Qwen",
+      "score": 0.0601,
+      "metrics": {
+        "best_plan": "Command Code Go",
+        "plan_monthly_usd": 1.0,
+        "original_price": 1,
+        "original_currency": "USD",
+        "data_date": "2026-12-16",
+        "price_source": "https://commandcode.ai/docs/plans/go",
+        "price_source_en": "https://commandcode.ai/docs/plans/go",
+        "estimated_monthly_tokens": 16645859.342488557,
+        "billing": "subscription",
+        "monthly_100m_tokens": 0.17,
+        "api_input_usd_1m": 3.13,
+        "api_output_usd_1m": 7.5
+      }
+    },
+    {
+      "rank": 93,
       "model_name": "Kimi K3.1 Pro HighSpeed (v1)",
       "canonical_id": "kimi-k3.1-pro-highspeed",
       "provider": "Kimi",
@@ -1822,7 +1907,7 @@
       }
     },
     {
-      "rank": 91,
+      "rank": 94,
       "model_name": "Kimi K2.5",
       "canonical_id": "kimi-k2.5",
       "provider": "Kimi",
@@ -1841,26 +1926,28 @@
       }
     },
     {
-      "rank": 92,
-      "model_name": "DeepSeek V4.1 Flash Ultrafast",
-      "canonical_id": "deepseek-v4.1-flash-ultrafast",
-      "provider": "DeepSeek",
-      "score": 0.0773,
+      "rank": 95,
+      "model_name": "Kimi K2.7 Code HighSpeed",
+      "canonical_id": "kimi-k2.7-code-highspeed",
+      "provider": "Kimi",
+      "score": 0.076,
       "metrics": {
-        "best_plan": "Command Code GOAT",
-        "plan_monthly_usd": 10.0,
-        "original_price": 10,
+        "best_plan": "Command Code Go",
+        "plan_monthly_usd": 1.0,
+        "original_price": 1,
         "original_currency": "USD",
-        "data_date": "2026-11-07",
-        "price_source": "https://commandcode.ai/docs/plans/goat 官方每模型 allowance 与三段价；https://commandcode.ai/pricing；$10→$70 credits；command-code-goat-deepseek-round2-2026-09-30.json",
-        "price_source_en": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10→$70 credits; command-code-goat-deepseek-round2-2026-09-30.json",
-        "estimated_monthly_tokens": 129400000,
+        "data_date": "2026-12-16",
+        "price_source": "https://commandcode.ai/docs/plans/go",
+        "price_source_en": "https://commandcode.ai/docs/plans/go",
+        "estimated_monthly_tokens": 13155009.866257401,
         "billing": "subscription",
-        "monthly_100m_tokens": 1.29
+        "monthly_100m_tokens": 0.13,
+        "api_input_usd_1m": 1.9,
+        "api_output_usd_1m": 8.0
       }
     },
     {
-      "rank": 93,
+      "rank": 96,
       "model_name": "GLM 5.1",
       "canonical_id": "glm-5.1",
       "provider": "Zhipu AI",
@@ -1879,7 +1966,28 @@
       }
     },
     {
-      "rank": 94,
+      "rank": 97,
+      "model_name": "GLM-5.4",
+      "canonical_id": "glm-5.4",
+      "provider": "Zhipu AI",
+      "score": 0.0859,
+      "metrics": {
+        "best_plan": "Ollama Pro (Annual)",
+        "plan_monthly_usd": 16.67,
+        "original_price": 16.67,
+        "original_currency": "USD",
+        "data_date": "2026-12-16",
+        "price_source": "https://ollama.com/pricing",
+        "price_source_en": "https://ollama.com/pricing",
+        "estimated_monthly_tokens": 194049159.1203105,
+        "billing": "subscription",
+        "monthly_100m_tokens": 1.94,
+        "api_input_usd_1m": 1.4,
+        "api_output_usd_1m": 4.4
+      }
+    },
+    {
+      "rank": 98,
       "model_name": "Muse Wonder",
       "canonical_id": "muse-wonder-1.0",
       "provider": "Muse",
@@ -1898,26 +2006,28 @@
       }
     },
     {
-      "rank": 95,
+      "rank": 99,
       "model_name": "Muse Spark 1.2",
       "canonical_id": "muse-spark-1.2",
-      "provider": "Muse",
+      "provider": "Meta",
       "score": 0.099,
       "metrics": {
         "best_plan": "Command Code GOAT",
         "plan_monthly_usd": 10.0,
         "original_price": 10,
         "original_currency": "USD",
-        "data_date": "2026-09-30",
-        "price_source": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "price_source_en": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "estimated_monthly_tokens": 101000000,
+        "data_date": "2026-12-16",
+        "price_source": "https://commandcode.ai/docs/plans/goat",
+        "price_source_en": "https://commandcode.ai/docs/plans/goat",
+        "estimated_monthly_tokens": 101010101.01010102,
         "billing": "subscription",
-        "monthly_100m_tokens": 1.01
+        "monthly_100m_tokens": 1.01,
+        "api_input_usd_1m": 1.25,
+        "api_output_usd_1m": 4.25
       }
     },
     {
-      "rank": 96,
+      "rank": 100,
       "model_name": "Muse Spark 1.3",
       "canonical_id": "muse-spark-1.3",
       "provider": "Meta",
@@ -1938,47 +2048,7 @@
       }
     },
     {
-      "rank": 97,
-      "model_name": "Kimi K2.6",
-      "canonical_id": "kimi-k2.6",
-      "provider": "Kimi",
-      "score": 0.0995,
-      "metrics": {
-        "best_plan": "Command Code GOAT",
-        "plan_monthly_usd": 10.0,
-        "original_price": 10,
-        "original_currency": "USD",
-        "data_date": "2026-09-30",
-        "price_source": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "price_source_en": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "estimated_monthly_tokens": 100500000,
-        "billing": "subscription",
-        "monthly_100m_tokens": 1.0
-      }
-    },
-    {
-      "rank": 98,
-      "model_name": "GLM-5.4",
-      "canonical_id": "glm-5.4",
-      "provider": "Zhipu AI",
-      "score": 0.1031,
-      "metrics": {
-        "best_plan": "Ollama Pro (Monthly credits)",
-        "plan_monthly_usd": 20.0,
-        "original_price": 20,
-        "original_currency": "USD",
-        "data_date": "2026-12-04",
-        "price_source": "https://ollama.com/pricing",
-        "price_source_en": "https://ollama.com/pricing",
-        "estimated_monthly_tokens": 194049159.1203105,
-        "billing": "subscription",
-        "monthly_100m_tokens": 1.94,
-        "api_input_usd_1m": 1.4,
-        "api_output_usd_1m": 4.4
-      }
-    },
-    {
-      "rank": 99,
+      "rank": 101,
       "model_name": "Claude Fable 5",
       "canonical_id": "claude-fable-5",
       "provider": "Anthropic",
@@ -1999,7 +2069,7 @@
       }
     },
     {
-      "rank": 100,
+      "rank": 102,
       "model_name": "GPT-5.4 mini",
       "canonical_id": "gpt-5.4-mini",
       "provider": "OpenAI",
@@ -2014,7 +2084,7 @@
       }
     },
     {
-      "rank": 101,
+      "rank": 103,
       "model_name": "Claude Fable 5.1",
       "canonical_id": "claude-fable-5.1",
       "provider": "Anthropic",
@@ -2033,7 +2103,7 @@
       }
     },
     {
-      "rank": 102,
+      "rank": 104,
       "model_name": "GLM 5",
       "canonical_id": "glm-5",
       "provider": "Zhipu AI",
@@ -2052,7 +2122,28 @@
       }
     },
     {
-      "rank": 103,
+      "rank": 105,
+      "model_name": "MiMo V2.6 Pro UltraSpeed",
+      "canonical_id": "mimo-v2.6-pro-ultraspeed",
+      "provider": "Xiaomi",
+      "score": 0.1248,
+      "metrics": {
+        "best_plan": "Command Code Max 10×",
+        "plan_monthly_usd": 100.0,
+        "original_price": 100,
+        "original_currency": "USD",
+        "data_date": "2026-12-16",
+        "price_source": "https://commandcode.ai/docs/plans/max",
+        "price_source_en": "https://commandcode.ai/docs/plans/max",
+        "estimated_monthly_tokens": 801410482.4491104,
+        "billing": "subscription",
+        "monthly_100m_tokens": 8.01,
+        "api_input_usd_1m": 4.35,
+        "api_output_usd_1m": 8.7
+      }
+    },
+    {
+      "rank": 106,
       "model_name": "Qwen3.6 Max Preview",
       "canonical_id": "qwen3.6-max",
       "provider": "Alibaba / Qwen",
@@ -2071,42 +2162,7 @@
       }
     },
     {
-      "rank": 104,
-      "model_name": "Qwen3.7 Max",
-      "canonical_id": "qwen3.7-max",
-      "provider": "Alibaba / Qwen",
-      "score": 0.1773,
-      "metrics": {
-        "best_plan": "Command Code GOAT",
-        "plan_monthly_usd": 10.0,
-        "original_price": 10,
-        "original_currency": "USD",
-        "data_date": "2026-09-30",
-        "price_source": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "price_source_en": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "estimated_monthly_tokens": 56400000,
-        "billing": "subscription",
-        "monthly_100m_tokens": 0.56
-      }
-    },
-    {
-      "rank": 105,
-      "model_name": "MiMo V2.6 Pro UltraSpeed",
-      "canonical_id": "mimo-v2.6-pro-ultraspeed",
-      "provider": "Xiaomi",
-      "score": 0.1872,
-      "metrics": {
-        "best_plan": "MiMo V2.6 Pro UltraSpeed API",
-        "data_date": "2026-09-22",
-        "price_source": "速度档按Pro价10×（GOAT文档官方明示）；同上",
-        "price_source_en": "speed tier at 10× the Pro price (stated in GOAT official docs); same as above",
-        "billing": "metered",
-        "api_input_usd_1m": 4.35,
-        "api_output_usd_1m": 8.7
-      }
-    },
-    {
-      "rank": 106,
+      "rank": 107,
       "model_name": "Gemini 4 Argon",
       "canonical_id": "gemini-4-argon",
       "provider": "Google",
@@ -2127,7 +2183,7 @@
       }
     },
     {
-      "rank": 107,
+      "rank": 108,
       "model_name": "Muse Spark 1.1",
       "canonical_id": "muse-spark-1.1",
       "provider": "Meta",
@@ -2142,26 +2198,28 @@
       }
     },
     {
-      "rank": 108,
-      "model_name": "Kimi K2.7 Code HighSpeed",
-      "canonical_id": "kimi-k2.7-code-highspeed",
-      "provider": "Kimi",
-      "score": 0.2278,
+      "rank": 109,
+      "model_name": "Gemini 3.5 Flash",
+      "canonical_id": "gemini-3.5-flash",
+      "provider": "Google",
+      "score": 0.228,
       "metrics": {
-        "best_plan": "Command Code GOAT",
-        "plan_monthly_usd": 10.0,
-        "original_price": 10,
+        "best_plan": "Command Code Pro",
+        "plan_monthly_usd": 20.0,
+        "original_price": 20,
         "original_currency": "USD",
-        "data_date": "2026-09-30",
-        "price_source": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "price_source_en": "https://commandcode.ai/docs/plans/goat official per-model allowance and three-part pricing; https://commandcode.ai/pricing; $10->$70 credits; code-subscriptions-round1-2026-09-06.json; goat-opencode-catalogs-round3-2026-09-30.json",
-        "estimated_monthly_tokens": 43900000,
+        "data_date": "2026-12-16",
+        "price_source": "https://commandcode.ai/docs/plans/pro",
+        "price_source_en": "https://commandcode.ai/docs/plans/pro",
+        "estimated_monthly_tokens": 87719298.24561404,
         "billing": "subscription",
-        "monthly_100m_tokens": 0.44
+        "monthly_100m_tokens": 0.88,
+        "api_input_usd_1m": 1.5,
+        "api_output_usd_1m": 9.0
       }
     },
     {
-      "rank": 109,
+      "rank": 110,
       "model_name": "Grok 4.3",
       "canonical_id": "grok-4.3",
       "provider": "SpaceXAI",
@@ -2176,7 +2234,7 @@
       }
     },
     {
-      "rank": 110,
+      "rank": 111,
       "model_name": "Gemini 3.1 Pro Preview",
       "canonical_id": "gemini-3.1-pro",
       "provider": "Google",
@@ -2191,7 +2249,7 @@
       }
     },
     {
-      "rank": 111,
+      "rank": 112,
       "model_name": "Qwen3.8 Max Prime",
       "canonical_id": "qwen3.8-max-prime",
       "provider": "Alibaba / Qwen",
@@ -2212,7 +2270,7 @@
       }
     },
     {
-      "rank": 112,
+      "rank": 113,
       "model_name": "GPT-5.4",
       "canonical_id": "gpt-5.4",
       "provider": "OpenAI",
@@ -2224,6 +2282,69 @@
         "billing": "metered",
         "api_input_usd_1m": 2.5,
         "api_output_usd_1m": 15.0
+      }
+    },
+    {
+      "rank": 114,
+      "model_name": "Claude Sonnet 4.6",
+      "canonical_id": "claude-sonnet-4.6",
+      "provider": "Anthropic",
+      "score": 0.4597,
+      "metrics": {
+        "best_plan": "Command Code Pro",
+        "plan_monthly_usd": 20.0,
+        "original_price": 20,
+        "original_currency": "USD",
+        "data_date": "2026-12-16",
+        "price_source": "https://commandcode.ai/docs/plans/pro",
+        "price_source_en": "https://commandcode.ai/docs/plans/pro",
+        "estimated_monthly_tokens": 43501903.208265364,
+        "billing": "subscription",
+        "monthly_100m_tokens": 0.44,
+        "api_input_usd_1m": 3.75,
+        "api_output_usd_1m": 15.0
+      }
+    },
+    {
+      "rank": 115,
+      "model_name": "GPT-5.3 Codex",
+      "canonical_id": "gpt-5.3-codex",
+      "provider": "OpenAI",
+      "score": 0.575,
+      "metrics": {
+        "best_plan": "Command Code Pro",
+        "plan_monthly_usd": 20.0,
+        "original_price": 20,
+        "original_currency": "USD",
+        "data_date": "2026-12-16",
+        "price_source": "https://commandcode.ai/docs/plans/pro",
+        "price_source_en": "https://commandcode.ai/docs/plans/pro",
+        "estimated_monthly_tokens": 34782608.69565217,
+        "billing": "subscription",
+        "monthly_100m_tokens": 0.35,
+        "api_input_usd_1m": 2.0,
+        "api_output_usd_1m": 8.0
+      }
+    },
+    {
+      "rank": 116,
+      "model_name": "Claude Opus 4.7",
+      "canonical_id": "claude-opus-4.7",
+      "provider": "Anthropic",
+      "score": 0.7663,
+      "metrics": {
+        "best_plan": "Command Code Max 10×",
+        "plan_monthly_usd": 100.0,
+        "original_price": 100,
+        "original_currency": "USD",
+        "data_date": "2026-12-16",
+        "price_source": "https://commandcode.ai/docs/plans/max",
+        "price_source_en": "https://commandcode.ai/docs/plans/max",
+        "estimated_monthly_tokens": 130505709.62479608,
+        "billing": "subscription",
+        "monthly_100m_tokens": 1.31,
+        "api_input_usd_1m": 6.25,
+        "api_output_usd_1m": 25.0
       }
     }
   ],
