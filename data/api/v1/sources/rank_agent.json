@@ -11,7 +11,7 @@
   "dataset_url": "https://llmleaderboard.com/benchmarks/agent-index",
   "license_note": "Rank Data Reuse v1.0 (excluded from our composite to avoid double-counting LiveBench Agentic/Browser)",
   "published_at": null,
-  "fetched_at": "2026-12-19T19:36:46+00:00",
+  "fetched_at": "2026-12-20T19:51:30+00:00",
   "status": "ok",
   "row_count": 44,
   "entries": [
@@ -310,8 +310,7 @@
       "metrics": {
         "input_usd_1m": 1.25,
         "output_usd_1m": 4.25,
-        "tokens_per_sec": 195.207,
-        "GPQA Diamond": 94.14
+        "tokens_per_sec": 195.207
       }
     },
     {
@@ -448,7 +447,8 @@
       "score": 20.2,
       "metrics": {
         "input_usd_1m": 2.0,
-        "output_usd_1m": 6.0
+        "output_usd_1m": 6.0,
+        "GPQA Diamond": 94.95
       }
     },
     {
