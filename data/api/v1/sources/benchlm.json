@@ -10,8 +10,8 @@
   "upstream_url": "https://benchlm.ai/",
   "dataset_url": "https://benchlm.ai/data/leaderboard.json",
   "license_note": "CC BY-NC 4.0 (Data from BenchLM.ai; excluded from our composite to avoid double-counting LiveBench/Vals)",
-  "published_at": "December 20, 2026",
-  "fetched_at": "2026-12-20T19:51:29+00:00",
+  "published_at": "December 21, 2026",
+  "fetched_at": "2026-12-21T22:52:31+00:00",
   "status": "ok",
   "row_count": 214,
   "entries": [
@@ -89,6 +89,18 @@
     },
     {
       "rank": 7,
+      "model_name": "Gemini Helium",
+      "canonical_id": "gemini-helium",
+      "provider": "Google",
+      "score": 85.0,
+      "metrics": {
+        "benchmarks_used": 3,
+        "context": "1M"
+      },
+      "confidence_interval": "+6.2/-6.2"
+    },
+    {
+      "rank": 8,
       "model_name": "GPT-6 Astra",
       "canonical_id": "gpt-6-astra",
       "provider": "OpenAI",
@@ -100,7 +112,7 @@
       "confidence_interval": "+4.1/-4.1"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "model_name": "Claude Opus 5.5",
       "canonical_id": "claude-opus-5.5",
       "provider": "Anthropic",
@@ -112,7 +124,7 @@
       "confidence_interval": "+4.0/-4.0"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "model_name": "GPT-6.1 Sol",
       "canonical_id": "gpt-6.1-sol",
       "provider": "OpenAI",
@@ -122,18 +134,6 @@
         "context": "1.05M"
       },
       "confidence_interval": "+4.1/-4.1"
-    },
-    {
-      "rank": 10,
-      "model_name": "Gemini Helium",
-      "canonical_id": "gemini-helium",
-      "provider": "Google",
-      "score": 81.1,
-      "metrics": {
-        "benchmarks_used": 3,
-        "context": "1M"
-      },
-      "confidence_interval": "+7.7/-7.7"
     },
     {
       "rank": 11,
@@ -600,7 +600,7 @@
         "benchmarks_used": 17,
         "context": "1M"
       },
-      "confidence_interval": "+7.7/-7.7"
+      "confidence_interval": "+7.6/-7.7"
     },
     {
       "rank": 50,
@@ -612,7 +612,7 @@
         "benchmarks_used": 18,
         "context": "1M"
       },
-      "confidence_interval": "+10.4/-10.4"
+      "confidence_interval": "+10.3/-10.4"
     },
     {
       "rank": 51,
@@ -960,7 +960,7 @@
         "benchmarks_used": 20,
         "context": "1M"
       },
-      "confidence_interval": "+9.5/-9.4"
+      "confidence_interval": "+9.5/-9.5"
     },
     {
       "rank": 80,
@@ -1240,6 +1240,18 @@
     },
     {
       "rank": 103,
+      "model_name": "MiMo-V2.5",
+      "canonical_id": "mimo-v2.5",
+      "provider": "Xiaomi",
+      "score": 48.5,
+      "metrics": {
+        "benchmarks_used": 13,
+        "context": "1M"
+      },
+      "confidence_interval": "+11.1/-11.2"
+    },
+    {
+      "rank": 104,
       "model_name": "Ornith-1.5-35B-A3B",
       "canonical_id": "ornith-1.5-35b-a3b",
       "provider": "Ornith AI",
@@ -1249,18 +1261,6 @@
         "context": "262K"
       },
       "confidence_interval": "+10.9/-10.9"
-    },
-    {
-      "rank": 104,
-      "model_name": "MiMo-V2.5",
-      "canonical_id": "mimo-v2.5",
-      "provider": "Xiaomi",
-      "score": 48.4,
-      "metrics": {
-        "benchmarks_used": 13,
-        "context": "1M"
-      },
-      "confidence_interval": "+11.2/-11.1"
     },
     {
       "rank": 105,
@@ -1356,7 +1356,7 @@
         "benchmarks_used": 12,
         "context": "2M"
       },
-      "confidence_interval": "+12.9/-13.0"
+      "confidence_interval": "+12.9/-12.9"
     },
     {
       "rank": 113,
@@ -1572,7 +1572,7 @@
         "benchmarks_used": 10,
         "context": "200K"
       },
-      "confidence_interval": "+9.8/-9.7"
+      "confidence_interval": "+9.8/-9.8"
     },
     {
       "rank": 131,
@@ -1764,7 +1764,7 @@
         "benchmarks_used": 1,
         "context": "128K"
       },
-      "confidence_interval": "+10.1/-10.1"
+      "confidence_interval": "+10.1/-10.0"
     },
     {
       "rank": 147,
@@ -1848,7 +1848,7 @@
         "benchmarks_used": 3,
         "context": "128K"
       },
-      "confidence_interval": "+9.1/-9.2"
+      "confidence_interval": "+9.2/-9.2"
     },
     {
       "rank": 154,
