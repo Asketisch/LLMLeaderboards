@@ -11,9 +11,9 @@
   "dataset_url": "https://llm2014.github.io/llm_benchmark/data/logic/2026-12.csv",
   "license_note": "Primary source · Private rolling anti-contamination logic benchmark (attribution preserved)",
   "published_at": "2026-12",
-  "fetched_at": "2026-12-21T22:52:30+00:00",
+  "fetched_at": "2026-12-22T21:16:47+00:00",
   "status": "ok",
-  "row_count": 41,
+  "row_count": 42,
   "entries": [
     {
       "rank": 1,
@@ -695,6 +695,21 @@
     },
     {
       "rank": 41,
+      "model_name": "LongCat-2.6-Flash-Preview (max)",
+      "canonical_id": "longcat-2.6-flash",
+      "provider": "Meituan",
+      "score": 3.8,
+      "metrics": {
+        "极限分数": 6.5,
+        "中位分数": 3.8,
+        "中位差距": 41.54,
+        "平均耗时(秒)": 181.0,
+        "Token": 29825.0,
+        "Think": 1.0
+      }
+    },
+    {
+      "rank": 42,
       "model_name": "Mistral Large 4 (high)",
       "canonical_id": "mistral-large-4",
       "provider": "Mistral",

@@ -10,39 +10,39 @@
   "upstream_url": "https://arena.ai/leaderboard",
   "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/text_style_control/latest-00000-of-00001.parquet",
   "license_note": "Arena official dataset · CC BY 4.0 (lmarena-ai/leaderboard-dataset)",
-  "published_at": "2026-12-18",
-  "fetched_at": "2026-12-21T22:52:29+00:00",
+  "published_at": "2026-12-20",
+  "fetched_at": "2026-12-22T21:16:45+00:00",
   "status": "ok",
-  "row_count": 430,
+  "row_count": 432,
   "entries": [
     {
       "rank": 1,
       "model_name": "GPT-6.3 Astra (Max)",
       "canonical_id": "gpt-6.3-astra",
       "provider": "OpenAI",
-      "score": 1549.64,
+      "score": 1551.54,
       "metrics": {
         "license": "Proprietary"
       },
-      "confidence_interval": "+11.1/-11.1"
+      "confidence_interval": "+10.2/-10.2"
     },
     {
       "rank": 2,
       "model_name": "Gemini 4 Carbon (High)",
       "canonical_id": "gemini-4-carbon",
       "provider": "Google",
-      "score": 1527.01,
+      "score": 1528.31,
       "metrics": {
         "license": "Proprietary"
       },
-      "confidence_interval": "+6.6/-6.6"
+      "confidence_interval": "+6.5/-6.5"
     },
     {
       "rank": 3,
       "model_name": "Gemini 4 Argon (High)",
       "canonical_id": "gemini-4-argon",
       "provider": "Google",
-      "score": 1522.66,
+      "score": 1523.02,
       "metrics": {
         "license": "Proprietary"
       },
@@ -53,18 +53,18 @@
       "model_name": "Gemini 4 Neon (xHigh)",
       "canonical_id": "gemini-4-neon",
       "provider": "Google",
-      "score": 1513.53,
+      "score": 1514.03,
       "metrics": {
         "license": "Proprietary"
       },
-      "confidence_interval": "+6.4/-6.4"
+      "confidence_interval": "+6.3/-6.3"
     },
     {
       "rank": 5,
       "model_name": "Muse Wonder (Max)",
       "canonical_id": "muse-wonder-1.0",
       "provider": "Meta",
-      "score": 1513.16,
+      "score": 1513.82,
       "metrics": {
         "license": "Proprietary"
       },
@@ -75,7 +75,7 @@
       "model_name": "Claude Fable 5.2 (Max)",
       "canonical_id": "claude-fable-5.2",
       "provider": "Anthropic",
-      "score": 1506.55,
+      "score": 1505.92,
       "metrics": {
         "license": "Proprietary"
       },
@@ -86,7 +86,7 @@
       "model_name": "Claude Fable 5 (High)",
       "canonical_id": "claude-fable-5",
       "provider": "Anthropic",
-      "score": 1503.91,
+      "score": 1504.1,
       "metrics": {
         "license": "Proprietary"
       },
@@ -97,7 +97,7 @@
       "model_name": "Claude Opus 5.5 (High)",
       "canonical_id": "claude-opus-5.5",
       "provider": "Anthropic",
-      "score": 1503.72,
+      "score": 1503.38,
       "metrics": {
         "license": "Proprietary"
       },
@@ -108,7 +108,7 @@
       "model_name": "Claude Opus 4.6 (High)",
       "canonical_id": "claude-opus-4.6",
       "provider": "Anthropic",
-      "score": 1502.9,
+      "score": 1502.74,
       "metrics": {
         "license": "Proprietary"
       },
@@ -116,32 +116,32 @@
     },
     {
       "rank": 10,
-      "model_name": "Claude Opus 4.7 (High)",
-      "canonical_id": "claude-opus-4.7",
-      "provider": "Anthropic",
-      "score": 1501.27,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+3.8/-3.8"
-    },
-    {
-      "rank": 11,
       "model_name": "Claude Fable 5.1 (Max)",
       "canonical_id": "claude-fable-5.1",
       "provider": "Anthropic",
-      "score": 1500.95,
+      "score": 1501.34,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+5.0/-5.0"
     },
     {
+      "rank": 11,
+      "model_name": "Claude Opus 4.7 (High)",
+      "canonical_id": "claude-opus-4.7",
+      "provider": "Anthropic",
+      "score": 1501.32,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+3.8/-3.8"
+    },
+    {
       "rank": 12,
       "model_name": "Muse Spark 1.3 (Max)",
       "canonical_id": "muse-spark-1.3",
       "provider": "Meta",
-      "score": 1497.42,
+      "score": 1497.76,
       "metrics": {
         "license": "Proprietary"
       },
@@ -149,43 +149,43 @@
     },
     {
       "rank": 13,
+      "model_name": "Gemini 3.8 Flash (High)",
+      "canonical_id": "gemini-3.8-flash",
+      "provider": "Google",
+      "score": 1497.02,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+3.6/-3.6"
+    },
+    {
+      "rank": 14,
+      "model_name": "Gemini Helium (xHigh)",
+      "canonical_id": "gemini-helium",
+      "provider": "Google",
+      "score": 1496.61,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+9.5/-9.5"
+    },
+    {
+      "rank": 15,
       "model_name": "Claude Opus 4.6",
       "canonical_id": "claude-opus-4.6",
       "provider": "Anthropic",
-      "score": 1496.38,
+      "score": 1496.28,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.2/-3.2"
     },
     {
-      "rank": 14,
-      "model_name": "Gemini 3.8 Flash (High)",
-      "canonical_id": "gemini-3.8-flash",
-      "provider": "Google",
-      "score": 1496.05,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+3.7/-3.7"
-    },
-    {
-      "rank": 15,
-      "model_name": "Gemini Helium (xHigh)",
-      "canonical_id": "gemini-helium",
-      "provider": "Google",
-      "score": 1495.51,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+9.6/-9.6"
-    },
-    {
       "rank": 16,
       "model_name": "Gemini 4 Hydrogen (xHigh)",
       "canonical_id": "gemini-4-hydrogen",
       "provider": "Google",
-      "score": 1494.49,
+      "score": 1495.11,
       "metrics": {
         "license": "Proprietary"
       },
@@ -196,7 +196,7 @@
       "model_name": "Claude Opus 4.7",
       "canonical_id": "claude-opus-4.7",
       "provider": "Anthropic",
-      "score": 1494.0,
+      "score": 1494.11,
       "metrics": {
         "license": "Proprietary"
       },
@@ -207,7 +207,7 @@
       "model_name": "Muse Spark 1.2 (xHigh)",
       "canonical_id": "muse-spark-1.2",
       "provider": "Meta",
-      "score": 1493.92,
+      "score": 1493.43,
       "metrics": {
         "license": "Proprietary"
       },
@@ -218,7 +218,7 @@
       "model_name": "Muse Spark 1.1",
       "canonical_id": "muse-spark-1.1",
       "provider": "Meta",
-      "score": 1491.46,
+      "score": 1491.48,
       "metrics": {
         "license": "Proprietary"
       },
@@ -229,7 +229,7 @@
       "model_name": "Gemini 3.7 Flash (High)",
       "canonical_id": "gemini-3.7-flash",
       "provider": "Google",
-      "score": 1490.18,
+      "score": 1490.27,
       "metrics": {
         "license": "Proprietary"
       },
@@ -237,32 +237,32 @@
     },
     {
       "rank": 21,
-      "model_name": "Muse Spark",
-      "canonical_id": "muse-spark",
-      "provider": "Meta",
-      "score": 1489.95,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+5.8/-5.8"
-    },
-    {
-      "rank": 22,
       "model_name": "Claude Opus 5 (High)",
       "canonical_id": "claude-opus-5",
       "provider": "Anthropic",
-      "score": 1489.61,
+      "score": 1489.69,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.6/-3.6"
     },
     {
+      "rank": 22,
+      "model_name": "Muse Spark",
+      "canonical_id": "muse-spark",
+      "provider": "Meta",
+      "score": 1489.68,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+5.8/-5.8"
+    },
+    {
       "rank": 23,
       "model_name": "Claude Opus 5 (Max)",
       "canonical_id": "claude-opus-5",
       "provider": "Anthropic",
-      "score": 1488.69,
+      "score": 1488.65,
       "metrics": {
         "license": "Proprietary"
       },
@@ -273,7 +273,7 @@
       "model_name": "Kimi K3 (Max)",
       "canonical_id": "kimi-k3",
       "provider": "Moonshot AI",
-      "score": 1488.0,
+      "score": 1487.46,
       "metrics": {
         "license": "Kimi K3 license"
       },
@@ -284,7 +284,7 @@
       "model_name": "Gemini 3.1 Pro Preview",
       "canonical_id": "gemini-3.1-pro",
       "provider": "Google",
-      "score": 1486.95,
+      "score": 1487.05,
       "metrics": {
         "license": "Proprietary"
       },
@@ -295,7 +295,7 @@
       "model_name": "Gemini 3 Pro",
       "canonical_id": "gemini-3-pro",
       "provider": "Google",
-      "score": 1485.83,
+      "score": 1485.69,
       "metrics": {
         "license": "Proprietary"
       },
@@ -306,7 +306,7 @@
       "model_name": "GPT-5.6 Sol (xHigh)",
       "canonical_id": "gpt-5.6-sol",
       "provider": "OpenAI",
-      "score": 1485.26,
+      "score": 1485.29,
       "metrics": {
         "license": "Proprietary"
       },
@@ -317,7 +317,7 @@
       "model_name": "Kimi K3.1 Pro (Max)",
       "canonical_id": "kimi-k3.1-pro",
       "provider": "Moonshot AI",
-      "score": 1484.51,
+      "score": 1484.82,
       "metrics": {
         "license": "Kimi K3.1 Pro License"
       },
@@ -328,7 +328,7 @@
       "model_name": "Qwen3.8-Max",
       "canonical_id": "qwen3.8-max",
       "provider": "Alibaba / Qwen",
-      "score": 1484.45,
+      "score": 1484.06,
       "metrics": {
         "license": "Proprietary"
       },
@@ -336,54 +336,54 @@
     },
     {
       "rank": 30,
-      "model_name": "Gemini 3.6 Flash (High)",
-      "canonical_id": "gemini-3.6-flash",
-      "provider": "Google",
-      "score": 1482.42,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+4.5/-4.5"
-    },
-    {
-      "rank": 31,
       "model_name": "GLM-5.3 (Max)",
       "canonical_id": "glm-5.3",
       "provider": "Zhipu AI",
-      "score": 1482.29,
+      "score": 1482.7,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+4.3/-4.3"
     },
     {
+      "rank": 31,
+      "model_name": "Gemini 3.6 Flash (High)",
+      "canonical_id": "gemini-3.6-flash",
+      "provider": "Google",
+      "score": 1482.46,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+4.5/-4.5"
+    },
+    {
       "rank": 32,
+      "model_name": "GPT-6.1 Sol (Max)",
+      "canonical_id": "gpt-6.1-sol",
+      "provider": "OpenAI",
+      "score": 1482.07,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+5.4/-5.4"
+    },
+    {
+      "rank": 33,
       "model_name": "Claude Opus 4.8 (High)",
       "canonical_id": "claude-opus-4.8",
       "provider": "Anthropic",
-      "score": 1481.99,
+      "score": 1482.05,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.9/-3.9"
     },
     {
-      "rank": 33,
-      "model_name": "GPT-6.1 Sol (Max)",
-      "canonical_id": "gpt-6.1-sol",
-      "provider": "OpenAI",
-      "score": 1481.83,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+5.5/-5.4"
-    },
-    {
       "rank": 34,
       "model_name": "GPT-5.5 (High)",
       "canonical_id": "gpt-5.5",
       "provider": "OpenAI",
-      "score": 1481.32,
+      "score": 1481.45,
       "metrics": {
         "license": "Proprietary"
       },
@@ -394,7 +394,7 @@
       "model_name": "MiMo-V2.6-Pro",
       "canonical_id": "mimo-v2.6-pro",
       "provider": "Xiaomi",
-      "score": 1480.03,
+      "score": 1480.52,
       "metrics": {
         "license": "MIT"
       },
@@ -405,7 +405,7 @@
       "model_name": "Gemini 3.5 Flash (High)",
       "canonical_id": "gemini-3.5-flash",
       "provider": "Google",
-      "score": 1478.44,
+      "score": 1478.41,
       "metrics": {
         "license": "Proprietary"
       },
@@ -416,18 +416,18 @@
       "model_name": "GPT-6 Astra (Max)",
       "canonical_id": "gpt-6-astra",
       "provider": "OpenAI",
-      "score": 1477.7,
+      "score": 1477.71,
       "metrics": {
         "license": "Proprietary"
       },
-      "confidence_interval": "+5.0/-5.0"
+      "confidence_interval": "+4.9/-4.9"
     },
     {
       "rank": 38,
       "model_name": "GPT-5.5",
       "canonical_id": "gpt-5.5",
       "provider": "OpenAI",
-      "score": 1476.26,
+      "score": 1476.13,
       "metrics": {
         "license": "Proprietary"
       },
@@ -438,7 +438,7 @@
       "model_name": "Gemini 3.5 Flash (Medium)",
       "canonical_id": "gemini-3.5-flash",
       "provider": "Google",
-      "score": 1476.16,
+      "score": 1476.05,
       "metrics": {
         "license": "Proprietary"
       },
@@ -449,29 +449,29 @@
       "model_name": "Muse Ember 1.0 (Max)",
       "canonical_id": "muse-ember-1.0",
       "provider": "Meta",
-      "score": 1476.12,
+      "score": 1475.83,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+6.4/-6.4"
+    },
+    {
+      "rank": 41,
+      "model_name": "GPT-6.1 Terra (Max)",
+      "canonical_id": "gpt-6.1-terra",
+      "provider": "OpenAI",
+      "score": 1475.49,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+6.5/-6.5"
     },
     {
-      "rank": 41,
-      "model_name": "GPT-5.2 Chat (20260210)",
-      "canonical_id": "gpt-5.2-chat",
-      "provider": "OpenAI",
-      "score": 1475.32,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+4.1/-4.1"
-    },
-    {
       "rank": 42,
       "model_name": "GLM-5.2 (Max)",
       "canonical_id": "glm-5.2",
       "provider": "Zhipu AI",
-      "score": 1475.08,
+      "score": 1475.31,
       "metrics": {
         "license": "MIT"
       },
@@ -479,21 +479,21 @@
     },
     {
       "rank": 43,
-      "model_name": "GPT-5.4 (High)",
-      "canonical_id": "gpt-5.4",
+      "model_name": "GPT-5.2 Chat (20260210)",
+      "canonical_id": "gpt-5.2-chat",
       "provider": "OpenAI",
-      "score": 1474.97,
+      "score": 1475.25,
       "metrics": {
         "license": "Proprietary"
       },
-      "confidence_interval": "+3.8/-3.8"
+      "confidence_interval": "+4.0/-4.1"
     },
     {
       "rank": 44,
       "model_name": "Grok 4.20 Beta 1",
       "canonical_id": "grok-4.20-beta-1",
       "provider": "xAI",
-      "score": 1474.79,
+      "score": 1475.0,
       "metrics": {
         "license": "Proprietary"
       },
@@ -501,43 +501,43 @@
     },
     {
       "rank": 45,
-      "model_name": "GPT-6.1 Terra (Max)",
-      "canonical_id": "gpt-6.1-terra",
+      "model_name": "GPT-5.4 (High)",
+      "canonical_id": "gpt-5.4",
       "provider": "OpenAI",
-      "score": 1474.52,
+      "score": 1474.94,
       "metrics": {
         "license": "Proprietary"
       },
-      "confidence_interval": "+6.6/-6.6"
+      "confidence_interval": "+3.8/-3.8"
     },
     {
       "rank": 46,
+      "model_name": "GLM-5.3-Flash",
+      "canonical_id": "glm-5.3-flash",
+      "provider": "Zhipu AI",
+      "score": 1474.1,
+      "metrics": {
+        "license": "MIT"
+      },
+      "confidence_interval": "+3.9/-3.9"
+    },
+    {
+      "rank": 47,
       "model_name": "Claude Opus 4.8",
       "canonical_id": "claude-opus-4.8",
       "provider": "Anthropic",
-      "score": 1473.85,
+      "score": 1473.74,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.9/-3.9"
     },
     {
-      "rank": 47,
-      "model_name": "GLM-5.3-Flash",
-      "canonical_id": "glm-5.3-flash",
-      "provider": "Zhipu AI",
-      "score": 1473.8,
-      "metrics": {
-        "license": "MIT"
-      },
-      "confidence_interval": "+4.0/-4.0"
-    },
-    {
       "rank": 48,
       "model_name": "Qwen3.7-Max-Preview",
       "canonical_id": "qwen3.7-max",
       "provider": "Alibaba / Qwen",
-      "score": 1473.67,
+      "score": 1473.56,
       "metrics": {
         "license": "Proprietary"
       },
@@ -545,43 +545,43 @@
     },
     {
       "rank": 49,
-      "model_name": "GPT-5.5 Instant",
-      "canonical_id": "gpt-5.5-instant",
-      "provider": "OpenAI",
-      "score": 1473.54,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+5.0/-5.0"
-    },
-    {
-      "rank": 50,
       "model_name": "Claude Opus 4.5 (High, 32K, 20251101)",
       "canonical_id": "claude-opus-4.5",
       "provider": "Anthropic",
-      "score": 1473.53,
+      "score": 1473.52,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.8/-3.8"
     },
     {
-      "rank": 51,
+      "rank": 50,
       "model_name": "Claude Sonnet 5.5 (xHigh)",
       "canonical_id": "claude-sonnet-5.5",
       "provider": "Anthropic",
-      "score": 1473.18,
+      "score": 1473.49,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+5.2/-5.2"
     },
     {
+      "rank": 51,
+      "model_name": "GPT-5.5 Instant",
+      "canonical_id": "gpt-5.5-instant",
+      "provider": "OpenAI",
+      "score": 1473.41,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+5.0/-5.0"
+    },
+    {
       "rank": 52,
       "model_name": "Gemini 3 Flash",
       "canonical_id": "gemini-3-flash",
       "provider": "Google",
-      "score": 1473.12,
+      "score": 1473.1,
       "metrics": {
         "license": "Proprietary"
       },
@@ -592,7 +592,7 @@
       "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
       "canonical_id": "grok-4.20-beta",
       "provider": "xAI",
-      "score": 1472.32,
+      "score": 1472.29,
       "metrics": {
         "license": "Proprietary"
       },
@@ -603,7 +603,7 @@
       "model_name": "Claude Sonnet 4.6",
       "canonical_id": "claude-sonnet-4.6",
       "provider": "Anthropic",
-      "score": 1472.26,
+      "score": 1472.08,
       "metrics": {
         "license": "Proprietary"
       },
@@ -614,7 +614,7 @@
       "model_name": "Grok 4.20 Multi-Agent Beta (0309)",
       "canonical_id": "grok-4.20-multi-agent-beta",
       "provider": "xAI",
-      "score": 1471.47,
+      "score": 1471.42,
       "metrics": {
         "license": "Proprietary"
       },
@@ -625,7 +625,7 @@
       "model_name": "Claude Opus 4.5 (20251101)",
       "canonical_id": "claude-opus-4.5",
       "provider": "Anthropic",
-      "score": 1469.44,
+      "score": 1469.47,
       "metrics": {
         "license": "Proprietary"
       },
@@ -636,7 +636,7 @@
       "model_name": "GPT-5.6 Terra (xHigh)",
       "canonical_id": "gpt-5.6-terra",
       "provider": "OpenAI",
-      "score": 1468.13,
+      "score": 1468.29,
       "metrics": {
         "license": "Proprietary"
       },
@@ -647,7 +647,7 @@
       "model_name": "ERNIE 5.1",
       "canonical_id": "ernie-5.1",
       "provider": "Baidu",
-      "score": 1466.89,
+      "score": 1467.12,
       "metrics": {
         "license": "Proprietary"
       },
@@ -658,7 +658,7 @@
       "model_name": "MiMo-V2.5-Pro",
       "canonical_id": "mimo-v2.5-pro",
       "provider": "Xiaomi",
-      "score": 1466.23,
+      "score": 1466.2,
       "metrics": {
         "license": "MIT"
       },
@@ -666,21 +666,21 @@
     },
     {
       "rank": 60,
-      "model_name": "Grok 4.5",
-      "canonical_id": "grok-4.5",
-      "provider": "xAI",
-      "score": 1465.45,
+      "model_name": "GPT-6.2 Sol (Max)",
+      "canonical_id": "gpt-6.2-sol",
+      "provider": "OpenAI",
+      "score": 1466.02,
       "metrics": {
         "license": "Proprietary"
       },
-      "confidence_interval": "+4.4/-4.4"
+      "confidence_interval": "+5.7/-5.7"
     },
     {
       "rank": 61,
       "model_name": "Grok 4.1 (Thinking)",
       "canonical_id": "grok-4.1",
       "provider": "xAI",
-      "score": 1465.38,
+      "score": 1465.47,
       "metrics": {
         "license": "Proprietary"
       },
@@ -688,54 +688,54 @@
     },
     {
       "rank": 62,
+      "model_name": "Grok 4.5",
+      "canonical_id": "grok-4.5",
+      "provider": "xAI",
+      "score": 1465.44,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+4.4/-4.4"
+    },
+    {
+      "rank": 63,
       "model_name": "Qwen3.5-Max-Preview",
       "canonical_id": "qwen3.5-max",
       "provider": "Alibaba / Qwen",
-      "score": 1465.32,
+      "score": 1465.23,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.9/-4.9"
     },
     {
-      "rank": 63,
+      "rank": 64,
       "model_name": "GLM-5.1",
       "canonical_id": "glm-5.1",
       "provider": "Zhipu AI",
-      "score": 1465.06,
+      "score": 1465.1,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+3.5/-3.5"
     },
     {
-      "rank": 64,
+      "rank": 65,
       "model_name": "GPT-5.4",
       "canonical_id": "gpt-5.4",
       "provider": "OpenAI",
-      "score": 1465.02,
+      "score": 1464.98,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.7/-3.7"
     },
     {
-      "rank": 65,
-      "model_name": "GPT-6.2 Sol (Max)",
-      "canonical_id": "gpt-6.2-sol",
-      "provider": "OpenAI",
-      "score": 1464.55,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+5.5/-5.5"
-    },
-    {
       "rank": 66,
       "model_name": "DeepSeek-V4-Pro (High, 20260813)",
       "canonical_id": "deepseek-v4-pro",
       "provider": "DeepSeek",
-      "score": 1463.79,
+      "score": 1463.84,
       "metrics": {
         "license": "MIT"
       },
@@ -746,7 +746,7 @@
       "model_name": "Kimi K2.6",
       "canonical_id": "kimi-k2.6",
       "provider": "Moonshot AI",
-      "score": 1461.36,
+      "score": 1461.58,
       "metrics": {
         "license": "Modified MIT"
       },
@@ -757,7 +757,7 @@
       "model_name": "Claude Sonnet 5 (High)",
       "canonical_id": "claude-sonnet-5",
       "provider": "Anthropic",
-      "score": 1460.89,
+      "score": 1460.97,
       "metrics": {
         "license": "Proprietary"
       },
@@ -765,120 +765,120 @@
     },
     {
       "rank": 69,
-      "model_name": "GPT-6.2 Astra (Max)",
-      "canonical_id": "gpt-6.2-astra",
-      "provider": "OpenAI",
-      "score": 1460.75,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+5.6/-5.6"
-    },
-    {
-      "rank": 70,
       "model_name": "Qwen3.6-Max-Preview",
       "canonical_id": "qwen3.6-max",
       "provider": "Alibaba / Qwen",
-      "score": 1460.17,
+      "score": 1459.92,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+8.2/-8.2"
     },
     {
-      "rank": 71,
+      "rank": 70,
       "model_name": "GPT-6 Sol (Max)",
       "canonical_id": "gpt-6-sol",
       "provider": "OpenAI",
-      "score": 1459.98,
+      "score": 1459.82,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.9/-4.9"
     },
     {
-      "rank": 72,
+      "rank": 71,
       "model_name": "Grok 4.1",
       "canonical_id": "grok-4.1",
       "provider": "xAI",
-      "score": 1459.43,
+      "score": 1459.36,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.2/-3.2"
     },
     {
+      "rank": 72,
+      "model_name": "GPT-6.2 Astra (Max)",
+      "canonical_id": "gpt-6.2-astra",
+      "provider": "OpenAI",
+      "score": 1459.0,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+5.8/-5.8"
+    },
+    {
       "rank": 73,
+      "model_name": "MiniMax-M4",
+      "canonical_id": "minimax-m4",
+      "provider": "MiniMax",
+      "score": 1458.56,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+10.2/-10.2"
+    },
+    {
+      "rank": 74,
       "model_name": "DeepSeek-V4-Pro",
       "canonical_id": "deepseek-v4-pro",
       "provider": "DeepSeek",
-      "score": 1458.49,
+      "score": 1458.55,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+3.9/-3.9"
     },
     {
-      "rank": 74,
+      "rank": 75,
       "model_name": "Gemini 3 Flash (Minimal)",
       "canonical_id": "gemini-3-flash",
       "provider": "Google",
-      "score": 1458.29,
+      "score": 1458.3,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.0/-3.0"
     },
     {
-      "rank": 75,
-      "model_name": "MiniMax-M4",
-      "canonical_id": "minimax-m4",
-      "provider": "MiniMax",
-      "score": 1457.95,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+11.1/-11.1"
-    },
-    {
       "rank": 76,
       "model_name": "GLM-5",
       "canonical_id": "glm-5",
       "provider": "Zhipu AI",
-      "score": 1457.35,
+      "score": 1457.41,
       "metrics": {
         "license": "MIT"
       },
-      "confidence_interval": "+4.3/-4.2"
+      "confidence_interval": "+4.3/-4.3"
     },
     {
       "rank": 77,
-      "model_name": "Hy3",
-      "canonical_id": "hy3",
-      "provider": "Tencent",
-      "score": 1457.09,
-      "metrics": {
-        "license": "Apache 2.0"
-      },
-      "confidence_interval": "+5.3/-5.3"
-    },
-    {
-      "rank": 78,
       "model_name": "Dola Seed 2.0 Pro",
       "canonical_id": "dola-seed-2.0-pro",
       "provider": "ByteDance",
-      "score": 1456.88,
+      "score": 1456.94,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.4/-3.4"
     },
     {
+      "rank": 78,
+      "model_name": "Hy3",
+      "canonical_id": "hy3",
+      "provider": "Tencent",
+      "score": 1456.7,
+      "metrics": {
+        "license": "Apache 2.0"
+      },
+      "confidence_interval": "+5.2/-5.3"
+    },
+    {
       "rank": 79,
       "model_name": "Grok 4.6 (High)",
       "canonical_id": "grok-4.6",
       "provider": "xAI",
-      "score": 1456.74,
+      "score": 1456.65,
       "metrics": {
         "license": "Proprietary"
       },
@@ -889,7 +889,7 @@
       "model_name": "Claude Sonnet 4.5 (High, 32K, 20250929)",
       "canonical_id": "claude-sonnet-4.5",
       "provider": "Anthropic",
-      "score": 1455.96,
+      "score": 1455.91,
       "metrics": {
         "license": "Proprietary"
       },
@@ -900,7 +900,7 @@
       "model_name": "GPT-5.1 (High)",
       "canonical_id": "gpt-5.1",
       "provider": "OpenAI",
-      "score": 1455.46,
+      "score": 1455.39,
       "metrics": {
         "license": "Proprietary"
       },
@@ -911,7 +911,7 @@
       "model_name": "Gemini 3.5 Flash-Lite",
       "canonical_id": "gemini-3.5-flash-lite",
       "provider": "Google",
-      "score": 1455.25,
+      "score": 1455.31,
       "metrics": {
         "license": "Proprietary"
       },
@@ -922,18 +922,18 @@
       "model_name": "Qwen3.7-Plus",
       "canonical_id": "qwen3.7-plus",
       "provider": "Alibaba / Qwen",
-      "score": 1455.01,
+      "score": 1455.17,
       "metrics": {
         "license": "Proprietary"
       },
-      "confidence_interval": "+4.3/-4.4"
+      "confidence_interval": "+4.4/-4.4"
     },
     {
       "rank": 84,
       "model_name": "DeepSeek-V4-Pro Preview (High)",
       "canonical_id": "deepseek-v4-pro",
       "provider": "DeepSeek",
-      "score": 1454.86,
+      "score": 1454.84,
       "metrics": {
         "license": "MIT"
       },
@@ -944,7 +944,7 @@
       "model_name": "Claude Sonnet 4.5 (20250929)",
       "canonical_id": "claude-sonnet-4.5",
       "provider": "Anthropic",
-      "score": 1454.81,
+      "score": 1454.73,
       "metrics": {
         "license": "Proprietary"
       },
@@ -955,7 +955,7 @@
       "model_name": "GPT-5.6 Luna (xHigh)",
       "canonical_id": "gpt-5.6-luna",
       "provider": "OpenAI",
-      "score": 1453.31,
+      "score": 1453.42,
       "metrics": {
         "license": "Proprietary"
       },
@@ -966,7 +966,7 @@
       "model_name": "Gemma 4 31B",
       "canonical_id": "gemma-4-31b",
       "provider": "Google",
-      "score": 1452.5,
+      "score": 1452.64,
       "metrics": {
         "license": "Apache 2.0"
       },
@@ -977,18 +977,18 @@
       "model_name": "GPT-5.3 Chat",
       "canonical_id": "gpt-5.3-chat",
       "provider": "OpenAI",
-      "score": 1450.48,
+      "score": 1450.44,
       "metrics": {
         "license": "Proprietary"
       },
-      "confidence_interval": "+4.2/-4.3"
+      "confidence_interval": "+4.3/-4.2"
     },
     {
       "rank": 89,
       "model_name": "Claude Opus 4.1 (Thinking 16K, 20250805)",
       "canonical_id": "claude-opus-4.1",
       "provider": "Anthropic",
-      "score": 1449.83,
+      "score": 1449.82,
       "metrics": {
         "license": "Proprietary"
       },
@@ -999,18 +999,18 @@
       "model_name": "MiMo-V2.6-Flash",
       "canonical_id": "mimo-v2.6-flash",
       "provider": "Xiaomi",
-      "score": 1449.54,
+      "score": 1449.74,
       "metrics": {
         "license": "MIT"
       },
-      "confidence_interval": "+4.4/-4.4"
+      "confidence_interval": "+4.3/-4.3"
     },
     {
       "rank": 91,
       "model_name": "Kimi K2.5 (Thinking)",
       "canonical_id": "kimi-k2.5",
       "provider": "Moonshot AI",
-      "score": 1449.47,
+      "score": 1449.3,
       "metrics": {
         "license": "Modified MIT"
       },
@@ -1021,7 +1021,7 @@
       "model_name": "ERNIE-5.0-Preview (1203)",
       "canonical_id": "ernie-5.0",
       "provider": "Baidu",
-      "score": 1448.85,
+      "score": 1448.72,
       "metrics": {
         "license": "Proprietary"
       },
@@ -1029,43 +1029,43 @@
     },
     {
       "rank": 93,
-      "model_name": "MiMo-V2-Pro",
-      "canonical_id": "mimo-v2-pro",
-      "provider": "Xiaomi",
-      "score": 1447.97,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+4.7/-4.7"
-    },
-    {
-      "rank": 94,
-      "model_name": "Claude Opus 4.1 (20250805)",
-      "canonical_id": "claude-opus-4.1",
-      "provider": "Anthropic",
-      "score": 1447.87,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+3.0/-3.0"
-    },
-    {
-      "rank": 95,
       "model_name": "Step 5 Preview",
       "canonical_id": "step-5",
       "provider": "StepFun",
-      "score": 1447.83,
+      "score": 1448.19,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+6.3/-6.3"
     },
     {
+      "rank": 94,
+      "model_name": "MiMo-V2-Pro",
+      "canonical_id": "mimo-v2-pro",
+      "provider": "Xiaomi",
+      "score": 1448.02,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+4.7/-4.7"
+    },
+    {
+      "rank": 95,
+      "model_name": "Claude Opus 4.1 (20250805)",
+      "canonical_id": "claude-opus-4.1",
+      "provider": "Anthropic",
+      "score": 1447.84,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+3.0/-3.0"
+    },
+    {
       "rank": 96,
       "model_name": "GPT-5.4 mini (High)",
       "canonical_id": "gpt-5.4-mini",
       "provider": "OpenAI",
-      "score": 1447.61,
+      "score": 1447.48,
       "metrics": {
         "license": "Proprietary"
       },
@@ -1076,7 +1076,7 @@
       "model_name": "ERNIE 5.0 (0110)",
       "canonical_id": "ernie-5.0",
       "provider": "Baidu",
-      "score": 1445.73,
+      "score": 1445.78,
       "metrics": {
         "license": "Proprietary"
       },
@@ -1087,7 +1087,7 @@
       "model_name": "Gemini 2.5 Pro",
       "canonical_id": "gemini-2.5-pro",
       "provider": "Google",
-      "score": 1445.41,
+      "score": 1445.34,
       "metrics": {
         "license": "Proprietary"
       },
@@ -1098,7 +1098,7 @@
       "model_name": "GPT-4.5 Preview (2025-02-27)",
       "canonical_id": "gpt-4.5",
       "provider": "OpenAI",
-      "score": 1444.6,
+      "score": 1444.57,
       "metrics": {
         "license": "Proprietary"
       },
@@ -1106,65 +1106,65 @@
     },
     {
       "rank": 100,
+      "model_name": "Mistral 5 Flash (max)",
+      "canonical_id": "mistral-5-flash",
+      "provider": "Mistral",
+      "score": 1443.17,
+      "metrics": {
+        "license": "Mistral Ecosystem Open-Weight 5"
+      },
+      "confidence_interval": "+11.8/-11.8"
+    },
+    {
+      "rank": 101,
       "model_name": "Qwen3.6-Plus",
       "canonical_id": "qwen3.6-plus",
       "provider": "Alibaba / Qwen",
-      "score": 1443.07,
+      "score": 1443.02,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.1/-4.1"
     },
     {
-      "rank": 101,
+      "rank": 102,
       "model_name": "ChatGPT-4o Latest (20250326)",
       "canonical_id": "gpt-4o",
       "provider": "OpenAI",
-      "score": 1442.6,
+      "score": 1442.57,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+2.8/-2.8"
     },
     {
-      "rank": 102,
+      "rank": 103,
       "model_name": "Inkling",
       "canonical_id": "inkling",
       "provider": "Thinking Machines",
-      "score": 1442.24,
+      "score": 1442.52,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+3.8/-3.8"
     },
     {
-      "rank": 103,
-      "model_name": "Grok 4.7 (xHigh)",
-      "canonical_id": "grok-4.7",
-      "provider": "xAI",
-      "score": 1441.7,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+4.7/-4.7"
-    },
-    {
       "rank": 104,
       "model_name": "Grok 4.3",
       "canonical_id": "grok-4.3",
       "provider": "xAI",
-      "score": 1441.67,
+      "score": 1441.69,
       "metrics": {
         "license": "Proprietary"
       },
-      "confidence_interval": "+3.6/-3.7"
+      "confidence_interval": "+3.7/-3.6"
     },
     {
       "rank": 105,
       "model_name": "GLM-4.7",
       "canonical_id": "glm-4.7",
       "provider": "Zhipu AI",
-      "score": 1441.62,
+      "score": 1441.47,
       "metrics": {
         "license": "MIT"
       },
@@ -1175,102 +1175,113 @@
       "model_name": "Qwen3.5-397B-A17B",
       "canonical_id": "qwen3.5-397b-a17b",
       "provider": "Alibaba / Qwen",
-      "score": 1441.43,
+      "score": 1441.34,
       "metrics": {
         "license": "Apache 2.0"
       },
-      "confidence_interval": "+3.0/-3.0"
+      "confidence_interval": "+3.0/-3.1"
     },
     {
       "rank": 107,
       "model_name": "GPT-6 Luna (Max)",
       "canonical_id": "gpt-6-luna",
       "provider": "OpenAI",
-      "score": 1440.84,
+      "score": 1441.11,
       "metrics": {
         "license": "Proprietary"
       },
-      "confidence_interval": "+3.6/-3.6"
+      "confidence_interval": "+3.5/-3.5"
     },
     {
       "rank": 108,
+      "model_name": "Grok 4.7 (xHigh)",
+      "canonical_id": "grok-4.7",
+      "provider": "xAI",
+      "score": 1440.97,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+4.7/-4.7"
+    },
+    {
+      "rank": 109,
       "model_name": "DeepSeek-V4-Flash Preview (High)",
       "canonical_id": "deepseek-v4-flash",
       "provider": "DeepSeek",
-      "score": 1439.04,
+      "score": 1439.22,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+4.1/-4.1"
     },
     {
-      "rank": 109,
+      "rank": 110,
       "model_name": "GPT-5.1",
       "canonical_id": "gpt-5.1",
       "provider": "OpenAI",
-      "score": 1438.62,
+      "score": 1438.55,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.6/-3.6"
     },
     {
-      "rank": 110,
+      "rank": 111,
       "model_name": "Gemma 4 26B A4B",
       "canonical_id": "gemma-4-26b-a4b",
       "provider": "Google",
-      "score": 1437.92,
+      "score": 1437.87,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+7.5/-7.5"
     },
     {
-      "rank": 111,
+      "rank": 112,
       "model_name": "GPT-5.2 (High)",
       "canonical_id": "gpt-5.2",
       "provider": "OpenAI",
-      "score": 1437.44,
+      "score": 1437.47,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.6/-3.6"
     },
     {
-      "rank": 112,
+      "rank": 113,
+      "model_name": "LongCat-Flash-Chat Exp (2602)",
+      "canonical_id": "longcat-flash-chat",
+      "provider": "Meituan",
+      "score": 1436.17,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+4.6/-4.5"
+    },
+    {
+      "rank": 114,
       "model_name": "Qwen3.8-27B",
       "canonical_id": "qwen3.8-27b",
       "provider": "Alibaba / Qwen",
-      "score": 1436.72,
+      "score": 1435.94,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+24.7/-24.7"
     },
     {
-      "rank": 113,
-      "model_name": "LongCat-Flash-Chat Exp (2602)",
-      "canonical_id": "longcat-flash-chat",
-      "provider": "Meituan",
-      "score": 1436.03,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+4.5/-4.5"
-    },
-    {
-      "rank": 114,
+      "rank": 115,
       "model_name": "DeepSeek-V4-Flash",
       "canonical_id": "deepseek-v4-flash",
       "provider": "DeepSeek",
-      "score": 1435.57,
+      "score": 1435.77,
       "metrics": {
         "license": "MIT"
       },
-      "confidence_interval": "+4.1/-4.1"
+      "confidence_interval": "+4.1/-4.0"
     },
     {
-      "rank": 115,
+      "rank": 116,
       "model_name": "GPT-5.2",
       "canonical_id": "gpt-5.2",
       "provider": "OpenAI",
@@ -1281,22 +1292,11 @@
       "confidence_interval": "+3.2/-3.2"
     },
     {
-      "rank": 116,
+      "rank": 117,
       "model_name": "GPT-5 (High)",
       "canonical_id": "gpt-5",
       "provider": "OpenAI",
-      "score": 1435.13,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+4.5/-4.5"
-    },
-    {
-      "rank": 118,
-      "model_name": "Qwen3-Max-Preview",
-      "canonical_id": "qwen3-max",
-      "provider": "Alibaba / Qwen",
-      "score": 1434.29,
+      "score": 1435.08,
       "metrics": {
         "license": "Proprietary"
       },
@@ -1304,43 +1304,43 @@
     },
     {
       "rank": 119,
+      "model_name": "Qwen3-Max-Preview",
+      "canonical_id": "qwen3-max",
+      "provider": "Alibaba / Qwen",
+      "score": 1434.35,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+4.5/-4.5"
+    },
+    {
+      "rank": 120,
       "model_name": "MiMo-V2.5",
       "canonical_id": "mimo-v2.5",
       "provider": "Xiaomi",
-      "score": 1434.28,
+      "score": 1434.26,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+4.2/-4.2"
     },
     {
-      "rank": 120,
+      "rank": 121,
       "model_name": "Gemini 3.1 Flash-Lite Preview",
       "canonical_id": "gemini-3.1-flash-lite",
       "provider": "Google",
-      "score": 1433.07,
+      "score": 1433.02,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.6/-3.6"
     },
     {
-      "rank": 121,
-      "model_name": "Beam 1.0 501B A23B",
-      "canonical_id": "beam-1.0-501b-a23b",
-      "provider": "reflection",
-      "score": 1432.6,
-      "metrics": {
-        "license": "Apache 2.0"
-      },
-      "confidence_interval": "+9.7/-9.7"
-    },
-    {
       "rank": 122,
       "model_name": "MiniMax-M3",
       "canonical_id": "minimax-m3",
       "provider": "MiniMax",
-      "score": 1432.59,
+      "score": 1432.21,
       "metrics": {
         "license": "MiniMax Community License"
       },
@@ -1348,131 +1348,131 @@
     },
     {
       "rank": 123,
+      "model_name": "Beam 1.0 501B A23B",
+      "canonical_id": "beam-1.0-501b-a23b",
+      "provider": "reflection",
+      "score": 1431.74,
+      "metrics": {
+        "license": "Apache 2.0"
+      },
+      "confidence_interval": "+9.7/-9.7"
+    },
+    {
+      "rank": 124,
       "model_name": "o3 (2025-04-16)",
       "canonical_id": "o3",
       "provider": "OpenAI",
-      "score": 1431.7,
+      "score": 1431.62,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.6/-3.6"
     },
     {
-      "rank": 124,
+      "rank": 125,
       "model_name": "Grok 4.1 Fast (Reasoning)",
       "canonical_id": "grok-4.1-fast",
       "provider": "xAI",
-      "score": 1430.76,
+      "score": 1430.83,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.2/-3.2"
     },
     {
-      "rank": 125,
+      "rank": 126,
       "model_name": "Kimi K2.5 (Instant)",
       "canonical_id": "kimi-k2.5",
       "provider": "Moonshot AI",
-      "score": 1430.74,
+      "score": 1430.76,
       "metrics": {
         "license": "Modified MIT"
       },
       "confidence_interval": "+6.5/-6.5"
     },
     {
-      "rank": 126,
+      "rank": 127,
       "model_name": "MiMo-V2-Omni",
       "canonical_id": "mimo-v2-omni",
       "provider": "Xiaomi",
-      "score": 1430.23,
+      "score": 1430.25,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+5.6/-5.6"
     },
     {
-      "rank": 127,
+      "rank": 128,
       "model_name": "Kimi K2 Thinking Turbo",
       "canonical_id": "kimi-k2-thinking-turbo",
       "provider": "Moonshot AI",
-      "score": 1430.01,
+      "score": 1429.94,
       "metrics": {
         "license": "Modified MIT"
       },
       "confidence_interval": "+3.1/-3.1"
     },
     {
-      "rank": 128,
+      "rank": 129,
       "model_name": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
       "canonical_id": "nvidia-nemotron-3-ultra-550b-a55b",
       "provider": "NVIDIA",
-      "score": 1427.07,
+      "score": 1426.85,
       "metrics": {
         "license": "OpenMDW-1.1"
       },
       "confidence_interval": "+6.9/-6.9"
     },
     {
-      "rank": 129,
+      "rank": 130,
       "model_name": "amazon-nova-experimental-chat (26-02-10)",
       "canonical_id": "amazon-nova-experimental-chat",
       "provider": "Amazon",
-      "score": 1427.0,
+      "score": 1426.83,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+9.7/-9.7"
     },
     {
-      "rank": 130,
+      "rank": 131,
       "model_name": "GPT-5 Chat",
       "canonical_id": "gpt-5-chat",
       "provider": "OpenAI",
-      "score": 1426.61,
+      "score": 1426.53,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.3/-4.3"
     },
     {
-      "rank": 131,
+      "rank": 132,
       "model_name": "Mistral Medium 3.5",
       "canonical_id": "mistral-medium-3.5",
       "provider": "Mistral",
-      "score": 1426.33,
+      "score": 1426.2,
       "metrics": {
         "license": "Modified MIT"
       },
       "confidence_interval": "+6.4/-6.4"
     },
     {
-      "rank": 132,
+      "rank": 133,
       "model_name": "Claude Opus 4 (Thinking 16K, 20250514)",
       "canonical_id": "claude-opus-4",
       "provider": "Anthropic",
-      "score": 1426.17,
+      "score": 1426.14,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.4/-4.4"
     },
     {
-      "rank": 133,
-      "model_name": "DeepSeek-V3.2-Exp (Thinking)",
-      "canonical_id": "deepseek-v3.2",
-      "provider": "DeepSeek",
-      "score": 1425.23,
-      "metrics": {
-        "license": "MIT"
-      },
-      "confidence_interval": "+6.6/-6.6"
-    },
-    {
       "rank": 134,
       "model_name": "Muse Glimmer",
       "canonical_id": "muse-glimmer",
       "provider": "Meta",
-      "score": 1425.01,
+      "score": 1425.38,
       "metrics": {
         "license": "Apache-2.0"
       },
@@ -1480,54 +1480,54 @@
     },
     {
       "rank": 135,
+      "model_name": "DeepSeek-V3.2-Exp (Thinking)",
+      "canonical_id": "deepseek-v3.2",
+      "provider": "DeepSeek",
+      "score": 1425.35,
+      "metrics": {
+        "license": "MIT"
+      },
+      "confidence_interval": "+6.6/-6.6"
+    },
+    {
+      "rank": 136,
       "model_name": "DeepSeek-V3.2",
       "canonical_id": "deepseek-v3.2",
       "provider": "DeepSeek",
-      "score": 1424.92,
+      "score": 1424.86,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+3.5/-3.5"
     },
     {
-      "rank": 136,
+      "rank": 137,
+      "model_name": "Mistral 5 Nano (max)",
+      "canonical_id": "mistral-5-nano",
+      "provider": "Mistral",
+      "score": 1424.61,
+      "metrics": {
+        "license": "Mistral Ecosystem Open-Weight 5"
+      },
+      "confidence_interval": "+12.1/-12.1"
+    },
+    {
+      "rank": 138,
       "model_name": "GLM-4.6",
       "canonical_id": "glm-4.6",
       "provider": "Zhipu AI",
-      "score": 1424.34,
+      "score": 1424.27,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+3.9/-3.9"
     },
     {
-      "rank": 137,
-      "model_name": "Qwen3-Max (2025-09-23)",
-      "canonical_id": "qwen3-max",
-      "provider": "Alibaba / Qwen",
-      "score": 1423.45,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+6.5/-6.5"
-    },
-    {
-      "rank": 138,
-      "model_name": "DeepSeek-V3.2 (Thinking)",
-      "canonical_id": "deepseek-v3.2",
-      "provider": "DeepSeek",
-      "score": 1422.61,
-      "metrics": {
-        "license": "MIT"
-      },
-      "confidence_interval": "+3.6/-3.6"
-    },
-    {
       "rank": 139,
       "model_name": "Mistral Large 4",
       "canonical_id": "mistral-large-4",
       "provider": "Mistral",
-      "score": 1422.56,
+      "score": 1423.76,
       "metrics": {
         "license": "Modified MIT"
       },
@@ -1535,28 +1535,50 @@
     },
     {
       "rank": 140,
+      "model_name": "Qwen3-Max (2025-09-23)",
+      "canonical_id": "qwen3-max",
+      "provider": "Alibaba / Qwen",
+      "score": 1423.41,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+6.5/-6.5"
+    },
+    {
+      "rank": 141,
       "model_name": "Claude Haiku 5.5 (High)",
       "canonical_id": "claude-haiku-5.5",
       "provider": "Anthropic",
-      "score": 1422.29,
+      "score": 1423.01,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+5.2/-5.2"
     },
     {
-      "rank": 141,
+      "rank": 142,
+      "model_name": "DeepSeek-V3.2 (Thinking)",
+      "canonical_id": "deepseek-v3.2",
+      "provider": "DeepSeek",
+      "score": 1422.52,
+      "metrics": {
+        "license": "MIT"
+      },
+      "confidence_interval": "+3.6/-3.6"
+    },
+    {
+      "rank": 143,
       "model_name": "Qwen3-235B-A22B-Instruct (2507)",
       "canonical_id": "qwen3-235b-a22b-instruct",
       "provider": "Alibaba / Qwen",
-      "score": 1422.16,
+      "score": 1422.07,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+2.6/-2.6"
     },
     {
-      "rank": 142,
+      "rank": 144,
       "model_name": "DeepSeek-V3.2-Exp",
       "canonical_id": "deepseek-v3.2",
       "provider": "DeepSeek",
@@ -1567,352 +1589,330 @@
       "confidence_interval": "+6.4/-6.4"
     },
     {
-      "rank": 143,
+      "rank": 145,
       "model_name": "DeepSeek-R1 (0528)",
       "canonical_id": "deepseek-r1",
       "provider": "DeepSeek",
-      "score": 1421.37,
+      "score": 1421.28,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+5.7/-5.7"
     },
     {
-      "rank": 144,
+      "rank": 146,
       "model_name": "Kimi K2 Preview (0905)",
       "canonical_id": "kimi-k2",
       "provider": "Moonshot AI",
-      "score": 1418.65,
+      "score": 1418.48,
       "metrics": {
         "license": "Modified MIT"
       },
       "confidence_interval": "+6.5/-6.5"
     },
     {
-      "rank": 145,
+      "rank": 147,
       "model_name": "Grok 4 Fast (Non-Reasoning)",
       "canonical_id": "grok-4-fast",
       "provider": "xAI",
-      "score": 1418.41,
+      "score": 1418.29,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+7.8/-7.8"
     },
     {
-      "rank": 146,
+      "rank": 148,
       "model_name": "Kimi K2 Preview (0711)",
       "canonical_id": "kimi-k2",
       "provider": "Moonshot AI",
-      "score": 1418.3,
+      "score": 1418.23,
       "metrics": {
         "license": "Modified MIT"
       },
       "confidence_interval": "+4.9/-4.9"
     },
     {
-      "rank": 147,
+      "rank": 149,
       "model_name": "ERNIE-5.0-Preview (1022)",
       "canonical_id": "ernie-5.0",
       "provider": "Baidu",
-      "score": 1418.07,
+      "score": 1417.84,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+8.8/-8.8"
     },
     {
-      "rank": 148,
+      "rank": 150,
       "model_name": "DeepSeek-V3.1",
       "canonical_id": "deepseek-v3.1",
       "provider": "DeepSeek",
-      "score": 1417.25,
+      "score": 1417.41,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+6.1/-6.1"
     },
     {
-      "rank": 149,
+      "rank": 151,
       "model_name": "Qwen3.5-122B-A10B",
       "canonical_id": "qwen3.5-122b-a10b",
       "provider": "Alibaba / Qwen",
-      "score": 1416.58,
+      "score": 1416.67,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+4.3/-4.3"
     },
     {
-      "rank": 150,
-      "model_name": "DeepSeek-V3.1-Terminus (Thinking)",
-      "canonical_id": "deepseek-v3.1-terminus",
-      "provider": "DeepSeek",
-      "score": 1416.05,
-      "metrics": {
-        "license": "MIT"
-      },
-      "confidence_interval": "+10.1/-10.1"
-    },
-    {
-      "rank": 151,
+      "rank": 152,
       "model_name": "DeepSeek-V3.1 (Thinking)",
       "canonical_id": "deepseek-v3.1",
       "provider": "DeepSeek",
-      "score": 1415.92,
+      "score": 1415.9,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+6.7/-6.7"
     },
     {
-      "rank": 152,
+      "rank": 153,
+      "model_name": "DeepSeek-V3.1-Terminus (Thinking)",
+      "canonical_id": "deepseek-v3.1-terminus",
+      "provider": "DeepSeek",
+      "score": 1415.68,
+      "metrics": {
+        "license": "MIT"
+      },
+      "confidence_interval": "+10.1/-10.2"
+    },
+    {
+      "rank": 154,
       "model_name": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
       "canonical_id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
       "provider": "NVIDIA",
-      "score": 1414.95,
+      "score": 1415.47,
       "metrics": {
         "license": "OpenMDW-1.1"
       },
       "confidence_interval": "+9.6/-9.6"
     },
     {
-      "rank": 153,
+      "rank": 155,
       "model_name": "MiniMax-M2.7",
       "canonical_id": "minimax-m2.7",
       "provider": "MiniMax",
-      "score": 1414.76,
+      "score": 1414.81,
       "metrics": {
         "license": "Modified MIT"
       },
       "confidence_interval": "+3.3/-3.3"
     },
     {
-      "rank": 154,
-      "model_name": "GPT-4.1 (2025-04-14)",
-      "canonical_id": "gpt-4.1",
-      "provider": "OpenAI",
-      "score": 1414.66,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+3.7/-3.7"
-    },
-    {
-      "rank": 155,
+      "rank": 156,
       "model_name": "Mistral Large 3",
       "canonical_id": "mistral-large-3",
       "provider": "Mistral",
-      "score": 1414.64,
+      "score": 1414.65,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+2.8/-2.8"
     },
     {
-      "rank": 156,
+      "rank": 157,
+      "model_name": "GPT-4.1 (2025-04-14)",
+      "canonical_id": "gpt-4.1",
+      "provider": "OpenAI",
+      "score": 1414.54,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+3.7/-3.7"
+    },
+    {
+      "rank": 158,
       "model_name": "DeepSeek-V3.1-Terminus",
       "canonical_id": "deepseek-v3.1-terminus",
       "provider": "DeepSeek",
-      "score": 1414.6,
+      "score": 1414.38,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+9.7/-9.7"
     },
     {
-      "rank": 157,
+      "rank": 159,
       "model_name": "Claude Opus 4 (20250514)",
       "canonical_id": "claude-opus-4",
       "provider": "Anthropic",
-      "score": 1414.4,
+      "score": 1414.33,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.3/-4.3"
     },
     {
-      "rank": 158,
+      "rank": 160,
       "model_name": "Claude Haiku 4.5 (20251001)",
       "canonical_id": "claude-haiku-4.5",
       "provider": "Anthropic",
-      "score": 1413.92,
+      "score": 1414.0,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+2.4/-2.4"
     },
     {
-      "rank": 159,
+      "rank": 161,
       "model_name": "Qwen3-VL-235B-A22B-Instruct",
       "canonical_id": "qwen3-vl-235b-a22b-instruct",
       "provider": "Alibaba / Qwen",
-      "score": 1413.23,
+      "score": 1413.2,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+6.6/-6.5"
     },
     {
-      "rank": 160,
-      "model_name": "Grok 3 Preview (02-24)",
-      "canonical_id": "grok-3",
-      "provider": "xAI",
-      "score": 1411.25,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+4.4/-4.3"
-    },
-    {
-      "rank": 161,
+      "rank": 162,
       "model_name": "amazon-nova-experimental-chat (26-01-10)",
       "canonical_id": "amazon-nova-experimental-chat",
       "provider": "Amazon",
-      "score": 1411.24,
+      "score": 1411.39,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+9.7/-9.7"
     },
     {
-      "rank": 162,
-      "model_name": "GLM-4.5",
-      "canonical_id": "glm-4.5",
-      "provider": "Zhipu AI",
-      "score": 1411.03,
+      "rank": 163,
+      "model_name": "Inkling 2 Small",
+      "canonical_id": "inkling-2-small",
+      "provider": "Thinking Machines",
+      "score": 1411.37,
       "metrics": {
-        "license": "MIT"
+        "license": "Apache 2.0"
       },
-      "confidence_interval": "+4.9/-4.9"
+      "confidence_interval": "+11.9/-11.9"
     },
     {
-      "rank": 163,
+      "rank": 164,
+      "model_name": "Grok 3 Preview (02-24)",
+      "canonical_id": "grok-3",
+      "provider": "xAI",
+      "score": 1411.17,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+4.4/-4.4"
+    },
+    {
+      "rank": 165,
       "model_name": "Grok 4 (0709)",
       "canonical_id": "grok-4",
       "provider": "xAI",
-      "score": 1410.97,
+      "score": 1410.89,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.0/-4.0"
     },
     {
-      "rank": 164,
-      "model_name": "Inkling 2 Small",
-      "canonical_id": "inkling-2-small",
-      "provider": "Thinking Machines",
-      "score": 1410.85,
+      "rank": 166,
+      "model_name": "GLM-4.5",
+      "canonical_id": "glm-4.5",
+      "provider": "Zhipu AI",
+      "score": 1410.84,
       "metrics": {
-        "license": "Apache 2.0"
+        "license": "MIT"
       },
-      "confidence_interval": "+11.8/-11.9"
+      "confidence_interval": "+4.9/-4.9"
     },
     {
-      "rank": 165,
+      "rank": 167,
       "model_name": "Gemini 2.5 Flash",
       "canonical_id": "gemini-2.5-flash",
       "provider": "Google",
-      "score": 1409.1,
+      "score": 1408.97,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+2.4/-2.4"
     },
     {
-      "rank": 166,
+      "rank": 168,
       "model_name": "Qwen3.5-27B",
       "canonical_id": "qwen3.5-27b",
       "provider": "Alibaba / Qwen",
-      "score": 1409.03,
+      "score": 1408.84,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+4.3/-4.3"
     },
     {
-      "rank": 167,
+      "rank": 169,
       "model_name": "Hy3 preview",
       "canonical_id": "hy3",
       "provider": "Tencent",
-      "score": 1408.97,
+      "score": 1408.82,
       "metrics": {
         "license": "tencent-hunyuan-community"
       },
       "confidence_interval": "+7.5/-7.5"
     },
     {
-      "rank": 168,
+      "rank": 170,
       "model_name": "Mistral Medium 3.1 (2508)",
       "canonical_id": "mistral-medium-3.1",
       "provider": "Mistral",
-      "score": 1407.95,
+      "score": 1407.92,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+2.6/-2.6"
     },
     {
-      "rank": 169,
+      "rank": 171,
       "model_name": "Inkling-Small",
       "canonical_id": "inkling-small",
       "provider": "Thinking Machines",
-      "score": 1405.15,
+      "score": 1405.25,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+4.5/-4.5"
     },
     {
-      "rank": 170,
+      "rank": 172,
       "model_name": "Grok 4 Fast (Reasoning)",
       "canonical_id": "grok-4-fast",
       "provider": "xAI",
-      "score": 1405.11,
+      "score": 1405.09,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+5.1/-5.1"
     },
     {
-      "rank": 171,
+      "rank": 173,
       "model_name": "Gemini 2.5 Flash Preview (09-2025)",
       "canonical_id": "gemini-2.5-flash",
       "provider": "Google",
-      "score": 1403.15,
+      "score": 1403.02,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.1/-4.1"
     },
     {
-      "rank": 172,
+      "rank": 174,
       "model_name": "o1 (2024-12-17)",
       "canonical_id": "o1",
       "provider": "OpenAI",
-      "score": 1402.32,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+4.5/-4.5"
-    },
-    {
-      "rank": 173,
-      "model_name": "Qwen3-235B-A22B (Non-Thinking)",
-      "canonical_id": "qwen3-235b-a22b",
-      "provider": "Alibaba / Qwen",
-      "score": 1402.0,
-      "metrics": {
-        "license": "Apache 2.0"
-      },
-      "confidence_interval": "+4.5/-4.5"
-    },
-    {
-      "rank": 174,
-      "model_name": "Claude Sonnet 4 (Thinking 32K, 20250514)",
-      "canonical_id": "claude-sonnet-4",
-      "provider": "Anthropic",
-      "score": 1401.98,
+      "score": 1402.29,
       "metrics": {
         "license": "Proprietary"
       },
@@ -1920,204 +1920,226 @@
     },
     {
       "rank": 175,
+      "model_name": "Qwen3-235B-A22B (Non-Thinking)",
+      "canonical_id": "qwen3-235b-a22b",
+      "provider": "Alibaba / Qwen",
+      "score": 1402.08,
+      "metrics": {
+        "license": "Apache 2.0"
+      },
+      "confidence_interval": "+4.5/-4.5"
+    },
+    {
+      "rank": 176,
+      "model_name": "Claude Sonnet 4 (Thinking 32K, 20250514)",
+      "canonical_id": "claude-sonnet-4",
+      "provider": "Anthropic",
+      "score": 1402.05,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+4.5/-4.5"
+    },
+    {
+      "rank": 177,
       "model_name": "GPT-5.4 nano (High)",
       "canonical_id": "gpt-5.4-nano",
       "provider": "OpenAI",
-      "score": 1401.3,
+      "score": 1401.14,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.8/-3.8"
     },
     {
-      "rank": 176,
+      "rank": 178,
       "model_name": "LongCat-Flash-Chat",
       "canonical_id": "longcat-flash-chat",
       "provider": "Meituan",
-      "score": 1400.4,
+      "score": 1400.41,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+6.4/-6.4"
     },
     {
-      "rank": 177,
+      "rank": 179,
       "model_name": "Qwen3-235B-A22B-Thinking (2507)",
       "canonical_id": "qwen3-235b-a22b",
       "provider": "Alibaba / Qwen",
-      "score": 1400.12,
+      "score": 1399.97,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+6.6/-6.6"
     },
     {
-      "rank": 178,
+      "rank": 180,
       "model_name": "Qwen3-Next-80B-A3B-Instruct",
       "canonical_id": "qwen3-next-80b-a3b-instruct",
       "provider": "Alibaba / Qwen",
-      "score": 1398.73,
+      "score": 1398.77,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+4.8/-4.8"
     },
     {
-      "rank": 179,
+      "rank": 181,
       "model_name": "DeepSeek-R1",
       "canonical_id": "deepseek-r1",
       "provider": "DeepSeek",
-      "score": 1398.08,
+      "score": 1398.03,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+4.9/-4.9"
     },
     {
-      "rank": 180,
+      "rank": 182,
       "model_name": "Qwen3.5-Flash",
       "canonical_id": "qwen3.5-flash",
       "provider": "Alibaba / Qwen",
-      "score": 1396.31,
+      "score": 1396.41,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.7/-3.7"
     },
     {
-      "rank": 181,
+      "rank": 183,
       "model_name": "DeepSeek-V3 (0324)",
       "canonical_id": "deepseek-v3",
       "provider": "DeepSeek",
-      "score": 1395.01,
+      "score": 1395.0,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+3.9/-3.9"
     },
     {
-      "rank": 182,
+      "rank": 184,
       "model_name": "Qwen3-VL-235B-A22B-Thinking",
       "canonical_id": "qwen3-vl-235b-a22b",
       "provider": "Alibaba / Qwen",
-      "score": 1394.63,
+      "score": 1394.7,
       "metrics": {
         "license": "Apache 2.0"
       },
-      "confidence_interval": "+6.8/-6.9"
+      "confidence_interval": "+6.9/-6.9"
     },
     {
-      "rank": 183,
+      "rank": 185,
       "model_name": "Hunyuan Vision 1.5 Thinking",
       "canonical_id": "hunyuan-vision-1.5",
       "provider": "Tencent",
-      "score": 1394.06,
+      "score": 1394.41,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+12.5/-12.5"
     },
     {
-      "rank": 184,
+      "rank": 186,
       "model_name": "Qwen3.5-35B-A3B",
       "canonical_id": "qwen3.5-35b-a3b",
       "provider": "Alibaba / Qwen",
-      "score": 1394.03,
+      "score": 1394.14,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+4.2/-4.2"
     },
     {
-      "rank": 185,
+      "rank": 187,
       "model_name": "amazon-nova-experimental-chat (12-10)",
       "canonical_id": "amazon-nova-experimental-chat",
       "provider": "Amazon",
-      "score": 1392.79,
+      "score": 1392.62,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+9.5/-9.5"
     },
     {
-      "rank": 186,
+      "rank": 188,
       "model_name": "Step-3.5-Flash",
       "canonical_id": "step-3.5-flash",
       "provider": "StepFun",
-      "score": 1392.67,
+      "score": 1392.55,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+3.6/-3.6"
     },
     {
-      "rank": 187,
+      "rank": 189,
       "model_name": "MiMo-V2-Flash (Non-Thinking)",
       "canonical_id": "mimo-v2-flash",
       "provider": "Xiaomi",
-      "score": 1391.66,
+      "score": 1391.58,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+3.5/-3.5"
     },
     {
-      "rank": 188,
-      "model_name": "Claude Sonnet 4 (20250514)",
-      "canonical_id": "claude-sonnet-4",
-      "provider": "Anthropic",
-      "score": 1390.93,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+4.4/-4.4"
-    },
-    {
-      "rank": 189,
+      "rank": 190,
       "model_name": "o4-mini (2025-04-16)",
       "canonical_id": "o4-mini",
       "provider": "OpenAI",
-      "score": 1390.85,
+      "score": 1390.84,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.0/-4.0"
     },
     {
-      "rank": 190,
+      "rank": 191,
+      "model_name": "Claude Sonnet 4 (20250514)",
+      "canonical_id": "claude-sonnet-4",
+      "provider": "Anthropic",
+      "score": 1390.8,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+4.4/-4.4"
+    },
+    {
+      "rank": 192,
       "model_name": "MiniMax-M2.5",
       "canonical_id": "minimax-m2.5",
       "provider": "MiniMax",
-      "score": 1390.77,
+      "score": 1390.75,
       "metrics": {
         "license": "Modified MIT"
       },
       "confidence_interval": "+3.9/-3.9"
     },
     {
-      "rank": 191,
+      "rank": 193,
       "model_name": "GPT-5 mini (High)",
       "canonical_id": "gpt-5-mini",
       "provider": "OpenAI",
-      "score": 1390.26,
+      "score": 1390.17,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.7/-4.7"
     },
     {
-      "rank": 192,
+      "rank": 194,
       "model_name": "o1-preview",
       "canonical_id": "o1-preview",
       "provider": "OpenAI",
-      "score": 1388.65,
+      "score": 1388.6,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+5.0/-5.0"
     },
     {
-      "rank": 193,
+      "rank": 195,
       "model_name": "Claude 3.7 Sonnet (Thinking 32K, 20250219)",
       "canonical_id": "claude-3.7-sonnet",
       "provider": "Anthropic",
@@ -2128,671 +2150,649 @@
       "confidence_interval": "+4.2/-4.2"
     },
     {
-      "rank": 194,
+      "rank": 196,
       "model_name": "Hunyuan T1 (20250711)",
       "canonical_id": "hunyuan-t1",
       "provider": "Tencent",
-      "score": 1387.42,
+      "score": 1387.37,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+8.7/-8.7"
     },
     {
-      "rank": 195,
+      "rank": 197,
+      "model_name": "Mistral Medium 3 (2505)",
+      "canonical_id": "mistral-medium-3",
+      "provider": "Mistral",
+      "score": 1387.29,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+4.7/-4.7"
+    },
+    {
+      "rank": 198,
       "model_name": "Qwen3-Coder-480B-A35B-Instruct",
       "canonical_id": "qwen3-coder-480b-a35b-instruct",
       "provider": "Alibaba / Qwen",
-      "score": 1387.36,
+      "score": 1387.28,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+5.0/-5.0"
     },
     {
-      "rank": 196,
-      "model_name": "Mistral Medium 3 (2505)",
-      "canonical_id": "mistral-medium-3",
-      "provider": "Mistral",
-      "score": 1387.22,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+4.7/-4.7"
-    },
-    {
-      "rank": 197,
+      "rank": 199,
       "model_name": "Solar Pro 4",
       "canonical_id": "solar-pro-4",
       "provider": "Upstage",
-      "score": 1387.06,
+      "score": 1387.18,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+5.1/-5.1"
     },
     {
-      "rank": 198,
+      "rank": 200,
       "model_name": "MiMo-V2-Flash (Thinking)",
       "canonical_id": "mimo-v2-flash",
       "provider": "Xiaomi",
-      "score": 1386.46,
+      "score": 1386.31,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+6.2/-6.2"
     },
     {
-      "rank": 199,
+      "rank": 201,
       "model_name": "MiniMax-M2.1 Preview",
       "canonical_id": "minimax-m2.1",
       "provider": "MiniMax",
-      "score": 1384.57,
+      "score": 1384.58,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+5.2/-5.2"
     },
     {
-      "rank": 200,
+      "rank": 202,
       "model_name": "Hunyuan TurboS (20250416)",
       "canonical_id": "hunyuan-turbos",
       "provider": "Tencent",
-      "score": 1383.07,
+      "score": 1383.01,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+6.5/-6.5"
     },
     {
-      "rank": 201,
+      "rank": 203,
       "model_name": "GPT-4.1 mini (2025-04-14)",
       "canonical_id": "gpt-4.1-mini",
       "provider": "OpenAI",
-      "score": 1382.81,
+      "score": 1382.82,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.3/-4.3"
     },
     {
-      "rank": 202,
+      "rank": 204,
       "model_name": "Qwen3-30B-A3B-Instruct (2507)",
       "canonical_id": "qwen3-30b-a3b-instruct",
       "provider": "Alibaba / Qwen",
-      "score": 1382.17,
+      "score": 1382.06,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+4.9/-4.9"
     },
     {
-      "rank": 203,
+      "rank": 205,
       "model_name": "Gemini 2.5 Flash-Lite Preview (Non-Thinking, 09-2025)",
       "canonical_id": "gemini-2.5-flash-lite",
       "provider": "Google",
-      "score": 1379.38,
+      "score": 1379.26,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.4/-3.4"
     },
     {
-      "rank": 204,
+      "rank": 206,
       "model_name": "Trinity Large Preview",
       "canonical_id": "trinity-large",
       "provider": "arcee-ai",
-      "score": 1379.08,
+      "score": 1379.16,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+4.3/-4.3"
     },
     {
-      "rank": 205,
+      "rank": 207,
       "model_name": "GLM-4.6V",
       "canonical_id": "glm-4.6v",
       "provider": "Zhipu AI",
-      "score": 1377.95,
+      "score": 1378.01,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+11.2/-11.2"
     },
     {
-      "rank": 206,
+      "rank": 208,
       "model_name": "Gemini 2.5 Flash-Lite Preview (Thinking, 06-17)",
       "canonical_id": "gemini-2.5-flash-lite",
       "provider": "Google",
-      "score": 1374.92,
+      "score": 1374.85,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.5/-4.5"
     },
     {
-      "rank": 207,
+      "rank": 209,
       "model_name": "Qwen3-235B-A22B",
       "canonical_id": "qwen3-235b-a22b",
       "provider": "Alibaba / Qwen",
-      "score": 1374.79,
+      "score": 1374.83,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+4.7/-4.7"
     },
     {
-      "rank": 208,
+      "rank": 210,
       "model_name": "Claude 3.5 Sonnet (20241022)",
       "canonical_id": "claude-3.5-sonnet",
       "provider": "Anthropic",
-      "score": 1374.28,
+      "score": 1374.26,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.2/-3.2"
     },
     {
-      "rank": 209,
+      "rank": 211,
       "model_name": "Qwen2.5-Max",
       "canonical_id": "qwen2.5-max",
       "provider": "Alibaba / Qwen",
-      "score": 1373.72,
+      "score": 1373.62,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.1/-4.1"
     },
     {
-      "rank": 210,
+      "rank": 212,
       "model_name": "GLM-4.5-Air",
       "canonical_id": "glm-4.5-air",
       "provider": "Zhipu AI",
-      "score": 1372.86,
+      "score": 1372.82,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+4.3/-4.3"
     },
     {
-      "rank": 211,
+      "rank": 213,
       "model_name": "Claude 3.7 Sonnet (20250219)",
       "canonical_id": "claude-3.7-sonnet",
       "provider": "Anthropic",
-      "score": 1372.44,
+      "score": 1372.47,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.0/-4.0"
     },
     {
-      "rank": 212,
+      "rank": 214,
       "model_name": "Qwen3-Next-80B-A3B-Thinking",
       "canonical_id": "qwen3-next-80b-a3b",
       "provider": "Alibaba / Qwen",
-      "score": 1369.78,
+      "score": 1369.57,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+5.9/-5.9"
     },
     {
-      "rank": 213,
+      "rank": 215,
       "model_name": "Inkling 2 Mini",
       "canonical_id": "inkling-2-mini",
       "provider": "Thinking Machines",
-      "score": 1368.77,
+      "score": 1369.14,
       "metrics": {
         "license": "Apache 2.0"
       },
-      "confidence_interval": "+7.5/-7.5"
+      "confidence_interval": "+7.3/-7.3"
     },
     {
-      "rank": 214,
+      "rank": 216,
       "model_name": "Trinity Large Thinking",
       "canonical_id": "trinity-large",
       "provider": "arcee-ai",
-      "score": 1367.29,
+      "score": 1367.3,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+4.6/-4.6"
     },
     {
-      "rank": 215,
+      "rank": 217,
       "model_name": "Gemma 3 27B IT",
       "canonical_id": "gemma-3-27b-it",
       "provider": "Google",
-      "score": 1365.52,
+      "score": 1365.4,
       "metrics": {
         "license": "Gemma"
       },
       "confidence_interval": "+3.7/-3.7"
     },
     {
-      "rank": 216,
+      "rank": 218,
       "model_name": "GLM-4.7-Flash",
       "canonical_id": "glm-4.7-flash",
       "provider": "Zhipu AI",
-      "score": 1364.81,
+      "score": 1364.76,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+5.7/-5.7"
     },
     {
-      "rank": 217,
+      "rank": 219,
       "model_name": "Grok 3 Mini (High)",
       "canonical_id": "grok-3-mini",
       "provider": "xAI",
-      "score": 1363.73,
+      "score": 1363.71,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+5.5/-5.5"
     },
     {
-      "rank": 218,
-      "model_name": "o3-mini (High)",
-      "canonical_id": "o3-mini",
-      "provider": "OpenAI",
-      "score": 1363.62,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+5.3/-5.3"
-    },
-    {
-      "rank": 219,
+      "rank": 220,
       "model_name": "MiniMax-M1",
       "canonical_id": "minimax-m1",
       "provider": "MiniMax",
-      "score": 1363.6,
+      "score": 1363.68,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+4.3/-4.3"
     },
     {
-      "rank": 220,
+      "rank": 221,
+      "model_name": "o3-mini (High)",
+      "canonical_id": "o3-mini",
+      "provider": "OpenAI",
+      "score": 1363.59,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+5.3/-5.3"
+    },
+    {
+      "rank": 222,
       "model_name": "amazon-nova-experimental-chat (11-10)",
       "canonical_id": "amazon-nova-experimental-chat",
       "provider": "Amazon",
-      "score": 1363.36,
+      "score": 1363.22,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.3/-4.3"
     },
     {
-      "rank": 221,
+      "rank": 223,
       "model_name": "Gemini 2.0 Flash (001)",
       "canonical_id": "gemini-2.0-flash",
       "provider": "Google",
-      "score": 1360.13,
+      "score": 1360.16,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.8/-3.8"
     },
     {
-      "rank": 222,
+      "rank": 224,
       "model_name": "NVIDIA-Nemotron-3-Super-120B-A12B",
       "canonical_id": "nvidia-nemotron-3-super-120b-a12b",
       "provider": "NVIDIA",
-      "score": 1359.92,
+      "score": 1360.0,
       "metrics": {
         "license": "NVIDIA Open Model"
       },
       "confidence_interval": "+7.1/-7.1"
     },
     {
-      "rank": 223,
+      "rank": 225,
       "model_name": "DeepSeek-V3",
       "canonical_id": "deepseek-v3",
       "provider": "DeepSeek",
-      "score": 1358.43,
+      "score": 1358.39,
       "metrics": {
         "license": "DeepSeek"
       },
       "confidence_interval": "+4.8/-4.8"
     },
     {
-      "rank": 224,
+      "rank": 226,
       "model_name": "Grok 3 Mini Beta",
       "canonical_id": "grok-3-mini-beta",
       "provider": "xAI",
-      "score": 1358.03,
+      "score": 1357.98,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+5.1/-5.1"
     },
     {
-      "rank": 225,
+      "rank": 227,
       "model_name": "Mistral Small 3.2 (2506)",
       "canonical_id": "mistral-small-3.2",
       "provider": "Mistral",
-      "score": 1356.35,
+      "score": 1356.5,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+5.2/-5.2"
     },
     {
-      "rank": 226,
+      "rank": 228,
       "model_name": "INTELLECT-3",
       "canonical_id": "intellect-3",
       "provider": "prime-intellect",
-      "score": 1356.07,
+      "score": 1356.06,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+8.3/-8.3"
     },
     {
-      "rank": 227,
+      "rank": 229,
       "model_name": "Command A (03-2025)",
       "canonical_id": "command-a",
       "provider": "Cohere",
-      "score": 1353.83,
+      "score": 1353.8,
       "metrics": {
         "license": "CC-BY-NC-4.0"
       },
       "confidence_interval": "+3.5/-3.5"
     },
     {
-      "rank": 228,
+      "rank": 230,
       "model_name": "Gemini 2.0 Flash-Lite Preview (02-05)",
       "canonical_id": "gemini-2.0-flash-lite",
       "provider": "Google",
-      "score": 1353.64,
+      "score": 1353.56,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.3/-4.3"
     },
     {
-      "rank": 229,
+      "rank": 231,
       "model_name": "GLM-4.5V",
       "canonical_id": "glm-4.5v",
       "provider": "Zhipu AI",
-      "score": 1351.93,
+      "score": 1352.03,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+8.5/-8.5"
     },
     {
-      "rank": 230,
+      "rank": 232,
       "model_name": "gpt-oss-120b",
       "canonical_id": "gpt-oss-120b",
       "provider": "OpenAI",
-      "score": 1351.74,
+      "score": 1351.78,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+4.4/-4.4"
     },
     {
-      "rank": 231,
-      "model_name": "Gemini 1.5 Pro (002)",
-      "canonical_id": "gemini-1.5-pro",
-      "provider": "Google",
-      "score": 1351.43,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+3.4/-3.4"
-    },
-    {
-      "rank": 232,
+      "rank": 233,
       "model_name": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4)",
       "canonical_id": "nvidia-nemotron-3.5-lightning-30b-a3b",
       "provider": "NVIDIA",
-      "score": 1351.21,
+      "score": 1351.43,
       "metrics": {
         "license": "OpenMDW-1.1"
       },
       "confidence_interval": "+5.3/-5.3"
     },
     {
-      "rank": 233,
-      "model_name": "Step-3",
-      "canonical_id": "step-3",
-      "provider": "StepFun",
-      "score": 1348.85,
-      "metrics": {
-        "license": "Apache 2.0"
-      },
-      "confidence_interval": "+7.5/-7.5"
-    },
-    {
       "rank": 234,
-      "model_name": "Hunyuan TurboS (20250226)",
-      "canonical_id": "hunyuan-turbos",
-      "provider": "Tencent",
-      "score": 1348.84,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+11.7/-11.7"
-    },
-    {
-      "rank": 235,
-      "model_name": "o3-mini",
-      "canonical_id": "o3-mini",
-      "provider": "OpenAI",
-      "score": 1348.27,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+3.6/-3.6"
-    },
-    {
-      "rank": 236,
-      "model_name": "amazon-nova-experimental-chat (10-20)",
-      "canonical_id": "amazon-nova-experimental-chat",
-      "provider": "Amazon",
-      "score": 1347.94,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+6.2/-6.2"
-    },
-    {
-      "rank": 237,
-      "model_name": "Llama 3.1 Nemotron Ultra 253B v1",
-      "canonical_id": "llama-3.1-nemotron-ultra-253b-v1",
-      "provider": "NVIDIA",
-      "score": 1347.56,
-      "metrics": {
-        "license": "Nvidia Open Model"
-      },
-      "confidence_interval": "+11.7/-11.7"
-    },
-    {
-      "rank": 238,
-      "model_name": "Qwen3-32B",
-      "canonical_id": "qwen3-32b",
-      "provider": "Alibaba / Qwen",
-      "score": 1346.75,
-      "metrics": {
-        "license": "Apache 2.0"
-      },
-      "confidence_interval": "+9.5/-9.5"
-    },
-    {
-      "rank": 239,
-      "model_name": "amazon-nova-experimental-chat (10-09)",
-      "canonical_id": "amazon-nova-experimental-chat",
-      "provider": "Amazon",
-      "score": 1346.29,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+10.9/-10.9"
-    },
-    {
-      "rank": 240,
-      "model_name": "GPT-4o (2024-05-13)",
-      "canonical_id": "gpt-4o",
-      "provider": "OpenAI",
-      "score": 1346.17,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+3.5/-3.5"
-    },
-    {
-      "rank": 241,
-      "model_name": "Qwen-Plus (0125)",
-      "canonical_id": "qwen-plus",
-      "provider": "Alibaba / Qwen",
-      "score": 1345.87,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+8.3/-8.3"
-    },
-    {
-      "rank": 242,
-      "model_name": "MiniMax-M2",
-      "canonical_id": "minimax-m2",
-      "provider": "MiniMax",
-      "score": 1343.39,
-      "metrics": {
-        "license": "Apache 2.0"
-      },
-      "confidence_interval": "+7.8/-7.8"
-    },
-    {
-      "rank": 243,
-      "model_name": "Claude 3.5 Sonnet (20240620)",
-      "canonical_id": "claude-3.5-sonnet",
-      "provider": "Anthropic",
-      "score": 1343.36,
+      "model_name": "Gemini 1.5 Pro (002)",
+      "canonical_id": "gemini-1.5-pro",
+      "provider": "Google",
+      "score": 1351.38,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.4/-3.4"
     },
     {
+      "rank": 235,
+      "model_name": "Hunyuan TurboS (20250226)",
+      "canonical_id": "hunyuan-turbos",
+      "provider": "Tencent",
+      "score": 1348.81,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+11.7/-11.7"
+    },
+    {
+      "rank": 236,
+      "model_name": "Step-3",
+      "canonical_id": "step-3",
+      "provider": "StepFun",
+      "score": 1348.71,
+      "metrics": {
+        "license": "Apache 2.0"
+      },
+      "confidence_interval": "+7.5/-7.5"
+    },
+    {
+      "rank": 237,
+      "model_name": "o3-mini",
+      "canonical_id": "o3-mini",
+      "provider": "OpenAI",
+      "score": 1348.3,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+3.6/-3.6"
+    },
+    {
+      "rank": 238,
+      "model_name": "amazon-nova-experimental-chat (10-20)",
+      "canonical_id": "amazon-nova-experimental-chat",
+      "provider": "Amazon",
+      "score": 1347.89,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+6.2/-6.2"
+    },
+    {
+      "rank": 239,
+      "model_name": "Llama 3.1 Nemotron Ultra 253B v1",
+      "canonical_id": "llama-3.1-nemotron-ultra-253b-v1",
+      "provider": "NVIDIA",
+      "score": 1347.52,
+      "metrics": {
+        "license": "Nvidia Open Model"
+      },
+      "confidence_interval": "+11.7/-11.7"
+    },
+    {
+      "rank": 240,
+      "model_name": "Qwen3-32B",
+      "canonical_id": "qwen3-32b",
+      "provider": "Alibaba / Qwen",
+      "score": 1346.7,
+      "metrics": {
+        "license": "Apache 2.0"
+      },
+      "confidence_interval": "+9.5/-9.5"
+    },
+    {
+      "rank": 241,
+      "model_name": "amazon-nova-experimental-chat (10-09)",
+      "canonical_id": "amazon-nova-experimental-chat",
+      "provider": "Amazon",
+      "score": 1346.17,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+11.0/-11.0"
+    },
+    {
+      "rank": 242,
+      "model_name": "GPT-4o (2024-05-13)",
+      "canonical_id": "gpt-4o",
+      "provider": "OpenAI",
+      "score": 1346.14,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+3.5/-3.5"
+    },
+    {
+      "rank": 243,
+      "model_name": "Qwen-Plus (0125)",
+      "canonical_id": "qwen-plus",
+      "provider": "Alibaba / Qwen",
+      "score": 1345.83,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+8.3/-8.3"
+    },
+    {
       "rank": 244,
-      "model_name": "Ling-flash-2.0",
-      "canonical_id": "ling-flash-2.0",
-      "provider": "Ant Group",
+      "model_name": "Claude 3.5 Sonnet (20240620)",
+      "canonical_id": "claude-3.5-sonnet",
+      "provider": "Anthropic",
       "score": 1343.33,
       "metrics": {
-        "license": "MIT"
+        "license": "Proprietary"
       },
-      "confidence_interval": "+7.3/-7.3"
+      "confidence_interval": "+3.4/-3.4"
     },
     {
       "rank": 245,
+      "model_name": "MiniMax-M2",
+      "canonical_id": "minimax-m2",
+      "provider": "MiniMax",
+      "score": 1343.32,
+      "metrics": {
+        "license": "Apache 2.0"
+      },
+      "confidence_interval": "+7.8/-7.8"
+    },
+    {
+      "rank": 246,
       "model_name": "Llama 3.3 Nemotron Super 49B v1.5",
       "canonical_id": "llama-3.3-nemotron-super-49b-v1.5",
       "provider": "NVIDIA",
-      "score": 1343.27,
+      "score": 1343.22,
       "metrics": {
         "license": "Nvidia Open"
       },
       "confidence_interval": "+10.0/-10.0"
     },
     {
-      "rank": 246,
+      "rank": 247,
+      "model_name": "Ling-flash-2.0",
+      "canonical_id": "ling-flash-2.0",
+      "provider": "Ant Group",
+      "score": 1343.16,
+      "metrics": {
+        "license": "MIT"
+      },
+      "confidence_interval": "+7.3/-7.3"
+    },
+    {
+      "rank": 248,
       "model_name": "GLM-4-Plus (0111)",
       "canonical_id": "glm-4-plus",
       "provider": "Zhipu AI",
-      "score": 1342.83,
+      "score": 1342.75,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+8.4/-8.4"
     },
     {
-      "rank": 247,
+      "rank": 249,
       "model_name": "Mercury 2",
       "canonical_id": "mercury-2",
       "provider": "Inception",
-      "score": 1342.55,
+      "score": 1342.4,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+10.6/-10.6"
     },
     {
-      "rank": 248,
+      "rank": 250,
       "model_name": "Gemma 3 12B IT",
       "canonical_id": "gemma-3-12b-it",
       "provider": "Google",
-      "score": 1341.81,
+      "score": 1341.72,
       "metrics": {
         "license": "Gemma"
       },
       "confidence_interval": "+9.5/-9.5"
     },
     {
-      "rank": 249,
+      "rank": 251,
       "model_name": "Hunyuan Turbo (0110)",
       "canonical_id": "hunyuan-turbo",
       "provider": "Tencent",
-      "score": 1340.66,
+      "score": 1340.63,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+11.5/-11.5"
     },
     {
-      "rank": 250,
+      "rank": 252,
       "model_name": "Granite 4.2 30B",
       "canonical_id": "granite-4.2-30b",
       "provider": "IBM",
-      "score": 1339.22,
+      "score": 1339.06,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+10.6/-10.6"
     },
     {
-      "rank": 251,
+      "rank": 253,
       "model_name": "GPT-5 nano (High)",
       "canonical_id": "gpt-5-nano",
       "provider": "OpenAI",
-      "score": 1337.91,
+      "score": 1337.92,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+6.9/-6.9"
     },
     {
-      "rank": 252,
+      "rank": 254,
       "model_name": "o1-mini",
       "canonical_id": "o1-mini",
       "provider": "OpenAI",
-      "score": 1336.8,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+3.7/-3.7"
-    },
-    {
-      "rank": 253,
-      "model_name": "Gemini Advanced (0514)",
-      "canonical_id": "gemini-advanced",
-      "provider": "Google",
-      "score": 1336.07,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+5.2/-5.2"
-    },
-    {
-      "rank": 254,
-      "model_name": "Grok 2 (2024-08-13)",
-      "canonical_id": "grok-2",
-      "provider": "xAI",
-      "score": 1335.69,
+      "score": 1336.75,
       "metrics": {
         "license": "Proprietary"
       },
@@ -2800,358 +2800,380 @@
     },
     {
       "rank": 255,
+      "model_name": "Gemini Advanced (0514)",
+      "canonical_id": "gemini-advanced",
+      "provider": "Google",
+      "score": 1336.03,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+5.2/-5.1"
+    },
+    {
+      "rank": 256,
       "model_name": "GPT-4o (2024-08-06)",
       "canonical_id": "gpt-4o",
       "provider": "OpenAI",
-      "score": 1335.65,
+      "score": 1335.63,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.2/-4.2"
     },
     {
-      "rank": 256,
+      "rank": 257,
+      "model_name": "Grok 2 (2024-08-13)",
+      "canonical_id": "grok-2",
+      "provider": "xAI",
+      "score": 1335.62,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+3.7/-3.7"
+    },
+    {
+      "rank": 258,
       "model_name": "Llama 3.1 405B Instruct (BF16)",
       "canonical_id": "llama-3.1-405b-instruct",
       "provider": "Meta",
-      "score": 1335.58,
+      "score": 1335.56,
       "metrics": {
         "license": "Llama 3.1 Community"
       },
       "confidence_interval": "+3.7/-3.7"
     },
     {
-      "rank": 257,
+      "rank": 259,
       "model_name": "QwQ-32B",
       "canonical_id": "qwq-32b",
       "provider": "Alibaba / Qwen",
-      "score": 1335.33,
+      "score": 1335.27,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+4.5/-4.5"
     },
     {
-      "rank": 258,
+      "rank": 260,
       "model_name": "Amazon Nova 2 Lite",
       "canonical_id": "amazon-nova-2-lite",
       "provider": "Amazon",
-      "score": 1334.84,
+      "score": 1334.65,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+6.1/-6.1"
     },
     {
-      "rank": 259,
+      "rank": 261,
       "model_name": "Llama 3.1 405B Instruct (FP8)",
       "canonical_id": "llama-3.1-405b-instruct",
       "provider": "Meta",
-      "score": 1333.74,
+      "score": 1333.71,
       "metrics": {
         "license": "Llama 3.1 Community"
       },
       "confidence_interval": "+3.6/-3.6"
     },
     {
-      "rank": 260,
+      "rank": 262,
       "model_name": "Step-2 16K Exp (202412)",
       "canonical_id": "step-2-16k",
       "provider": "StepFun",
-      "score": 1333.49,
+      "score": 1333.44,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+8.6/-8.6"
     },
     {
-      "rank": 261,
+      "rank": 263,
       "model_name": "Olmo 3.1 32B Instruct",
       "canonical_id": "olmo-3.1-32b-instruct",
       "provider": "AllenAI",
-      "score": 1329.44,
+      "score": 1329.45,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+6.1/-6.2"
     },
     {
-      "rank": 262,
+      "rank": 264,
       "model_name": "Yi Lightning",
       "canonical_id": "yi-lightning",
       "provider": "01.AI",
-      "score": 1328.29,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+5.0/-4.9"
-    },
-    {
-      "rank": 263,
-      "model_name": "Llama 3.3 Nemotron Super 49B v1",
-      "canonical_id": "llama-3.3-nemotron-super-49b-v1",
-      "provider": "NVIDIA",
-      "score": 1327.71,
-      "metrics": {
-        "license": "Nvidia"
-      },
-      "confidence_interval": "+12.1/-12.1"
-    },
-    {
-      "rank": 264,
-      "model_name": "Llama 4 Maverick 17B 128E Instruct",
-      "canonical_id": "llama-4-maverick-17b-128e-instruct",
-      "provider": "Meta",
-      "score": 1327.14,
-      "metrics": {
-        "license": "Llama 4"
-      },
-      "confidence_interval": "+4.3/-4.3"
-    },
-    {
-      "rank": 265,
-      "model_name": "Qwen3-30B-A3B",
-      "canonical_id": "qwen3-30b-a3b",
-      "provider": "Alibaba / Qwen",
-      "score": 1326.42,
-      "metrics": {
-        "license": "Apache 2.0"
-      },
-      "confidence_interval": "+4.8/-4.8"
-    },
-    {
-      "rank": 266,
-      "model_name": "Hunyuan Large (2025-02-10)",
-      "canonical_id": "hunyuan-large",
-      "provider": "Tencent",
-      "score": 1326.34,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+9.7/-9.7"
-    },
-    {
-      "rank": 267,
-      "model_name": "Claude 3.5 Haiku (20241022)",
-      "canonical_id": "claude-3.5-haiku",
-      "provider": "Anthropic",
-      "score": 1324.79,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+3.3/-3.3"
-    },
-    {
-      "rank": 268,
-      "model_name": "GPT-4 Turbo (2024-04-09)",
-      "canonical_id": "gpt-4-turbo",
-      "provider": "OpenAI",
-      "score": 1324.58,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+3.9/-3.9"
-    },
-    {
-      "rank": 269,
-      "model_name": "Gemini 1.5 Pro (001)",
-      "canonical_id": "gemini-1.5-pro",
-      "provider": "Google",
-      "score": 1324.13,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+4.0/-4.0"
-    },
-    {
-      "rank": 270,
-      "model_name": "DeepSeek-V2.5 (1210)",
-      "canonical_id": "deepseek-v2.5",
-      "provider": "DeepSeek",
-      "score": 1323.37,
-      "metrics": {
-        "license": "DeepSeek"
-      },
-      "confidence_interval": "+8.3/-8.3"
-    },
-    {
-      "rank": 271,
-      "model_name": "Ring-flash-2.0",
-      "canonical_id": "ring-flash-2.0",
-      "provider": "Ant Group",
-      "score": 1322.37,
-      "metrics": {
-        "license": "MIT"
-      },
-      "confidence_interval": "+7.3/-7.3"
-    },
-    {
-      "rank": 272,
-      "model_name": "Claude 3 Opus (20240229)",
-      "canonical_id": "claude-3-opus",
-      "provider": "Anthropic",
-      "score": 1322.35,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+3.1/-3.1"
-    },
-    {
-      "rank": 273,
-      "model_name": "GPT-4.1 nano (2025-04-14)",
-      "canonical_id": "gpt-4.1-nano",
-      "provider": "OpenAI",
-      "score": 1322.23,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+7.7/-7.7"
-    },
-    {
-      "rank": 274,
-      "model_name": "Llama 4 Scout 17B 16E Instruct",
-      "canonical_id": "llama-4-scout-17b-16e-instruct",
-      "provider": "Meta",
-      "score": 1321.46,
-      "metrics": {
-        "license": "Llama"
-      },
-      "confidence_interval": "+4.7/-4.7"
-    },
-    {
-      "rank": 275,
-      "model_name": "Molmo 2 8B",
-      "canonical_id": "molmo-2-8b",
-      "provider": "AllenAI",
-      "score": 1320.65,
-      "metrics": {
-        "license": "Apache 2.0"
-      },
-      "confidence_interval": "+21.2/-21.2"
-    },
-    {
-      "rank": 276,
-      "model_name": "Step-1o Turbo (202506)",
-      "canonical_id": "step-1o-turbo",
-      "provider": "StepFun",
-      "score": 1319.59,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+6.9/-6.9"
-    },
-    {
-      "rank": 277,
-      "model_name": "GLM-4-Plus",
-      "canonical_id": "glm-4-plus",
-      "provider": "Zhipu AI",
-      "score": 1319.37,
+      "score": 1328.26,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.9/-4.9"
     },
     {
-      "rank": 278,
-      "model_name": "Llama 3.3 70B Instruct",
-      "canonical_id": "llama-3.3-70b-instruct",
-      "provider": "Meta",
-      "score": 1318.2,
+      "rank": 265,
+      "model_name": "Llama 3.3 Nemotron Super 49B v1",
+      "canonical_id": "llama-3.3-nemotron-super-49b-v1",
+      "provider": "NVIDIA",
+      "score": 1327.65,
       "metrics": {
-        "license": "Llama-3.3"
+        "license": "Nvidia"
       },
-      "confidence_interval": "+3.5/-3.5"
+      "confidence_interval": "+12.1/-12.1"
+    },
+    {
+      "rank": 266,
+      "model_name": "Llama 4 Maverick 17B 128E Instruct",
+      "canonical_id": "llama-4-maverick-17b-128e-instruct",
+      "provider": "Meta",
+      "score": 1327.08,
+      "metrics": {
+        "license": "Llama 4"
+      },
+      "confidence_interval": "+4.3/-4.3"
+    },
+    {
+      "rank": 267,
+      "model_name": "Qwen3-30B-A3B",
+      "canonical_id": "qwen3-30b-a3b",
+      "provider": "Alibaba / Qwen",
+      "score": 1326.46,
+      "metrics": {
+        "license": "Apache 2.0"
+      },
+      "confidence_interval": "+4.8/-4.8"
+    },
+    {
+      "rank": 268,
+      "model_name": "Hunyuan Large (2025-02-10)",
+      "canonical_id": "hunyuan-large",
+      "provider": "Tencent",
+      "score": 1326.32,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+9.7/-9.7"
+    },
+    {
+      "rank": 269,
+      "model_name": "Claude 3.5 Haiku (20241022)",
+      "canonical_id": "claude-3.5-haiku",
+      "provider": "Anthropic",
+      "score": 1324.74,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+3.3/-3.3"
+    },
+    {
+      "rank": 270,
+      "model_name": "GPT-4 Turbo (2024-04-09)",
+      "canonical_id": "gpt-4-turbo",
+      "provider": "OpenAI",
+      "score": 1324.57,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+3.9/-3.9"
+    },
+    {
+      "rank": 271,
+      "model_name": "Gemini 1.5 Pro (001)",
+      "canonical_id": "gemini-1.5-pro",
+      "provider": "Google",
+      "score": 1324.09,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+4.0/-4.0"
+    },
+    {
+      "rank": 272,
+      "model_name": "DeepSeek-V2.5 (1210)",
+      "canonical_id": "deepseek-v2.5",
+      "provider": "DeepSeek",
+      "score": 1323.34,
+      "metrics": {
+        "license": "DeepSeek"
+      },
+      "confidence_interval": "+8.3/-8.3"
+    },
+    {
+      "rank": 273,
+      "model_name": "Claude 3 Opus (20240229)",
+      "canonical_id": "claude-3-opus",
+      "provider": "Anthropic",
+      "score": 1322.34,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+3.1/-3.1"
+    },
+    {
+      "rank": 274,
+      "model_name": "GPT-4.1 nano (2025-04-14)",
+      "canonical_id": "gpt-4.1-nano",
+      "provider": "OpenAI",
+      "score": 1322.22,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+7.7/-7.7"
+    },
+    {
+      "rank": 275,
+      "model_name": "Ring-flash-2.0",
+      "canonical_id": "ring-flash-2.0",
+      "provider": "Ant Group",
+      "score": 1322.13,
+      "metrics": {
+        "license": "MIT"
+      },
+      "confidence_interval": "+7.3/-7.3"
+    },
+    {
+      "rank": 276,
+      "model_name": "Llama 4 Scout 17B 16E Instruct",
+      "canonical_id": "llama-4-scout-17b-16e-instruct",
+      "provider": "Meta",
+      "score": 1321.45,
+      "metrics": {
+        "license": "Llama"
+      },
+      "confidence_interval": "+4.7/-4.7"
+    },
+    {
+      "rank": 277,
+      "model_name": "Molmo 2 8B",
+      "canonical_id": "molmo-2-8b",
+      "provider": "AllenAI",
+      "score": 1320.43,
+      "metrics": {
+        "license": "Apache 2.0"
+      },
+      "confidence_interval": "+21.2/-21.2"
+    },
+    {
+      "rank": 278,
+      "model_name": "Step-1o Turbo (202506)",
+      "canonical_id": "step-1o-turbo",
+      "provider": "StepFun",
+      "score": 1319.54,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+6.9/-6.9"
     },
     {
       "rank": 279,
+      "model_name": "GLM-4-Plus",
+      "canonical_id": "glm-4-plus",
+      "provider": "Zhipu AI",
+      "score": 1319.33,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+4.9/-4.9"
+    },
+    {
+      "rank": 280,
       "model_name": "Qwen-Max (0919)",
       "canonical_id": "qwen-max",
       "provider": "Alibaba / Qwen",
-      "score": 1318.14,
+      "score": 1318.1,
       "metrics": {
         "license": "Qwen"
       },
       "confidence_interval": "+5.7/-5.7"
     },
     {
-      "rank": 280,
+      "rank": 281,
+      "model_name": "Llama 3.3 70B Instruct",
+      "canonical_id": "llama-3.3-70b-instruct",
+      "provider": "Meta",
+      "score": 1318.08,
+      "metrics": {
+        "license": "Llama-3.3"
+      },
+      "confidence_interval": "+3.5/-3.5"
+    },
+    {
+      "rank": 282,
       "model_name": "Gemma 3n E4B IT",
       "canonical_id": "gemma-3n-e4b-it",
       "provider": "Google",
-      "score": 1317.62,
+      "score": 1317.61,
       "metrics": {
         "license": "Gemma"
       },
       "confidence_interval": "+5.2/-5.2"
     },
     {
-      "rank": 281,
-      "model_name": "GPT-4o mini (2024-07-18)",
-      "canonical_id": "gpt-4o-mini",
-      "provider": "OpenAI",
-      "score": 1317.57,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+3.6/-3.6"
-    },
-    {
-      "rank": 282,
+      "rank": 283,
       "model_name": "gpt-oss-20b",
       "canonical_id": "gpt-oss-20b",
       "provider": "OpenAI",
-      "score": 1317.48,
+      "score": 1317.61,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+6.4/-6.4"
     },
     {
-      "rank": 283,
+      "rank": 284,
+      "model_name": "GPT-4o mini (2024-07-18)",
+      "canonical_id": "gpt-4o-mini",
+      "provider": "OpenAI",
+      "score": 1317.54,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+3.6/-3.6"
+    },
+    {
+      "rank": 285,
       "model_name": "Qwen2.5-Plus (1127)",
       "canonical_id": "qwen2.5-plus",
       "provider": "Alibaba / Qwen",
-      "score": 1314.6,
+      "score": 1314.56,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+6.4/-6.4"
     },
     {
-      "rank": 284,
+      "rank": 286,
       "model_name": "Mistral Large 2 (2407)",
       "canonical_id": "mistral-large-2",
       "provider": "Mistral",
-      "score": 1314.49,
+      "score": 1314.46,
       "metrics": {
         "license": "Mistral Research"
       },
       "confidence_interval": "+3.9/-3.9"
     },
     {
-      "rank": 285,
+      "rank": 287,
       "model_name": "Athene V2 Chat",
       "canonical_id": "athene-v2-chat",
       "provider": "nexusflow",
-      "score": 1314.13,
+      "score": 1314.09,
       "metrics": {
         "license": "NexusFlow"
       },
       "confidence_interval": "+4.6/-4.6"
     },
     {
-      "rank": 286,
+      "rank": 288,
       "model_name": "NVIDIA-Nemotron-3-Nano-30B-A3B (BF16)",
       "canonical_id": "nvidia-nemotron-3-nano-30b-a3b",
       "provider": "NVIDIA",
-      "score": 1313.81,
+      "score": 1313.64,
       "metrics": {
         "license": "NVIDIA Open Model"
       },
       "confidence_interval": "+5.5/-5.5"
     },
     {
-      "rank": 287,
+      "rank": 289,
       "model_name": "GPT-4 Turbo Preview (0125)",
       "canonical_id": "gpt-4-turbo",
       "provider": "OpenAI",
@@ -3162,469 +3184,469 @@
       "confidence_interval": "+4.1/-4.1"
     },
     {
-      "rank": 288,
+      "rank": 290,
       "model_name": "GPT-4 Turbo Preview (1106)",
       "canonical_id": "gpt-4-turbo",
       "provider": "OpenAI",
-      "score": 1313.05,
+      "score": 1313.03,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.9/-3.9"
     },
     {
-      "rank": 289,
+      "rank": 291,
       "model_name": "Hunyuan Standard (2025-02-10)",
       "canonical_id": "hunyuan-standard",
       "provider": "Tencent",
-      "score": 1311.28,
+      "score": 1311.26,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+9.7/-9.7"
     },
     {
-      "rank": 290,
+      "rank": 292,
       "model_name": "Gemini 1.5 Flash (002)",
       "canonical_id": "gemini-1.5-flash",
       "provider": "Google",
-      "score": 1309.42,
+      "score": 1309.37,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.2/-4.2"
     },
     {
-      "rank": 291,
+      "rank": 293,
       "model_name": "Grok 2 mini (2024-08-13)",
       "canonical_id": "grok-2-mini",
       "provider": "xAI",
-      "score": 1308.41,
+      "score": 1308.35,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.7/-3.7"
     },
     {
-      "rank": 292,
+      "rank": 294,
       "model_name": "DeepSeek-V2.5",
       "canonical_id": "deepseek-v2.5",
       "provider": "DeepSeek",
-      "score": 1307.19,
+      "score": 1307.16,
       "metrics": {
         "license": "DeepSeek"
       },
       "confidence_interval": "+4.7/-4.7"
     },
     {
-      "rank": 293,
+      "rank": 295,
       "model_name": "Athene 70B (0725)",
       "canonical_id": "athene-70b",
       "provider": "nexusflow",
-      "score": 1306.73,
+      "score": 1306.68,
       "metrics": {
         "license": "CC-BY-NC-4.0"
       },
       "confidence_interval": "+5.7/-5.7"
     },
     {
-      "rank": 294,
+      "rank": 296,
       "model_name": "Olmo 3 32B Think",
       "canonical_id": "olmo-3-32b",
       "provider": "AllenAI",
-      "score": 1305.71,
+      "score": 1305.72,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+8.3/-8.3"
     },
     {
-      "rank": 295,
-      "model_name": "Mistral Large (2411)",
-      "canonical_id": "mistral-large",
-      "provider": "Mistral",
-      "score": 1305.6,
-      "metrics": {
-        "license": "MRL"
-      },
-      "confidence_interval": "+4.5/-4.5"
-    },
-    {
-      "rank": 296,
+      "rank": 297,
       "model_name": "Mercury",
       "canonical_id": "mercury",
       "provider": "Inception",
-      "score": 1305.5,
+      "score": 1305.64,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+13.8/-13.8"
     },
     {
-      "rank": 297,
+      "rank": 298,
+      "model_name": "Mistral Large (2411)",
+      "canonical_id": "mistral-large",
+      "provider": "Mistral",
+      "score": 1305.57,
+      "metrics": {
+        "license": "MRL"
+      },
+      "confidence_interval": "+4.5/-4.5"
+    },
+    {
+      "rank": 299,
       "model_name": "Magistral Medium (2506)",
       "canonical_id": "magistral",
       "provider": "Mistral",
-      "score": 1305.12,
+      "score": 1305.06,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+6.5/-6.5"
     },
     {
-      "rank": 298,
+      "rank": 300,
       "model_name": "Granite 4.1 8B",
       "canonical_id": "granite-4.1-8b",
       "provider": "IBM",
-      "score": 1304.8,
+      "score": 1304.63,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+10.1/-10.1"
     },
     {
-      "rank": 299,
+      "rank": 301,
       "model_name": "Gemma 3 4B IT",
       "canonical_id": "gemma-3-4b-it",
       "provider": "Google",
-      "score": 1303.31,
+      "score": 1303.23,
       "metrics": {
         "license": "Gemma"
       },
       "confidence_interval": "+9.3/-9.3"
     },
     {
-      "rank": 300,
+      "rank": 302,
       "model_name": "Qwen2.5-72B-Instruct",
       "canonical_id": "qwen2.5-72b-instruct",
       "provider": "Alibaba / Qwen",
-      "score": 1302.87,
+      "score": 1302.83,
       "metrics": {
         "license": "Qwen"
       },
       "confidence_interval": "+4.1/-4.1"
     },
     {
-      "rank": 301,
+      "rank": 303,
       "model_name": "Mistral Small 3.1 24B Instruct (2503)",
       "canonical_id": "mistral-small-3.1-24b-instruct",
       "provider": "Mistral",
-      "score": 1302.52,
+      "score": 1302.55,
       "metrics": {
         "license": "Apache 2.0"
       },
-      "confidence_interval": "+4.6/-4.5"
+      "confidence_interval": "+4.5/-4.6"
     },
     {
-      "rank": 302,
+      "rank": 304,
       "model_name": "Llama 3.1 Nemotron 70B Instruct",
       "canonical_id": "llama-3.1-nemotron-70b-instruct",
       "provider": "NVIDIA",
-      "score": 1298.77,
+      "score": 1298.69,
       "metrics": {
         "license": "Llama 3.1"
       },
       "confidence_interval": "+7.8/-7.8"
     },
     {
-      "rank": 303,
+      "rank": 305,
       "model_name": "Hunyuan Large Vision",
       "canonical_id": "hunyuan-large-vision",
       "provider": "Tencent",
-      "score": 1293.98,
+      "score": 1293.88,
       "metrics": {
         "license": "Proprietary"
       },
-      "confidence_interval": "+9.2/-9.2"
-    },
-    {
-      "rank": 304,
-      "model_name": "Llama 3.1 70B Instruct",
-      "canonical_id": "llama-3.1-70b-instruct",
-      "provider": "Meta",
-      "score": 1293.46,
-      "metrics": {
-        "license": "Llama 3.1 Community"
-      },
-      "confidence_interval": "+3.8/-3.7"
-    },
-    {
-      "rank": 305,
-      "model_name": "Amazon Nova Pro 1.0",
-      "canonical_id": "amazon-nova-pro-1.0",
-      "provider": "Amazon",
-      "score": 1290.1,
-      "metrics": {
-        "license": "Proprietary"
-      },
-      "confidence_interval": "+4.6/-4.6"
+      "confidence_interval": "+9.2/-9.1"
     },
     {
       "rank": 306,
+      "model_name": "Llama 3.1 70B Instruct",
+      "canonical_id": "llama-3.1-70b-instruct",
+      "provider": "Meta",
+      "score": 1293.42,
+      "metrics": {
+        "license": "Llama 3.1 Community"
+      },
+      "confidence_interval": "+3.7/-3.8"
+    },
+    {
+      "rank": 307,
       "model_name": "Granite 4.2 8B",
       "canonical_id": "granite-4.2-8b",
       "provider": "IBM",
-      "score": 1289.88,
+      "score": 1290.43,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+11.3/-11.3"
     },
     {
-      "rank": 307,
+      "rank": 308,
+      "model_name": "Amazon Nova Pro 1.0",
+      "canonical_id": "amazon-nova-pro-1.0",
+      "provider": "Amazon",
+      "score": 1290.07,
+      "metrics": {
+        "license": "Proprietary"
+      },
+      "confidence_interval": "+4.6/-4.6"
+    },
+    {
+      "rank": 309,
       "model_name": "Granite 4.2 3B",
       "canonical_id": "granite-4.2-3b",
       "provider": "IBM",
-      "score": 1289.64,
+      "score": 1289.62,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+11.8/-11.8"
     },
     {
-      "rank": 308,
+      "rank": 310,
       "model_name": "Gemma 2 27B IT",
       "canonical_id": "gemma-2-27b-it",
       "provider": "Google",
-      "score": 1289.56,
+      "score": 1289.52,
       "metrics": {
         "license": "Gemma license"
       },
       "confidence_interval": "+3.4/-3.4"
     },
     {
-      "rank": 309,
+      "rank": 311,
       "model_name": "Jamba 1.5 Large",
       "canonical_id": "jamba-1.5-large",
       "provider": "ai21-labs",
-      "score": 1289.5,
+      "score": 1289.48,
       "metrics": {
         "license": "Jamba Open"
       },
       "confidence_interval": "+7.3/-7.3"
     },
     {
-      "rank": 310,
+      "rank": 312,
       "model_name": "Reka Core (20240904)",
       "canonical_id": "reka-core",
       "provider": "reka-ai",
-      "score": 1288.13,
+      "score": 1288.09,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+7.2/-7.2"
     },
     {
-      "rank": 311,
+      "rank": 313,
       "model_name": "GPT-4 (0314)",
       "canonical_id": "gpt-4",
       "provider": "OpenAI",
-      "score": 1288.02,
+      "score": 1288.04,
       "metrics": {
         "license": "Proprietary"
       },
-      "confidence_interval": "+4.8/-4.7"
+      "confidence_interval": "+4.7/-4.7"
     },
     {
-      "rank": 312,
+      "rank": 314,
       "model_name": "Granite-4.0-H-Small",
       "canonical_id": "granite-4.0-h-small",
       "provider": "IBM",
-      "score": 1287.28,
+      "score": 1287.4,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+8.4/-8.4"
     },
     {
-      "rank": 313,
+      "rank": 315,
       "model_name": "Llama 3.1 Nemotron 51B Instruct",
       "canonical_id": "llama-3.1-nemotron-51b-instruct",
       "provider": "NVIDIA",
-      "score": 1286.79,
+      "score": 1286.78,
       "metrics": {
         "license": "Llama 3.1"
       },
       "confidence_interval": "+10.0/-10.0"
     },
     {
-      "rank": 314,
+      "rank": 316,
       "model_name": "Gemini 1.5 Flash (001)",
       "canonical_id": "gemini-1.5-flash",
       "provider": "Google",
-      "score": 1286.61,
+      "score": 1286.56,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.5/-4.5"
     },
     {
-      "rank": 315,
+      "rank": 317,
       "model_name": "Llama 3.1 Tulu 3 70B",
       "canonical_id": "llama-3.1-tulu-3-70b",
       "provider": "AllenAI",
-      "score": 1286.22,
+      "score": 1286.18,
       "metrics": {
         "license": "Llama 3.1"
       },
       "confidence_interval": "+10.5/-10.5"
     },
     {
-      "rank": 316,
+      "rank": 318,
       "model_name": "Olmo 3.1 32B Think",
       "canonical_id": "olmo-3.1-32b",
       "provider": "AllenAI",
-      "score": 1286.01,
+      "score": 1285.92,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+7.3/-7.3"
     },
     {
-      "rank": 317,
+      "rank": 319,
       "model_name": "Claude 3 Sonnet (20240229)",
       "canonical_id": "claude-3-sonnet",
       "provider": "Anthropic",
-      "score": 1281.53,
+      "score": 1281.51,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.0/-4.0"
     },
     {
-      "rank": 318,
+      "rank": 320,
       "model_name": "Gemma 2 9B IT SimPO",
       "canonical_id": "gemma-2-9b-it-simpo",
       "provider": "princeton",
-      "score": 1280.48,
+      "score": 1280.44,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+6.9/-6.9"
     },
     {
-      "rank": 319,
+      "rank": 321,
       "model_name": "Nemotron-4 340B Instruct",
       "canonical_id": "nemotron-4-340b-instruct",
       "provider": "NVIDIA",
-      "score": 1277.35,
+      "score": 1277.34,
       "metrics": {
         "license": "NVIDIA Open Model"
       },
       "confidence_interval": "+5.3/-5.3"
     },
     {
-      "rank": 320,
+      "rank": 322,
       "model_name": "Llama 3 70B Instruct",
       "canonical_id": "llama-3-70b-instruct",
       "provider": "Meta",
-      "score": 1276.72,
+      "score": 1276.69,
       "metrics": {
         "license": "Llama 3 Community"
       },
       "confidence_interval": "+3.6/-3.6"
     },
     {
-      "rank": 321,
+      "rank": 323,
       "model_name": "Command R+ (08-2024)",
       "canonical_id": "command-r+",
       "provider": "Cohere",
-      "score": 1276.47,
+      "score": 1276.45,
       "metrics": {
         "license": "CC-BY-NC-4.0"
       },
       "confidence_interval": "+6.6/-6.6"
     },
     {
-      "rank": 322,
+      "rank": 324,
       "model_name": "GPT-4 (0613)",
       "canonical_id": "gpt-4",
       "provider": "OpenAI",
-      "score": 1276.42,
+      "score": 1276.44,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.0/-4.0"
     },
     {
-      "rank": 323,
+      "rank": 325,
       "model_name": "Mistral Small 24B Instruct (2501)",
       "canonical_id": "mistral-small-24b-instruct",
       "provider": "Mistral",
-      "score": 1274.42,
+      "score": 1274.39,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+5.9/-5.9"
     },
     {
-      "rank": 324,
+      "rank": 326,
       "model_name": "GLM-4 (0520)",
       "canonical_id": "glm-4",
       "provider": "Zhipu AI",
-      "score": 1273.55,
+      "score": 1273.53,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+7.0/-7.0"
     },
     {
-      "rank": 325,
+      "rank": 327,
       "model_name": "Reka Flash (20240904)",
       "canonical_id": "reka-flash",
       "provider": "reka-ai",
-      "score": 1272.58,
+      "score": 1272.56,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+7.0/-7.0"
     },
     {
-      "rank": 326,
+      "rank": 328,
       "model_name": "Qwen2.5-Coder-32B-Instruct",
       "canonical_id": "qwen2.5-coder-32b-instruct",
       "provider": "Alibaba / Qwen",
-      "score": 1270.67,
+      "score": 1270.64,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+8.1/-8.1"
     },
     {
-      "rank": 327,
+      "rank": 329,
       "model_name": "Aya Expanse 32B",
       "canonical_id": "aya-expanse-32b",
       "provider": "Cohere",
-      "score": 1267.37,
+      "score": 1267.34,
       "metrics": {
         "license": "CC-BY-NC-4.0"
       },
       "confidence_interval": "+4.9/-4.9"
     },
     {
-      "rank": 328,
+      "rank": 330,
       "model_name": "Gemma 2 9B IT",
       "canonical_id": "gemma-2-9b-it",
       "provider": "Google",
-      "score": 1267.09,
+      "score": 1267.05,
       "metrics": {
         "license": "Gemma license"
       },
       "confidence_interval": "+3.8/-3.8"
     },
     {
-      "rank": 329,
+      "rank": 331,
       "model_name": "DeepSeek-Coder-V2",
       "canonical_id": "deepseek-coder-v2",
       "provider": "DeepSeek",
-      "score": 1265.5,
+      "score": 1265.49,
       "metrics": {
         "license": "DeepSeek License"
       },
       "confidence_interval": "+6.3/-6.3"
     },
     {
-      "rank": 330,
+      "rank": 332,
       "model_name": "Qwen2-72B-Instruct",
       "canonical_id": "qwen2-72b-instruct",
       "provider": "Alibaba / Qwen",
@@ -3635,7 +3657,7 @@
       "confidence_interval": "+4.9/-4.9"
     },
     {
-      "rank": 331,
+      "rank": 333,
       "model_name": "Command R+",
       "canonical_id": "command-r+",
       "provider": "Cohere",
@@ -3646,73 +3668,73 @@
       "confidence_interval": "+4.3/-4.3"
     },
     {
-      "rank": 332,
+      "rank": 334,
       "model_name": "Claude 3 Haiku (20240307)",
       "canonical_id": "claude-3-haiku",
       "provider": "Anthropic",
-      "score": 1261.83,
+      "score": 1261.82,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+3.8/-3.8"
     },
     {
-      "rank": 333,
+      "rank": 335,
       "model_name": "Amazon Nova Lite 1.0",
       "canonical_id": "amazon-nova-lite-1.0",
       "provider": "Amazon",
-      "score": 1260.48,
+      "score": 1260.44,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+5.2/-5.2"
     },
     {
-      "rank": 334,
+      "rank": 336,
       "model_name": "Gemini 1.5 Flash-8B (001)",
       "canonical_id": "gemini-1.5-flash-8b",
       "provider": "Google",
-      "score": 1258.94,
+      "score": 1258.88,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.3/-4.3"
     },
     {
-      "rank": 335,
+      "rank": 337,
       "model_name": "Phi-4",
       "canonical_id": "phi-4",
       "provider": "Microsoft",
-      "score": 1256.35,
+      "score": 1256.32,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+4.6/-4.6"
     },
     {
-      "rank": 336,
+      "rank": 338,
       "model_name": "OLMo 2 32B Instruct (0325)",
       "canonical_id": "olmo-2-32b-instruct",
       "provider": "AllenAI",
-      "score": 1251.78,
+      "score": 1251.75,
       "metrics": {
         "license": "Apache-2.0"
       },
       "confidence_interval": "+10.8/-10.8"
     },
     {
-      "rank": 337,
+      "rank": 339,
       "model_name": "Command R (08-2024)",
       "canonical_id": "command-r",
       "provider": "Cohere",
-      "score": 1250.61,
+      "score": 1250.6,
       "metrics": {
         "license": "CC-BY-NC-4.0"
       },
       "confidence_interval": "+6.6/-6.6"
     },
     {
-      "rank": 338,
+      "rank": 340,
       "model_name": "Mistral Large (2402)",
       "canonical_id": "mistral-large",
       "provider": "Mistral",
@@ -3723,51 +3745,51 @@
       "confidence_interval": "+4.7/-4.7"
     },
     {
-      "rank": 339,
+      "rank": 341,
       "model_name": "Amazon Nova Micro 1.0",
       "canonical_id": "amazon-nova-micro-1.0",
       "provider": "Amazon",
-      "score": 1240.77,
+      "score": 1240.73,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+5.2/-5.2"
     },
     {
-      "rank": 340,
+      "rank": 342,
       "model_name": "Jamba 1.5 Mini",
       "canonical_id": "jamba-1.5-mini",
       "provider": "ai21-labs",
-      "score": 1239.85,
+      "score": 1239.82,
       "metrics": {
         "license": "Jamba Open"
       },
       "confidence_interval": "+7.2/-7.2"
     },
     {
-      "rank": 341,
+      "rank": 343,
       "model_name": "Ministral 8B (2410)",
       "canonical_id": "ministral-8b",
       "provider": "Mistral",
-      "score": 1237.66,
+      "score": 1237.63,
       "metrics": {
         "license": "MRL"
       },
       "confidence_interval": "+9.1/-9.1"
     },
     {
-      "rank": 342,
+      "rank": 344,
       "model_name": "Gemini Pro (Dev API)",
       "canonical_id": "gemini-pro",
       "provider": "Google",
-      "score": 1236.99,
+      "score": 1236.98,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+7.3/-7.3"
     },
     {
-      "rank": 343,
+      "rank": 345,
       "model_name": "Qwen1.5-110B-Chat",
       "canonical_id": "qwen1.5-110b-chat",
       "provider": "Alibaba / Qwen",
@@ -3778,18 +3800,18 @@
       "confidence_interval": "+5.5/-5.5"
     },
     {
-      "rank": 344,
+      "rank": 346,
       "model_name": "Reka Flash 21B (Online, 20240226)",
       "canonical_id": "reka-flash-21b",
       "provider": "reka-ai",
-      "score": 1233.75,
+      "score": 1233.74,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+7.4/-7.4"
     },
     {
-      "rank": 345,
+      "rank": 347,
       "model_name": "Qwen1.5-72B-Chat",
       "canonical_id": "qwen1.5-72b-chat",
       "provider": "Alibaba / Qwen",
@@ -3800,77 +3822,66 @@
       "confidence_interval": "+5.3/-5.3"
     },
     {
-      "rank": 346,
+      "rank": 348,
       "model_name": "Hunyuan Standard 256K",
       "canonical_id": "hunyuan-standard-256k",
       "provider": "Tencent",
-      "score": 1233.19,
+      "score": 1233.16,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+11.7/-11.7"
     },
     {
-      "rank": 347,
+      "rank": 349,
       "model_name": "Mixtral 8x22B Instruct v0.1",
       "canonical_id": "mixtral-8x22b-instruct-v0.1",
       "provider": "Mistral",
-      "score": 1229.8,
+      "score": 1229.81,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+4.6/-4.5"
     },
     {
-      "rank": 348,
+      "rank": 350,
       "model_name": "Command R",
       "canonical_id": "command-r",
       "provider": "Cohere",
-      "score": 1227.09,
+      "score": 1227.1,
       "metrics": {
         "license": "CC-BY-NC-4.0"
       },
       "confidence_interval": "+4.8/-4.8"
     },
     {
-      "rank": 349,
+      "rank": 351,
       "model_name": "Reka Flash 21B (20240226)",
       "canonical_id": "reka-flash-21b",
       "provider": "reka-ai",
-      "score": 1227.0,
+      "score": 1226.99,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+5.9/-5.9"
     },
     {
-      "rank": 350,
+      "rank": 352,
       "model_name": "GPT-3.5 Turbo (0125)",
       "canonical_id": "gpt-3.5-turbo",
       "provider": "OpenAI",
-      "score": 1225.77,
+      "score": 1225.8,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+4.7/-4.7"
     },
     {
-      "rank": 351,
-      "model_name": "Llama 3 8B Instruct",
-      "canonical_id": "llama-3-8b-instruct",
-      "provider": "Meta",
-      "score": 1223.8,
-      "metrics": {
-        "license": "Llama 3 Community"
-      },
-      "confidence_interval": "+3.7/-3.7"
-    },
-    {
-      "rank": 352,
+      "rank": 354,
       "model_name": "Gemini Pro",
       "canonical_id": "gemini-pro",
       "provider": "Google",
-      "score": 1223.77,
+      "score": 1223.78,
       "metrics": {
         "license": "Proprietary"
       },
@@ -3878,17 +3889,28 @@
     },
     {
       "rank": 353,
+      "model_name": "Llama 3 8B Instruct",
+      "canonical_id": "llama-3-8b-instruct",
+      "provider": "Meta",
+      "score": 1223.78,
+      "metrics": {
+        "license": "Llama 3 Community"
+      },
+      "confidence_interval": "+3.7/-3.7"
+    },
+    {
+      "rank": 355,
       "model_name": "Aya Expanse 8B",
       "canonical_id": "aya-expanse-8b",
       "provider": "Cohere",
-      "score": 1223.17,
+      "score": 1223.12,
       "metrics": {
         "license": "CC-BY-NC-4.0"
       },
       "confidence_interval": "+7.0/-7.0"
     },
     {
-      "rank": 354,
+      "rank": 356,
       "model_name": "Mistral Medium",
       "canonical_id": "mistral",
       "provider": "Mistral",
@@ -3899,95 +3921,95 @@
       "confidence_interval": "+5.5/-5.5"
     },
     {
-      "rank": 355,
+      "rank": 357,
       "model_name": "Llama 3.1 Tulu 3 8B",
       "canonical_id": "llama-3.1-tulu-3-8b",
       "provider": "AllenAI",
-      "score": 1220.6,
+      "score": 1220.56,
       "metrics": {
         "license": "Llama 3.1"
       },
       "confidence_interval": "+10.7/-10.7"
     },
     {
-      "rank": 356,
+      "rank": 358,
       "model_name": "Zephyr ORPO 141B A35B v0.1",
       "canonical_id": "zephyr-orpo-141b-a35b-v0.1",
       "provider": "huggingface",
-      "score": 1213.22,
+      "score": 1213.23,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+10.8/-10.8"
     },
     {
-      "rank": 357,
+      "rank": 359,
       "model_name": "Yi 1.5 34B Chat",
       "canonical_id": "yi-1.5-34b-chat",
       "provider": "01.AI",
-      "score": 1213.01,
+      "score": 1212.99,
       "metrics": {
         "license": "Apache-2.0"
       },
       "confidence_interval": "+5.0/-5.0"
     },
     {
-      "rank": 358,
+      "rank": 360,
       "model_name": "Llama 3.1 8B Instruct",
       "canonical_id": "llama-3.1-8b-instruct",
       "provider": "Meta",
-      "score": 1211.29,
+      "score": 1211.24,
       "metrics": {
         "license": "Llama 3.1 Community"
       },
       "confidence_interval": "+4.2/-4.2"
     },
     {
-      "rank": 359,
+      "rank": 361,
       "model_name": "Granite 3.1 8B Instruct",
       "canonical_id": "granite-3.1-8b-instruct",
       "provider": "IBM",
-      "score": 1208.71,
+      "score": 1208.7,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+11.1/-11.1"
     },
     {
-      "rank": 360,
+      "rank": 362,
       "model_name": "GPT-3.5 Turbo (1106)",
       "canonical_id": "gpt-3.5-turbo",
       "provider": "OpenAI",
-      "score": 1204.42,
+      "score": 1204.47,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+8.7/-8.7"
     },
     {
-      "rank": 361,
+      "rank": 363,
       "model_name": "Qwen1.5-32B-Chat",
       "canonical_id": "qwen1.5-32b-chat",
       "provider": "Alibaba / Qwen",
-      "score": 1204.2,
+      "score": 1204.21,
       "metrics": {
         "license": "Qianwen LICENSE"
       },
       "confidence_interval": "+6.1/-6.1"
     },
     {
-      "rank": 362,
+      "rank": 364,
       "model_name": "Gemma 2 2B IT",
       "canonical_id": "gemma-2-2b-it",
       "provider": "Google",
-      "score": 1200.16,
+      "score": 1200.09,
       "metrics": {
         "license": "Gemma license"
       },
       "confidence_interval": "+4.1/-4.1"
     },
     {
-      "rank": 363,
+      "rank": 365,
       "model_name": "Phi-3 Medium 4K Instruct",
       "canonical_id": "phi-3-medium-4k-instruct",
       "provider": "Microsoft",
@@ -3998,29 +4020,29 @@
       "confidence_interval": "+5.2/-5.2"
     },
     {
-      "rank": 364,
+      "rank": 366,
       "model_name": "Mixtral 8x7B Instruct v0.1",
       "canonical_id": "mixtral-8x7b-instruct-v0.1",
       "provider": "Mistral",
-      "score": 1197.38,
+      "score": 1197.39,
       "metrics": {
         "license": "Apache 2.0"
       },
-      "confidence_interval": "+4.3/-4.3"
+      "confidence_interval": "+4.2/-4.3"
     },
     {
-      "rank": 365,
+      "rank": 367,
       "model_name": "DBRX Instruct Preview",
       "canonical_id": "dbrx-instruct",
       "provider": "databricks",
-      "score": 1195.73,
+      "score": 1195.75,
       "metrics": {
         "license": "DBRX LICENSE"
       },
       "confidence_interval": "+6.1/-6.1"
     },
     {
-      "rank": 366,
+      "rank": 368,
       "model_name": "Qwen1.5-14B-Chat",
       "canonical_id": "qwen1.5-14b-chat",
       "provider": "Alibaba / Qwen",
@@ -4031,29 +4053,29 @@
       "confidence_interval": "+7.1/-7.1"
     },
     {
-      "rank": 367,
+      "rank": 369,
       "model_name": "InternLM2.5 20B Chat",
       "canonical_id": "internlm2.5-20b-chat",
       "provider": "internlm",
-      "score": 1190.91,
+      "score": 1190.87,
       "metrics": {
         "license": "Other"
       },
       "confidence_interval": "+7.2/-7.2"
     },
     {
-      "rank": 368,
+      "rank": 370,
       "model_name": "DeepSeek LLM 67B Chat",
       "canonical_id": "deepseek-llm-67b-chat",
       "provider": "DeepSeek",
-      "score": 1185.15,
+      "score": 1185.17,
       "metrics": {
         "license": "DeepSeek License"
       },
       "confidence_interval": "+11.4/-11.4"
     },
     {
-      "rank": 369,
+      "rank": 371,
       "model_name": "WizardLM 70B",
       "canonical_id": "wizardlm-70b",
       "provider": "Microsoft",
@@ -4064,84 +4086,84 @@
       "confidence_interval": "+9.4/-9.4"
     },
     {
-      "rank": 370,
+      "rank": 372,
       "model_name": "Yi 34B Chat",
       "canonical_id": "yi-34b-chat",
       "provider": "01.AI",
-      "score": 1183.93,
+      "score": 1183.91,
       "metrics": {
         "license": "Yi License"
       },
       "confidence_interval": "+6.8/-6.8"
     },
     {
-      "rank": 371,
+      "rank": 373,
       "model_name": "Granite 3.0 8B Instruct",
       "canonical_id": "granite-3.0-8b-instruct",
       "provider": "IBM",
-      "score": 1183.33,
+      "score": 1183.34,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+8.7/-8.7"
     },
     {
-      "rank": 372,
+      "rank": 374,
       "model_name": "OpenChat 3.5",
       "canonical_id": "openchat-3.5",
       "provider": "openchat",
-      "score": 1183.25,
+      "score": 1183.27,
       "metrics": {
         "license": "Apache-2.0"
       },
       "confidence_interval": "+9.6/-9.6"
     },
     {
-      "rank": 373,
+      "rank": 375,
       "model_name": "OpenChat 3.5 (0106)",
       "canonical_id": "openchat-3.5",
       "provider": "openchat",
-      "score": 1182.95,
+      "score": 1182.96,
       "metrics": {
         "license": "Apache-2.0"
       },
       "confidence_interval": "+8.0/-8.0"
     },
     {
-      "rank": 374,
+      "rank": 376,
       "model_name": "Gemma 1.1 7B IT",
       "canonical_id": "gemma-1.1-7b-it",
       "provider": "Google",
-      "score": 1182.67,
+      "score": 1182.65,
       "metrics": {
         "license": "Gemma license"
       },
       "confidence_interval": "+6.1/-6.1"
     },
     {
-      "rank": 375,
+      "rank": 377,
       "model_name": "Snowflake Arctic Instruct",
       "canonical_id": "snowflake-arctic-instruct",
       "provider": "snowflake",
-      "score": 1180.26,
+      "score": 1180.27,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+5.9/-5.9"
     },
     {
-      "rank": 376,
+      "rank": 378,
       "model_name": "Granite 3.1 2B Instruct",
       "canonical_id": "granite-3.1-2b-instruct",
       "provider": "IBM",
-      "score": 1179.06,
+      "score": 1179.03,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+11.2/-11.2"
     },
     {
-      "rank": 377,
+      "rank": 379,
       "model_name": "Tulu 2 DPO 70B",
       "canonical_id": "tulu-2-dpo-70b",
       "provider": "allenai-uw",
@@ -4152,29 +4174,29 @@
       "confidence_interval": "+9.8/-9.8"
     },
     {
-      "rank": 378,
+      "rank": 380,
       "model_name": "OpenHermes 2.5 Mistral 7B",
       "canonical_id": "openhermes-2.5-mistral-7b",
       "provider": "nousresearch",
-      "score": 1176.16,
+      "score": 1176.17,
       "metrics": {
         "license": "Apache-2.0"
       },
       "confidence_interval": "+10.4/-10.4"
     },
     {
-      "rank": 379,
+      "rank": 381,
       "model_name": "Vicuna 33B",
       "canonical_id": "vicuna-33b",
       "provider": "lmsys",
-      "score": 1173.13,
+      "score": 1173.14,
       "metrics": {
         "license": "Non-commercial"
       },
       "confidence_interval": "+6.2/-6.2"
     },
     {
-      "rank": 380,
+      "rank": 382,
       "model_name": "Phi-3 Small 8K Instruct",
       "canonical_id": "phi-3-small-8k-instruct",
       "provider": "Microsoft",
@@ -4185,29 +4207,29 @@
       "confidence_interval": "+5.9/-5.9"
     },
     {
-      "rank": 381,
+      "rank": 383,
       "model_name": "Starling LM 7B Beta",
       "canonical_id": "starling-lm-7b-beta",
       "provider": "nexusflow",
-      "score": 1171.16,
+      "score": 1171.13,
       "metrics": {
         "license": "Apache-2.0"
       },
       "confidence_interval": "+7.4/-7.4"
     },
     {
-      "rank": 382,
+      "rank": 384,
       "model_name": "Llama 2 70B Chat",
       "canonical_id": "llama-2-70b-chat",
       "provider": "Meta",
-      "score": 1170.83,
+      "score": 1170.82,
       "metrics": {
         "license": "Llama 2 Community"
       },
       "confidence_interval": "+5.5/-5.5"
     },
     {
-      "rank": 383,
+      "rank": 385,
       "model_name": "Starling LM 7B Alpha",
       "canonical_id": "starling-lm-7b-alpha",
       "provider": "uc-berkeley",
@@ -4218,106 +4240,106 @@
       "confidence_interval": "+8.0/-8.0"
     },
     {
-      "rank": 384,
+      "rank": 386,
       "model_name": "Llama 3.2 3B Instruct",
       "canonical_id": "llama-3.2-3b-instruct",
       "provider": "Meta",
-      "score": 1166.95,
+      "score": 1166.94,
       "metrics": {
         "license": "Llama 3.2"
       },
       "confidence_interval": "+7.7/-7.7"
     },
     {
-      "rank": 385,
+      "rank": 387,
       "model_name": "Nous Hermes 2 Mixtral 8x7B DPO",
       "canonical_id": "nous-hermes-2-mixtral-8x7b-dpo",
       "provider": "nousresearch",
-      "score": 1164.6,
+      "score": 1164.59,
       "metrics": {
         "license": "Apache-2.0"
       },
       "confidence_interval": "+11.9/-11.9"
     },
     {
-      "rank": 386,
+      "rank": 388,
       "model_name": "Granite 3.0 2B Instruct",
       "canonical_id": "granite-3.0-2b-instruct",
       "provider": "IBM",
-      "score": 1156.85,
+      "score": 1156.86,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+8.4/-8.4"
     },
     {
-      "rank": 387,
+      "rank": 389,
       "model_name": "Llama 2 70B SteerLM Chat",
       "canonical_id": "llama-2-70b-steerlm-chat",
       "provider": "NVIDIA",
-      "score": 1154.94,
+      "score": 1154.95,
       "metrics": {
         "license": "Llama 2 Community"
       },
       "confidence_interval": "+12.6/-12.6"
     },
     {
-      "rank": 388,
+      "rank": 390,
       "model_name": "QwQ-32B-Preview",
       "canonical_id": "qwq-32b",
       "provider": "Alibaba / Qwen",
-      "score": 1154.42,
+      "score": 1154.37,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+11.5/-11.5"
     },
     {
-      "rank": 389,
+      "rank": 391,
       "model_name": "SOLAR 10.7B Instruct v1.0",
       "canonical_id": "solar-10.7b-instruct-v1.0",
       "provider": "Upstage",
-      "score": 1152.64,
+      "score": 1152.66,
       "metrics": {
         "license": "CC-BY-NC-4.0"
       },
       "confidence_interval": "+13.1/-13.1"
     },
     {
-      "rank": 390,
+      "rank": 392,
       "model_name": "Dolphin 2.2.1 Mistral 7B",
       "canonical_id": "dolphin-2.2.1-mistral-7b",
       "provider": "cognitive-computations",
-      "score": 1152.48,
+      "score": 1152.49,
       "metrics": {
         "license": "Apache-2.0"
       },
-      "confidence_interval": "+15.3/-15.3"
+      "confidence_interval": "+15.2/-15.3"
     },
     {
-      "rank": 391,
+      "rank": 393,
       "model_name": "MPT 30B Chat",
       "canonical_id": "mpt-30b-chat",
       "provider": "mosaicml",
-      "score": 1150.96,
+      "score": 1150.98,
       "metrics": {
         "license": "CC-BY-NC-SA-4.0"
       },
       "confidence_interval": "+12.2/-12.2"
     },
     {
-      "rank": 392,
+      "rank": 394,
       "model_name": "WizardLM 13B",
       "canonical_id": "wizardlm-13b",
       "provider": "Microsoft",
-      "score": 1149.73,
+      "score": 1149.74,
       "metrics": {
         "license": "Llama 2 Community"
       },
       "confidence_interval": "+9.2/-9.2"
     },
     {
-      "rank": 393,
+      "rank": 395,
       "model_name": "Mistral 7B Instruct v0.2",
       "canonical_id": "mistral-7b-instruct-v0.2",
       "provider": "Mistral",
@@ -4328,29 +4350,29 @@
       "confidence_interval": "+6.6/-6.6"
     },
     {
-      "rank": 394,
+      "rank": 396,
       "model_name": "Falcon 180B Chat",
       "canonical_id": "falcon-180b-chat",
       "provider": "tii",
-      "score": 1148.32,
+      "score": 1148.35,
       "metrics": {
         "license": "Falcon-180B TII License"
       },
       "confidence_interval": "+17.0/-17.0"
     },
     {
-      "rank": 395,
+      "rank": 397,
       "model_name": "Qwen1.5-7B-Chat",
       "canonical_id": "qwen1.5-7b-chat",
       "provider": "Alibaba / Qwen",
-      "score": 1144.04,
+      "score": 1144.03,
       "metrics": {
         "license": "Qianwen LICENSE"
       },
       "confidence_interval": "+9.9/-9.9"
     },
     {
-      "rank": 396,
+      "rank": 398,
       "model_name": "Phi-3 Mini 4K Instruct (June 2024)",
       "canonical_id": "phi-3-mini-4k-instruct",
       "provider": "Microsoft",
@@ -4361,172 +4383,172 @@
       "confidence_interval": "+6.4/-6.4"
     },
     {
-      "rank": 397,
+      "rank": 399,
       "model_name": "Vicuna 13B",
       "canonical_id": "vicuna-13b",
       "provider": "lmsys",
-      "score": 1141.77,
+      "score": 1141.8,
       "metrics": {
         "license": "Llama 2 Community"
       },
       "confidence_interval": "+6.7/-6.7"
     },
     {
-      "rank": 398,
+      "rank": 400,
       "model_name": "Llama 2 13B Chat",
       "canonical_id": "llama-2-13b-chat",
       "provider": "Meta",
-      "score": 1141.61,
+      "score": 1141.6,
       "metrics": {
         "license": "Llama 2 Community"
       },
       "confidence_interval": "+6.7/-6.7"
     },
     {
-      "rank": 399,
+      "rank": 401,
       "model_name": "Qwen-14B-Chat",
       "canonical_id": "qwen-14b-chat",
       "provider": "Alibaba / Qwen",
-      "score": 1139.57,
+      "score": 1139.59,
       "metrics": {
         "license": "Qianwen LICENSE"
       },
       "confidence_interval": "+10.9/-10.9"
     },
     {
-      "rank": 400,
+      "rank": 402,
       "model_name": "PaLM 2",
       "canonical_id": "palm-2",
       "provider": "Google",
-      "score": 1139.36,
+      "score": 1139.4,
       "metrics": {
         "license": "Proprietary"
       },
       "confidence_interval": "+9.3/-9.3"
     },
     {
-      "rank": 401,
+      "rank": 403,
       "model_name": "Gemma 7B IT",
       "canonical_id": "gemma-7b-it",
       "provider": "Google",
-      "score": 1137.84,
+      "score": 1137.83,
       "metrics": {
         "license": "Gemma license"
       },
       "confidence_interval": "+9.5/-9.5"
     },
     {
-      "rank": 402,
+      "rank": 404,
       "model_name": "Code Llama 34B Instruct",
       "canonical_id": "code-llama-34b-instruct",
       "provider": "Meta",
-      "score": 1137.06,
+      "score": 1137.07,
       "metrics": {
         "license": "Llama 2 Community"
       },
       "confidence_interval": "+8.9/-8.9"
     },
     {
-      "rank": 403,
+      "rank": 405,
       "model_name": "Zephyr 7B Beta",
       "canonical_id": "zephyr-7b-beta",
       "provider": "huggingface",
-      "score": 1131.02,
+      "score": 1131.03,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+8.8/-8.8"
     },
     {
-      "rank": 404,
+      "rank": 406,
       "model_name": "Phi-3 Mini 128K Instruct",
       "canonical_id": "phi-3-mini-128k-instruct",
       "provider": "Microsoft",
-      "score": 1130.03,
+      "score": 1130.04,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+7.4/-7.4"
     },
     {
-      "rank": 405,
+      "rank": 407,
       "model_name": "Phi-3 Mini 4K Instruct",
       "canonical_id": "phi-3-mini-4k-instruct",
       "provider": "Microsoft",
-      "score": 1128.3,
+      "score": 1128.29,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+6.4/-6.4"
     },
     {
-      "rank": 406,
+      "rank": 408,
       "model_name": "Guanaco 33B",
       "canonical_id": "guanaco-33b",
       "provider": "uw",
-      "score": 1127.71,
+      "score": 1127.73,
       "metrics": {
         "license": "Non-commercial"
       },
       "confidence_interval": "+12.0/-12.0"
     },
     {
-      "rank": 407,
+      "rank": 409,
       "model_name": "Zephyr 7B Alpha",
       "canonical_id": "zephyr-7b-alpha",
       "provider": "huggingface",
-      "score": 1127.15,
+      "score": 1127.16,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+15.5/-15.5"
     },
     {
-      "rank": 408,
+      "rank": 410,
       "model_name": "StripedHyena Nous 7B",
       "canonical_id": "stripedhyena-nous-7b",
       "provider": "together-ai",
-      "score": 1121.82,
+      "score": 1121.84,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+10.9/-10.9"
     },
     {
-      "rank": 409,
+      "rank": 411,
       "model_name": "Code Llama 70B Instruct",
       "canonical_id": "code-llama-70b-instruct",
       "provider": "Meta",
-      "score": 1119.36,
+      "score": 1119.35,
       "metrics": {
         "license": "Llama 2 Community"
       },
       "confidence_interval": "+18.1/-18.1"
     },
     {
-      "rank": 410,
+      "rank": 412,
       "model_name": "Gemma 1.1 2B IT",
       "canonical_id": "gemma-1.1-2b-it",
       "provider": "Google",
-      "score": 1116.78,
+      "score": 1116.76,
       "metrics": {
         "license": "Gemma license"
       },
       "confidence_interval": "+7.7/-7.7"
     },
     {
-      "rank": 411,
+      "rank": 413,
       "model_name": "Vicuna 7B",
       "canonical_id": "vicuna-7b",
       "provider": "lmsys",
-      "score": 1115.51,
+      "score": 1115.53,
       "metrics": {
         "license": "Llama 2 Community"
       },
       "confidence_interval": "+9.1/-9.1"
     },
     {
-      "rank": 412,
+      "rank": 414,
       "model_name": "SmolLM2 1.7B Instruct",
       "canonical_id": "smollm2-1.7b-instruct",
       "provider": "huggingface",
@@ -4537,40 +4559,40 @@
       "confidence_interval": "+14.3/-14.3"
     },
     {
-      "rank": 413,
+      "rank": 415,
       "model_name": "Llama 3.2 1B Instruct",
       "canonical_id": "llama-3.2-1b-instruct",
       "provider": "Meta",
-      "score": 1111.29,
+      "score": 1111.28,
       "metrics": {
         "license": "Llama 3.2"
       },
       "confidence_interval": "+7.9/-7.9"
     },
     {
-      "rank": 414,
+      "rank": 416,
       "model_name": "Mistral 7B Instruct",
       "canonical_id": "mistral-7b-instruct",
       "provider": "Mistral",
-      "score": 1110.57,
+      "score": 1110.59,
       "metrics": {
         "license": "Apache 2.0"
       },
-      "confidence_interval": "+9.2/-9.3"
+      "confidence_interval": "+9.3/-9.2"
     },
     {
-      "rank": 415,
+      "rank": 417,
       "model_name": "Llama 2 7B Chat",
       "canonical_id": "llama-2-7b-chat",
       "provider": "Meta",
-      "score": 1108.12,
+      "score": 1108.1,
       "metrics": {
         "license": "Llama 2 Community"
       },
       "confidence_interval": "+7.0/-7.0"
     },
     {
-      "rank": 416,
+      "rank": 418,
       "model_name": "Gemma 2B IT",
       "canonical_id": "gemma-2b-it",
       "provider": "Google",
@@ -4581,165 +4603,165 @@
       "confidence_interval": "+11.4/-11.4"
     },
     {
-      "rank": 417,
+      "rank": 419,
       "model_name": "Qwen1.5-4B-Chat",
       "canonical_id": "qwen1.5-4b-chat",
       "provider": "Alibaba / Qwen",
-      "score": 1091.34,
+      "score": 1091.38,
       "metrics": {
         "license": "Qianwen LICENSE"
       },
       "confidence_interval": "+9.3/-9.3"
     },
     {
-      "rank": 418,
+      "rank": 420,
       "model_name": "OLMo 7B Instruct",
       "canonical_id": "olmo-7b-instruct",
       "provider": "AllenAI",
-      "score": 1073.83,
+      "score": 1073.82,
       "metrics": {
         "license": "Apache-2.0"
       },
       "confidence_interval": "+11.1/-11.1"
     },
     {
-      "rank": 419,
+      "rank": 421,
       "model_name": "Koala 13B",
       "canonical_id": "koala-13b",
       "provider": "uc-berkeley",
-      "score": 1071.13,
+      "score": 1071.15,
       "metrics": {
         "license": "Non-commercial"
       },
       "confidence_interval": "+9.8/-9.8"
     },
     {
-      "rank": 420,
+      "rank": 422,
       "model_name": "Alpaca 13B",
       "canonical_id": "alpaca-13b",
       "provider": "stanford",
-      "score": 1070.4,
+      "score": 1070.46,
       "metrics": {
         "license": "Non-commercial"
       },
       "confidence_interval": "+11.4/-11.4"
     },
     {
-      "rank": 421,
+      "rank": 423,
       "model_name": "GPT4All 13B Snoozy",
       "canonical_id": "gpt4all-13b-snoozy",
       "provider": "nomic-ai",
-      "score": 1067.89,
+      "score": 1067.93,
       "metrics": {
         "license": "Non-commercial"
       },
       "confidence_interval": "+15.1/-15.1"
     },
     {
-      "rank": 422,
+      "rank": 424,
       "model_name": "MPT 7B Chat",
       "canonical_id": "mpt-7b-chat",
       "provider": "mosaicml",
-      "score": 1063.63,
+      "score": 1063.67,
       "metrics": {
         "license": "CC-BY-NC-SA-4.0"
       },
       "confidence_interval": "+11.9/-11.9"
     },
     {
-      "rank": 423,
+      "rank": 425,
       "model_name": "ChatGLM3 6B",
       "canonical_id": "chatglm3-6b",
       "provider": "tsinghua",
-      "score": 1056.78,
+      "score": 1056.8,
       "metrics": {
         "license": "Apache-2.0"
       },
       "confidence_interval": "+11.6/-11.6"
     },
     {
-      "rank": 424,
+      "rank": 426,
       "model_name": "RWKV-4 Raven 14B",
       "canonical_id": "rwkv-4-raven-14b",
       "provider": "rwkv",
-      "score": 1042.53,
+      "score": 1042.55,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+11.3/-11.3"
     },
     {
-      "rank": 425,
+      "rank": 427,
       "model_name": "ChatGLM2 6B",
       "canonical_id": "chatglm2-6b",
       "provider": "tsinghua",
-      "score": 1024.98,
+      "score": 1025.0,
       "metrics": {
         "license": "Apache-2.0"
       },
       "confidence_interval": "+13.5/-13.5"
     },
     {
-      "rank": 426,
+      "rank": 428,
       "model_name": "OpenAssistant Pythia 12B",
       "canonical_id": "openassistant-pythia-12b",
       "provider": "openassistant",
-      "score": 1023.72,
+      "score": 1023.75,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+10.8/-10.8"
     },
     {
-      "rank": 427,
+      "rank": 429,
       "model_name": "ChatGLM 6B",
       "canonical_id": "chatglm-6b",
       "provider": "tsinghua",
-      "score": 996.03,
+      "score": 996.04,
       "metrics": {
         "license": "Non-commercial"
       },
       "confidence_interval": "+12.5/-12.5"
     },
     {
-      "rank": 428,
+      "rank": 430,
       "model_name": "FastChat-T5 3B",
       "canonical_id": "fastchat-t5-3b",
       "provider": "lmsys",
-      "score": 992.74,
+      "score": 992.76,
       "metrics": {
         "license": "Apache 2.0"
       },
       "confidence_interval": "+12.3/-12.3"
     },
     {
-      "rank": 429,
+      "rank": 431,
       "model_name": "Dolly 2.0 12B",
       "canonical_id": "dolly-2.0-12b",
       "provider": "databricks",
-      "score": 982.66,
+      "score": 982.72,
       "metrics": {
         "license": "MIT"
       },
       "confidence_interval": "+13.4/-13.4"
     },
     {
-      "rank": 430,
+      "rank": 432,
       "model_name": "LLaMA 13B",
       "canonical_id": "llama-13b",
       "provider": "Meta",
-      "score": 975.33,
+      "score": 975.38,
       "metrics": {
         "license": "Non-commercial"
       },
       "confidence_interval": "+15.6/-15.6"
     },
     {
-      "rank": 431,
+      "rank": 433,
       "model_name": "StableLM Tuned Alpha 7B",
       "canonical_id": "stablelm-tuned-alpha-7b",
       "provider": "stability-ai",
-      "score": 953.4,
+      "score": 953.42,
       "metrics": {
         "license": "CC-BY-NC-SA-4.0"
       },

@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-21T22:52:32+00:00",
+  "generated_at": "2026-12-22T21:16:50+00:00",
   "total_redistributable_sources": 11,
   "primary_composite_sources": 8,
-  "unified_model_count": 501,
+  "unified_model_count": 508,
   "ranked_composite_count": 54,
   "http_stats": {
     "unique_requests": 18,
@@ -30,9 +30,9 @@
       "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/text_style_control/latest-00000-of-00001.parquet",
       "license_note": "Arena official dataset · CC BY 4.0 (lmarena-ai/leaderboard-dataset)",
       "status": "ok",
-      "row_count": 430,
-      "published_at": "2026-12-18",
-      "fetched_at": "2026-12-21T22:52:29+00:00",
+      "row_count": 432,
+      "published_at": "2026-12-20",
+      "fetched_at": "2026-12-22T21:16:45+00:00",
       "last_sync_attempt": null
     },
     {
@@ -50,9 +50,9 @@
       "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/webdev/latest-00000-of-00001.parquet",
       "license_note": "Arena official dataset · CC BY 4.0 (lmarena-ai/leaderboard-dataset)",
       "status": "ok",
-      "row_count": 172,
-      "published_at": "2026-12-18",
-      "fetched_at": "2026-12-21T22:52:29+00:00",
+      "row_count": 175,
+      "published_at": "2026-12-21",
+      "fetched_at": "2026-12-22T21:16:45+00:00",
       "last_sync_attempt": null
     },
     {
@@ -70,9 +70,9 @@
       "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/vision_style_control/latest-00000-of-00001.parquet",
       "license_note": "Arena official dataset · CC BY 4.0 (lmarena-ai/leaderboard-dataset)",
       "status": "ok",
-      "row_count": 170,
-      "published_at": "2026-11-25",
-      "fetched_at": "2026-12-21T22:52:29+00:00",
+      "row_count": 173,
+      "published_at": "2026-12-20",
+      "fetched_at": "2026-12-22T21:16:46+00:00",
       "last_sync_attempt": null
     },
     {
@@ -90,9 +90,9 @@
       "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/agent/latest-00000-of-00001.parquet",
       "license_note": "Arena official dataset · CC BY 4.0 (lmarena-ai/leaderboard-dataset)",
       "status": "ok",
-      "row_count": 78,
-      "published_at": "2026-12-18",
-      "fetched_at": "2026-12-21T22:52:30+00:00",
+      "row_count": 79,
+      "published_at": "2026-12-21",
+      "fetched_at": "2026-12-22T21:16:46+00:00",
       "last_sync_attempt": null
     },
     {
@@ -110,9 +110,9 @@
       "dataset_url": "https://livebench.ai/data/20261216/table.csv",
       "license_note": "Primary source · Official LiveBench 2.0 CSV & Apache-2.0 harness",
       "status": "ok",
-      "row_count": 34,
+      "row_count": 37,
       "published_at": "2026-12-16",
-      "fetched_at": "2026-12-21T22:52:30+00:00",
+      "fetched_at": "2026-12-22T21:16:46+00:00",
       "last_sync_attempt": null
     },
     {
@@ -130,9 +130,9 @@
       "dataset_url": "https://llm2014.github.io/llm_benchmark/data/logic/2026-12.csv",
       "license_note": "Primary source · Private rolling anti-contamination logic benchmark (attribution preserved)",
       "status": "ok",
-      "row_count": 41,
+      "row_count": 42,
       "published_at": "2026-12",
-      "fetched_at": "2026-12-21T22:52:30+00:00",
+      "fetched_at": "2026-12-22T21:16:47+00:00",
       "last_sync_attempt": null
     },
     {
@@ -152,7 +152,7 @@
       "status": "ok",
       "row_count": 29,
       "published_at": "2026-12",
-      "fetched_at": "2026-12-21T22:52:30+00:00",
+      "fetched_at": "2026-12-22T21:16:47+00:00",
       "last_sync_attempt": null
     },
     {
@@ -171,8 +171,8 @@
       "license_note": "HLE reports compiled by Rank; third-party source terms also apply · Rank Data Reuse v1.0",
       "status": "ok",
       "row_count": 20,
-      "published_at": "2026-12-21T21:47:20.954Z",
-      "fetched_at": "2026-12-21T22:52:31+00:00",
+      "published_at": "2026-12-22T14:14:30.996Z",
+      "fetched_at": "2026-12-22T21:16:48+00:00",
       "last_sync_attempt": null
     },
     {
@@ -190,9 +190,9 @@
       "dataset_url": "https://benchlm.ai/data/leaderboard.json",
       "license_note": "CC BY-NC 4.0 (Data from BenchLM.ai; excluded from our composite to avoid double-counting LiveBench/Vals)",
       "status": "ok",
-      "row_count": 214,
-      "published_at": "December 21, 2026",
-      "fetched_at": "2026-12-21T22:52:31+00:00",
+      "row_count": 215,
+      "published_at": "December 22, 2026",
+      "fetched_at": "2026-12-22T21:16:48+00:00",
       "last_sync_attempt": null
     },
     {
@@ -212,7 +212,7 @@
       "status": "ok",
       "row_count": 44,
       "published_at": null,
-      "fetched_at": "2026-12-21T22:52:32+00:00",
+      "fetched_at": "2026-12-22T21:16:49+00:00",
       "last_sync_attempt": null
     },
     {
@@ -230,9 +230,9 @@
       "dataset_url": "https://tokenews.xyz/data/explorer.json",
       "license_note": "Unique subscription quota cost-effectiveness only (duplicated Arena/AA scoreboards stripped)",
       "status": "ok",
-      "row_count": 119,
+      "row_count": 123,
       "published_at": "2026-12-02",
-      "fetched_at": "2026-12-21T22:52:32+00:00",
+      "fetched_at": "2026-12-22T21:16:50+00:00",
       "last_sync_attempt": null
     }
   ],
