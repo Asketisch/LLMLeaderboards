@@ -11,7 +11,7 @@
   "dataset_url": "https://llmleaderboard.com/benchmarks/agent-index",
   "license_note": "Rank Data Reuse v1.0 (excluded from our composite to avoid double-counting LiveBench Agentic/Browser)",
   "published_at": null,
-  "fetched_at": "2026-12-23T21:08:34+00:00",
+  "fetched_at": "2026-12-24T21:07:50+00:00",
   "status": "ok",
   "row_count": 44,
   "entries": [
@@ -62,8 +62,7 @@
       "score": 89.8,
       "metrics": {
         "input_usd_1m": 8.0,
-        "output_usd_1m": 40.0,
-        "Terminal-Bench 4.1": 66.16
+        "output_usd_1m": 40.0
       }
     },
     {
@@ -71,7 +70,7 @@
       "model_name": "Claude Fable 5.2",
       "canonical_id": "claude-fable-5.2",
       "provider": "Anthropic",
-      "score": 89.3,
+      "score": 89.5,
       "metrics": {
         "input_usd_1m": 16.0,
         "output_usd_1m": 80.0,
@@ -111,12 +110,12 @@
       "model_name": "Gemini 4 Carbon",
       "canonical_id": "gemini-4-carbon",
       "provider": "Google",
-      "score": 83.6,
+      "score": 83.7,
       "metrics": {
         "input_usd_1m": 4.0,
         "output_usd_1m": 20.0,
         "tokens_per_sec": 94.625,
-        "Terminal-Bench 4.1": 66.16
+        "Terminal-Bench 4.1": 66.67
       }
     },
     {
@@ -124,11 +123,12 @@
       "model_name": "Claude Sonnet 5.5",
       "canonical_id": "claude-sonnet-5.5",
       "provider": "Anthropic",
-      "score": 83.3,
+      "score": 83.6,
       "metrics": {
         "input_usd_1m": 2.0,
         "output_usd_1m": 10.0,
         "tokens_per_sec": 141.843,
+        "Terminal-Bench 4.1": 66.16,
         "GDPval-AA v2.1": 1837.82
       }
     },
@@ -169,17 +169,6 @@
     },
     {
       "rank": 13,
-      "model_name": "GPT-6.1 Terra",
-      "canonical_id": "gpt-6.1-terra",
-      "provider": "OpenAI",
-      "score": 69.0,
-      "metrics": {
-        "input_usd_1m": 1.0,
-        "output_usd_1m": 5.0
-      }
-    },
-    {
-      "rank": 14,
       "model_name": "Claude Opus 5",
       "canonical_id": "claude-opus-5",
       "provider": "Anthropic",
@@ -193,7 +182,7 @@
       }
     },
     {
-      "rank": 15,
+      "rank": 14,
       "model_name": "Gemini 4 Argon",
       "canonical_id": "gemini-4-argon",
       "provider": "Google",
@@ -205,7 +194,7 @@
       }
     },
     {
-      "rank": 16,
+      "rank": 15,
       "model_name": "Kimi K3.1 Pro",
       "canonical_id": "kimi-k3.1-pro",
       "provider": "Moonshot AI",
@@ -214,53 +203,64 @@
         "input_usd_1m": 2.0,
         "output_usd_1m": 10.0,
         "tokens_per_sec": 31.249,
-        "Terminal-Bench 4.1": 68.18,
+        "Terminal-Bench 4.1": 69.19,
         "GDPval-AA v2.1": 1858.05
       }
     },
     {
-      "rank": 17,
+      "rank": 16,
       "model_name": "Qwen4-Max",
       "canonical_id": "qwen4-max",
       "provider": "Alibaba / Qwen",
-      "score": 63.1,
+      "score": 63.7,
       "metrics": {
         "input_usd_1m": 1.5,
         "output_usd_1m": 4.5
       }
     },
     {
-      "rank": 18,
+      "rank": 17,
       "model_name": "MiniMax M4",
       "canonical_id": "minimax-m4",
       "provider": "MiniMax",
-      "score": 62.3,
+      "score": 63.0,
       "metrics": {
         "input_usd_1m": 0.8,
         "output_usd_1m": 3.1
       }
     },
     {
-      "rank": 19,
-      "model_name": "Muse Wonder 1.0",
-      "canonical_id": "muse-wonder-1.0",
-      "provider": "Meta",
-      "score": 56.0,
+      "rank": 18,
+      "model_name": "GPT-6.1 Terra",
+      "canonical_id": "gpt-6.1-terra",
+      "provider": "OpenAI",
+      "score": 60.8,
       "metrics": {
-        "input_usd_1m": 4.0,
-        "output_usd_1m": 20.0
+        "input_usd_1m": 1.0,
+        "output_usd_1m": 5.0
       }
     },
     {
-      "rank": 20,
+      "rank": 19,
       "model_name": "DeepSeek V4.1 Flash 1214",
       "canonical_id": "deepseek-v4.1-flash",
       "provider": "DeepSeek",
-      "score": 54.8,
+      "score": 55.6,
       "metrics": {
         "input_usd_1m": 0.3,
         "output_usd_1m": 1.2,
         "tokens_per_sec": 244.981
+      }
+    },
+    {
+      "rank": 20,
+      "model_name": "Muse Wonder 1.0",
+      "canonical_id": "muse-wonder-1.0",
+      "provider": "Meta",
+      "score": 52.1,
+      "metrics": {
+        "input_usd_1m": 4.0,
+        "output_usd_1m": 20.0
       }
     },
     {
@@ -290,7 +290,7 @@
       "model_name": "Claude Haiku 5.5",
       "canonical_id": "claude-haiku-5.5",
       "provider": "Anthropic",
-      "score": 46.0,
+      "score": 46.3,
       "metrics": {
         "input_usd_1m": 0.5,
         "output_usd_1m": 2.5
@@ -301,7 +301,7 @@
       "model_name": "MiMo-V2.6-Pro",
       "canonical_id": "mimo-v2.6-pro",
       "provider": "Xiaomi",
-      "score": 39.1,
+      "score": 39.3,
       "metrics": {
         "input_usd_1m": 0.435,
         "output_usd_1m": 0.87
@@ -324,7 +324,7 @@
       "model_name": "Amazon Ergo 1.0",
       "canonical_id": "amazon-ergo-1.0",
       "provider": "Amazon",
-      "score": 37.0,
+      "score": 37.3,
       "metrics": {
         "input_usd_1m": 1.0,
         "output_usd_1m": 3.0
@@ -347,7 +347,7 @@
       "model_name": "Grok 4.7",
       "canonical_id": "grok-4.7",
       "provider": "xAI",
-      "score": 36.2,
+      "score": 36.4,
       "metrics": {
         "input_usd_1m": 2.0,
         "output_usd_1m": 6.0,
@@ -405,7 +405,7 @@
       "model_name": "Inkling 2 Small",
       "canonical_id": "inkling-2-small",
       "provider": "Thinking Machines",
-      "score": 25.7,
+      "score": 25.8,
       "metrics": {
         "input_usd_1m": 0.3,
         "output_usd_1m": 1.0
@@ -451,7 +451,7 @@
       "model_name": "Qwen4 35B A3B",
       "canonical_id": "qwen4-35b-a3b",
       "provider": "Alibaba / Qwen",
-      "score": 18.9,
+      "score": 19.1,
       "metrics": {
         "input_usd_1m": 0.06,
         "output_usd_1m": 0.36
