@@ -10,8 +10,8 @@
   "upstream_url": "https://benchlm.ai/",
   "dataset_url": "https://benchlm.ai/data/leaderboard.json",
   "license_note": "CC BY-NC 4.0 (Data from BenchLM.ai; excluded from our composite to avoid double-counting LiveBench/Vals)",
-  "published_at": "December 24, 2026",
-  "fetched_at": "2026-12-24T21:07:49+00:00",
+  "published_at": "December 25, 2026",
+  "fetched_at": "2026-12-25T21:10:35+00:00",
   "status": "ok",
   "row_count": 215,
   "entries": [
@@ -292,18 +292,6 @@
     },
     {
       "rank": 24,
-      "model_name": "Qwen4 Max",
-      "canonical_id": "qwen4-max",
-      "provider": "Alibaba / Qwen",
-      "score": 70.4,
-      "metrics": {
-        "benchmarks_used": 11,
-        "context": "1M"
-      },
-      "confidence_interval": "+5.1/-5.2"
-    },
-    {
-      "rank": 25,
       "model_name": "Amazon Ergo",
       "canonical_id": "amazon-ergo",
       "provider": "Amazon",
@@ -313,6 +301,18 @@
         "context": "1M"
       },
       "confidence_interval": "+9.6/-9.6"
+    },
+    {
+      "rank": 25,
+      "model_name": "Qwen4 Max",
+      "canonical_id": "qwen4-max",
+      "provider": "Alibaba / Qwen",
+      "score": 70.2,
+      "metrics": {
+        "benchmarks_used": 11,
+        "context": "1M"
+      },
+      "confidence_interval": "+5.2/-5.1"
     },
     {
       "rank": 26,
@@ -820,6 +820,18 @@
     },
     {
       "rank": 68,
+      "model_name": "Qwen4-35B-A3B",
+      "canonical_id": "qwen4-35b-a3b",
+      "provider": "Alibaba / Qwen",
+      "score": 58.4,
+      "metrics": {
+        "benchmarks_used": 11,
+        "context": "1M"
+      },
+      "confidence_interval": "+6.8/-6.7"
+    },
+    {
+      "rank": 69,
       "model_name": "Qwen3.7 Max",
       "canonical_id": "qwen3.7-max",
       "provider": "Alibaba / Qwen",
@@ -831,7 +843,7 @@
       "confidence_interval": "+4.0/-4.0"
     },
     {
-      "rank": 69,
+      "rank": 70,
       "model_name": "Qwen3.8-Omni-Flash",
       "canonical_id": "qwen3.8-omni-flash",
       "provider": "Alibaba / Qwen",
@@ -843,7 +855,7 @@
       "confidence_interval": "+11.8/-11.7"
     },
     {
-      "rank": 70,
+      "rank": 71,
       "model_name": "GLM-5.3-Flash",
       "canonical_id": "glm-5.3-flash",
       "provider": "Zhipu AI",
@@ -853,18 +865,6 @@
         "context": "1M"
       },
       "confidence_interval": "+4.3/-4.2"
-    },
-    {
-      "rank": 71,
-      "model_name": "Qwen4-35B-A3B",
-      "canonical_id": "qwen4-35b-a3b",
-      "provider": "Alibaba / Qwen",
-      "score": 57.7,
-      "metrics": {
-        "benchmarks_used": 11,
-        "context": "1M"
-      },
-      "confidence_interval": "+6.7/-6.8"
     },
     {
       "rank": 72,

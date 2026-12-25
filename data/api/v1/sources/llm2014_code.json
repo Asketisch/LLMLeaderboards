@@ -11,7 +11,7 @@
   "dataset_url": "https://llm2014.github.io/llm_benchmark/data/code_v3/2026-12.csv",
   "license_note": "Primary source · Private rolling multi-language engineering tasks (attribution preserved)",
   "published_at": "2026-12",
-  "fetched_at": "2026-12-24T21:07:48+00:00",
+  "fetched_at": "2026-12-25T21:10:34+00:00",
   "status": "ok",
   "row_count": 31,
   "entries": [
@@ -303,6 +303,28 @@
     },
     {
       "rank": 14,
+      "model_name": "Kimi-K3.2-Flash (max)",
+      "canonical_id": "kimi-k3.2-flash",
+      "provider": "Moonshot AI",
+      "score": 29.0,
+      "metrics": {
+        "tasks_total": 9,
+        "tasks_settled": 9,
+        "tasks_pending": 0,
+        "tasks_unresolved": 0,
+        "tasks_passed": 7,
+        "score_status": "final",
+        "scaffold": "Kimi Code",
+        "eval_cost_usd": 7.62,
+        "Simple Model(H)": "5/B+",
+        "Animation(J)": "15/B",
+        "Data Process(K)": "13/B",
+        "Metal(L)": "Skip",
+        "Science(M)": "15/B"
+      }
+    },
+    {
+      "rank": 15,
       "model_name": "GLM-5.4 (max)",
       "canonical_id": "glm-5.4",
       "provider": "Zhipu AI",
@@ -324,7 +346,7 @@
       }
     },
     {
-      "rank": 15,
+      "rank": 16,
       "model_name": "Qwen4-Max(xhigh)",
       "canonical_id": "qwen4-max",
       "provider": "Alibaba / Qwen",
@@ -343,28 +365,6 @@
         "Data Process(K)": "8/B",
         "Metal(L)": "Skip",
         "Science(M)": "19/C"
-      }
-    },
-    {
-      "rank": 16,
-      "model_name": "Kimi-K3.2-Flash (max)",
-      "canonical_id": "kimi-k3.2-flash",
-      "provider": "Moonshot AI",
-      "score": 23.56,
-      "metrics": {
-        "tasks_total": 9,
-        "tasks_settled": 9,
-        "tasks_pending": 0,
-        "tasks_unresolved": 0,
-        "tasks_passed": 6,
-        "score_status": "final",
-        "scaffold": "Kimi Code",
-        "eval_cost_usd": 6.76,
-        "Simple Model(H)": "5/B+",
-        "Animation(J)": "15/B",
-        "Data Process(K)": "Skip",
-        "Metal(L)": "Skip",
-        "Science(M)": "15/B"
       }
     },
     {
