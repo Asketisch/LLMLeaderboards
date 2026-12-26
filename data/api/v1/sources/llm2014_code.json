@@ -12,7 +12,7 @@
   "license_note": "Primary source · Private rolling multi-language engineering tasks (attribution preserved)",
   "published_at": "2026-12",
   "fetched_at": "2026-12-25T21:10:34+00:00",
-  "status": "ok",
+  "status": "stale",
   "row_count": 31,
   "entries": [
     {
@@ -699,5 +699,6 @@
     }
   ],
   "include_in_composite": true,
-  "pillar": "private_rolling"
+  "pillar": "private_rolling",
+  "last_sync_attempt": "2026-12-26T19:58:20+00:00"
 }
