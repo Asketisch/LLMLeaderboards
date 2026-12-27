@@ -10,8 +10,8 @@
   "upstream_url": "https://benchlm.ai/",
   "dataset_url": "https://benchlm.ai/data/leaderboard.json",
   "license_note": "CC BY-NC 4.0 (Data from BenchLM.ai; excluded from our composite to avoid double-counting LiveBench/Vals)",
-  "published_at": "December 26, 2026",
-  "fetched_at": "2026-12-26T19:58:21+00:00",
+  "published_at": "December 27, 2026",
+  "fetched_at": "2026-12-27T20:27:58+00:00",
   "status": "ok",
   "row_count": 215,
   "entries": [

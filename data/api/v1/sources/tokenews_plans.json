@@ -11,7 +11,7 @@
   "dataset_url": "https://tokenews.xyz/data/explorer.json",
   "license_note": "Unique subscription quota cost-effectiveness only (duplicated Arena/AA scoreboards stripped)",
   "published_at": "2026-12-02",
-  "fetched_at": "2026-12-26T19:58:23+00:00",
+  "fetched_at": "2026-12-27T20:27:59+00:00",
   "status": "ok",
   "row_count": 123,
   "entries": [
@@ -38,8 +38,8 @@
     },
     {
       "rank": 2,
-      "model_name": "Hy4 Flash",
-      "canonical_id": "hy4-flash",
+      "model_name": "Hy4.1 Flash",
+      "canonical_id": "hy4.1-flash",
       "provider": "Tencent",
       "score": 0.0006,
       "metrics": {
@@ -47,9 +47,9 @@
         "plan_monthly_usd": 10.0,
         "original_price": 10,
         "original_currency": "USD",
-        "data_date": "2026-12-04",
-        "price_source": "https://opencode.ai/docs/console/go",
-        "price_source_en": "https://opencode.ai/docs/console/go",
+        "data_date": "2026-12-27",
+        "price_source": "https://opencode.ai/inference/go/v1/models",
+        "price_source_en": "https://opencode.ai/inference/go/v1/models",
         "estimated_monthly_tokens": 16488046166.529268,
         "billing": "subscription",
         "monthly_100m_tokens": 164.88,
@@ -139,8 +139,8 @@
     },
     {
       "rank": 7,
-      "model_name": "Hy4.1 Flash",
-      "canonical_id": "hy4.1-flash",
+      "model_name": "Hy4 Flash",
+      "canonical_id": "hy4-flash",
       "provider": "Tencent",
       "score": 0.001,
       "metrics": {
@@ -148,7 +148,7 @@
         "plan_monthly_usd": 1.0,
         "original_price": 1,
         "original_currency": "USD",
-        "data_date": "2026-12-24",
+        "data_date": "2026-11-22",
         "price_source": "https://commandcode.ai/docs/plans/go",
         "price_source_en": "https://commandcode.ai/docs/plans/go",
         "estimated_monthly_tokens": 989282769.991756,
