@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-29T00:31:13+00:00",
+  "generated_at": "2026-12-29T22:03:27+00:00",
   "total_redistributable_sources": 11,
   "primary_composite_sources": 8,
   "unified_model_count": 509,
-  "ranked_composite_count": 57,
+  "ranked_composite_count": 59,
   "http_stats": {
     "unique_requests": 17,
     "deduplicated_cache_hits": 3
@@ -30,9 +30,9 @@
       "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/text_style_control/latest-00000-of-00001.parquet",
       "license_note": "Arena official dataset · CC BY 4.0 (lmarena-ai/leaderboard-dataset)",
       "status": "ok",
-      "row_count": 435,
-      "published_at": "2026-12-24",
-      "fetched_at": "2026-12-29T00:31:09+00:00",
+      "row_count": 436,
+      "published_at": "2026-12-28",
+      "fetched_at": "2026-12-29T22:03:25+00:00",
       "last_sync_attempt": null
     },
     {
@@ -50,9 +50,9 @@
       "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/webdev/latest-00000-of-00001.parquet",
       "license_note": "Arena official dataset · CC BY 4.0 (lmarena-ai/leaderboard-dataset)",
       "status": "ok",
-      "row_count": 176,
-      "published_at": "2026-12-23",
-      "fetched_at": "2026-12-29T00:31:09+00:00",
+      "row_count": 178,
+      "published_at": "2026-12-28",
+      "fetched_at": "2026-12-29T22:03:25+00:00",
       "last_sync_attempt": null
     },
     {
@@ -70,9 +70,9 @@
       "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/vision_style_control/latest-00000-of-00001.parquet",
       "license_note": "Arena official dataset · CC BY 4.0 (lmarena-ai/leaderboard-dataset)",
       "status": "ok",
-      "row_count": 180,
-      "published_at": "2026-12-23",
-      "fetched_at": "2026-12-29T00:31:09+00:00",
+      "row_count": 181,
+      "published_at": "2026-12-28",
+      "fetched_at": "2026-12-29T22:03:25+00:00",
       "last_sync_attempt": null
     },
     {
@@ -90,9 +90,9 @@
       "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/agent/latest-00000-of-00001.parquet",
       "license_note": "Arena official dataset · CC BY 4.0 (lmarena-ai/leaderboard-dataset)",
       "status": "ok",
-      "row_count": 81,
-      "published_at": "2026-12-23",
-      "fetched_at": "2026-12-29T00:31:10+00:00",
+      "row_count": 82,
+      "published_at": "2026-12-28",
+      "fetched_at": "2026-12-29T22:03:25+00:00",
       "last_sync_attempt": null
     },
     {
@@ -112,7 +112,7 @@
       "status": "ok",
       "row_count": 37,
       "published_at": "2026-12-16",
-      "fetched_at": "2026-12-29T00:31:10+00:00",
+      "fetched_at": "2026-12-29T22:03:26+00:00",
       "last_sync_attempt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "ok",
       "row_count": 41,
       "published_at": "2026-12",
-      "fetched_at": "2026-12-29T00:31:10+00:00",
+      "fetched_at": "2026-12-29T22:03:26+00:00",
       "last_sync_attempt": null
     },
     {
@@ -153,7 +153,7 @@
       "row_count": 31,
       "published_at": "2026-12",
       "fetched_at": "2026-12-25T21:10:34+00:00",
-      "last_sync_attempt": "2026-12-29T00:31:10+00:00"
+      "last_sync_attempt": "2026-12-29T22:03:26+00:00"
     },
     {
       "id": "rank_hle",
@@ -172,7 +172,7 @@
       "status": "ok",
       "row_count": 20,
       "published_at": "2026-12-28T22:36:57.979Z",
-      "fetched_at": "2026-12-29T00:31:11+00:00",
+      "fetched_at": "2026-12-29T22:03:26+00:00",
       "last_sync_attempt": null
     },
     {
@@ -191,8 +191,8 @@
       "license_note": "CC BY-NC 4.0 (Data from BenchLM.ai; excluded from our composite to avoid double-counting LiveBench/Vals)",
       "status": "ok",
       "row_count": 215,
-      "published_at": "December 28, 2026",
-      "fetched_at": "2026-12-29T00:31:12+00:00",
+      "published_at": "December 29, 2026",
+      "fetched_at": "2026-12-29T22:03:26+00:00",
       "last_sync_attempt": null
     },
     {
@@ -212,7 +212,7 @@
       "status": "ok",
       "row_count": 44,
       "published_at": null,
-      "fetched_at": "2026-12-29T00:31:13+00:00",
+      "fetched_at": "2026-12-29T22:03:27+00:00",
       "last_sync_attempt": null
     },
     {
@@ -232,7 +232,7 @@
       "status": "ok",
       "row_count": 123,
       "published_at": "2026-12-02",
-      "fetched_at": "2026-12-29T00:31:13+00:00",
+      "fetched_at": "2026-12-29T22:03:27+00:00",
       "last_sync_attempt": null
     }
   ],
